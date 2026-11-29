@@ -19,7 +19,7 @@
       "de": "Kirche der Geburt Christi",
       "uk": "Храм Різдва Христового"
     },
-    "address": "Sodų g. 8, Bukiškis, LT-14180, Lietuva",
+    "address": "Sodų g. 8, Bukiškis, LT-14182, Lietuva",
     "phone": {
       "display": "+370 636 93506",
       "href": "tel:+37063693506"
@@ -78,7 +78,7 @@
     }
   },
   "schedule": {
-    "sourceUpdatedAt": "2026-11-29T09:22:39.616Z",
+    "sourceUpdatedAt": "2026-11-29T10:22:05.542Z",
     "maxAgeHours": 48,
     "stale": false,
     "items": [
