@@ -86,8 +86,15 @@ test('The host advertises discovery links and negotiates Markdown for public pag
   const file = await read('dist/.htaccess');
   assert.match(file, /^Options -Indexes -MultiViews$/m);
   assert.match(file, /^AddType text\/markdown \.md$/m);
-  assert.ok(file.includes(`Header always set Link "<${origin}${base}/llms.txt>; rel=\\"describedby\\"; type=\\"text/plain\\", <${origin}${base}/.well-known/mcp/server-card.json>; rel=\\"service-desc\\"; type=\\"application/json\\""`));
+  // LiteSpeed sends escaped quotes literally, so the Link value has none.
+  const link = file.match(/^Header always set Link "(.*)"$/m)[1];
+  assert.equal(link, `<${origin}${base}/llms.txt>; rel=describedby, <${origin}${base}/.well-known/mcp/server-card.json>; rel=service-desc`);
+  assert.doesNotMatch(link, /["\\]/);
   assert.match(file, /<FilesMatch "\\\.\(html\|md\)\$">\nHeader always merge Vary "Accept"/);
+  // LiteSpeed ignores AddCharset; the full type carries the charset.
+  assert.doesNotMatch(file, /AddCharset/);
+  assert.match(file, /<FilesMatch "\\\.md\$">\nHeader set Content-Type "text\/markdown; charset=utf-8"\n<\/FilesMatch>/);
+  assert.match(file, /<FilesMatch "\\\.txt\$">\nHeader set Content-Type "text\/plain; charset=utf-8"\n<\/FilesMatch>/);
   const lines = file.split('\n');
   const rule = lines.findIndex(line => line.endsWith(' mcp/representation.php [L]'));
   assert.ok(rule > 0 && lines[rule - 1] === 'RewriteCond %{HTTP_ACCEPT} text/markdown [NC]');
