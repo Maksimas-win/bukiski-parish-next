@@ -48,8 +48,12 @@ export function robots(site) {
     : 'User-agent: *\nDisallow: /\n';
 }
 
-/** RFC 8288 Link header: where agents find llms.txt and the MCP Server Card. */
-export const discoveryLinks = site => `<${site.canonical('/llms.txt')}>; rel="describedby"; type="text/plain", <${site.canonical('/.well-known/mcp/server-card.json')}>; rel="service-desc"; type="application/json"`;
+/**
+ * RFC 8288 Link header: where agents find llms.txt and the MCP Server Card.
+ * Token rel values need no quotes, and there must be none: LiteSpeed on
+ * Hostinger sends the backslashes Apache needs to escape them in .htaccess.
+ */
+export const discoveryLinks = site => `<${site.canonical('/llms.txt')}>; rel=describedby, <${site.canonical('/.well-known/mcp/server-card.json')}>; rel=service-desc`;
 
 /**
  * Apache configuration for the new site. `gone` lists old addresses that never
@@ -83,10 +87,14 @@ export function htaccess(site, redirects, gone = []) {
     `RewriteRule ^(?:(?:${SITE_LANGUAGES.join('|')})/(?:[a-z0-9-]+/)*(?:[a-z0-9-]+\\.html)?)?$ mcp/representation.php [L]`
   ].join('\n');
   const discovery = [
-    `Header always set Link "${discoveryLinks(site).replaceAll('"', '\\"')}"`,
-    '<FilesMatch "\\.(html|md)$">\nHeader always merge Vary "Accept"\n</FilesMatch>'
+    `Header always set Link "${discoveryLinks(site)}"`,
+    '<FilesMatch "\\.(html|md)$">\nHeader always merge Vary "Accept"\n</FilesMatch>',
+    // RFC 7763 requires a charset for text/markdown, and llms.txt is not ASCII.
+    // LiteSpeed ignores AddCharset, so the whole type is set with mod_headers.
+    '<FilesMatch "\\.md$">\nHeader set Content-Type "text/markdown; charset=utf-8"\n</FilesMatch>',
+    '<FilesMatch "\\.txt$">\nHeader set Content-Type "text/plain; charset=utf-8"\n</FilesMatch>'
   ].join('\n');
-  return `Options -Indexes -MultiViews\nAddType text/markdown .md\nAddCharset UTF-8 .md .txt\n<IfModule mod_setenvif.c>\nSetEnvIfNoCase Host "\\.hostingersite\\.com$" preview_site\n</IfModule>\n<IfModule mod_headers.c>\n${headers}\nHeader always set X-Robots-Tag "noindex, nofollow" env=preview_site\n${caching}\n${documents}${discovery}\n</IfModule>\n\n<IfModule mod_rewrite.c>\nRewriteEngine On\nRewriteRule (^|/)\\.git(?:/|$) - [F,L,NC]\n${canonicalHost}\n${rules}\n${agents}\n</IfModule>\nErrorDocument 404 ${base}/404.html\nErrorDocument 410 ${base}/404.html\n`;
+  return `Options -Indexes -MultiViews\nAddType text/markdown .md\n<IfModule mod_setenvif.c>\nSetEnvIfNoCase Host "\\.hostingersite\\.com$" preview_site\n</IfModule>\n<IfModule mod_headers.c>\n${headers}\nHeader always set X-Robots-Tag "noindex, nofollow" env=preview_site\n${caching}\n${documents}${discovery}\n</IfModule>\n\n<IfModule mod_rewrite.c>\nRewriteEngine On\nRewriteRule (^|/)\\.git(?:/|$) - [F,L,NC]\n${canonicalHost}\n${rules}\n${agents}\n</IfModule>\nErrorDocument 404 ${base}/404.html\nErrorDocument 410 ${base}/404.html\n`;
 }
 
 /**

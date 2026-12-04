@@ -12,7 +12,7 @@
 | `/llms.txt` | Краткое описание прихода и список страниц на шести языках со ссылками на HTML и Markdown | `scripts/lib/agents.mjs` (`llmsTxt`) |
 | `/{язык}/…/*.md`, `/{язык}/index.md` | Markdown-копия каждой страницы из sitemap: заголовок, описание, адрес источника, основной текст, ссылки подвала | `agents.mjs` (`pageMarkdown`) |
 | `<link rel="alternate" type="text/markdown">` | Ссылка на Markdown-копию в `<head>` каждой индексируемой страницы | `scripts/lib/layout.mjs` |
-| HTTP `Link` | `rel="describedby"` → `/llms.txt`, `rel="service-desc"` → карточка MCP-сервера (RFC 8288) | `.htaccess` и `_headers` |
+| HTTP `Link` | `rel=describedby` → `/llms.txt`, `rel=service-desc` → карточка MCP-сервера (RFC 8288). Значения без кавычек: LiteSpeed на Hostinger отдаёт экранированные кавычки вместе с обратными слэшами | `.htaccess` и `_headers` |
 | `Accept: text/markdown` | Тот же адрес страницы отдаёт Markdown, если клиент предпочитает его HTML (сравниваются q-значения) | `server/mcp/representation.php` |
 | `/.well-known/mcp/server-card.json` | Карточка MCP-сервера: имя, версия, адрес, версии протокола, возможности | `agents.mjs` (`serverCard`) |
 | `/mcp/` | MCP-сервер (Streamable HTTP без сессий, ответы JSON): инструменты `get_parish_info`, `get_service_schedule`, ресурсы — Markdown-страницы | `server/mcp/` → `dist/mcp/` |
@@ -34,6 +34,8 @@
 Markdown получается из готового HTML собственным разборщиком в `agents.mjs`, без npm-пакетов. Навигация, формы, кнопки, скрипты, изображения и скрытые элементы пропускаются, ссылки становятся абсолютными.
 
 **Согласование формата.** Правило в `.htaccess` направляет запрос страницы в `mcp/representation.php`, только если в `Accept` упомянут `text/markdown`. Браузеры его не присылают, поэтому получают статический HTML как раньше. Скрипт отдаёт Markdown, если его q-значение не ниже, чем у `text/html`, иначе отдаёт HTML-файл. Если не подходит ни один формат, ответ — `406`, если адреса нет — `404`. Ответы помечены `Vary: Accept` и `Cache-Control: private`, чтобы CDN не отдал Markdown браузеру.
+
+**Кодировка.** Статические `.md` и `.txt` отдаются с `charset=utf-8` (для `text/markdown` его требует RFC 7763). LiteSpeed не выполняет `AddCharset`, поэтому тип целиком задаётся через `Header set Content-Type` в `.htaccess`.
 
 **MCP-сервер** (`server/mcp/protocol.php`, `index.php`) читает только файлы из `catalog.json`. Перед чтением он проверяет путь через `realpath` внутри каталога сайта и ограничивает размер файла 1 МБ. Принимаются только `POST` с `Content-Type: application/json`, `Accept` с `application/json` и известной версией `MCP-Protocol-Version`. Запросы с чужим заголовком `Origin` отклоняются. Сервер не хранит состояние, не пишет файлы и не обращается к сети.
 
