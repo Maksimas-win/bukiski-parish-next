@@ -78,39 +78,10 @@
     }
   },
   "schedule": {
-    "sourceUpdatedAt": "2026-12-04T03:26:12.288Z",
+    "sourceUpdatedAt": "2026-12-04T09:24:37.413Z",
     "maxAgeHours": 48,
     "stale": false,
     "items": [
-      {
-        "id": "svc-67202f07ad81d38b891d",
-        "start": "2026-12-04T06:00:00.000Z",
-        "type": "service",
-        "title": {
-          "ru": "Божественная литургия",
-          "lt": "Dieviškoji liturgija",
-          "en": "Divine Liturgy",
-          "pl": "Boska Liturgia",
-          "de": "Göttliche Liturgie",
-          "uk": "Божественна літургія"
-        },
-        "detailsUrl": {
-          "ru": "https://bukiski-hram.net/ru/schedule.html",
-          "lt": "https://bukiski-hram.net/lt/schedule.html",
-          "en": "https://bukiski-hram.net/en/schedule.html",
-          "pl": "https://bukiski-hram.net/pl/schedule.html",
-          "de": "https://bukiski-hram.net/de/schedule.html",
-          "uk": "https://bukiski-hram.net/uk/schedule.html"
-        },
-        "summary": {
-          "ru": "Введение во храм Пресвятой Богородицы",
-          "lt": "Švenčiausiosios Dievo Gimdytojos Įvedimas į Šventyklą",
-          "en": "Entry of the Mother of God into the Temple",
-          "pl": "Wprowadzenie Bogurodzicy do Świątyni",
-          "de": "Einführung der Allheiligen Gottesgebärerin in den Tempel",
-          "uk": "Введення в храм Пресвятої Богородиці"
-        }
-      },
       {
         "id": "svc-ff973fe3690d4f1d844c",
         "start": "2026-12-06T06:00:00.000Z",
@@ -412,6 +383,35 @@
           "pl": "33. niedziela po Pięćdziesiątnicy",
           "de": "33. Sonntag nach Pfingsten",
           "uk": "Неділя 33-тя по П’ятидесятниці"
+        }
+      },
+      {
+        "id": "svc-b5991b06180cba6be8c0",
+        "start": "2027-01-19T06:00:00.000Z",
+        "type": "service",
+        "title": {
+          "ru": "Божественная литургия",
+          "lt": "Dieviškoji liturgija",
+          "en": "Divine Liturgy",
+          "pl": "Boska Liturgia",
+          "de": "Göttliche Liturgie",
+          "uk": "Божественна літургія"
+        },
+        "detailsUrl": {
+          "ru": "https://bukiski-hram.net/ru/schedule.html",
+          "lt": "https://bukiski-hram.net/lt/schedule.html",
+          "en": "https://bukiski-hram.net/en/schedule.html",
+          "pl": "https://bukiski-hram.net/pl/schedule.html",
+          "de": "https://bukiski-hram.net/de/schedule.html",
+          "uk": "https://bukiski-hram.net/uk/schedule.html"
+        },
+        "summary": {
+          "ru": "Крещение Господне. Богоявление",
+          "lt": "Viešpaties Krikštas. Dievo Apsireiškimas",
+          "en": "Theophany. Baptism of the Lord",
+          "pl": "Chrzest Pański. Objawienie Pańskie",
+          "de": "Theophanie. Taufe des Herrn",
+          "uk": "Хрещення Господнє. Богоявлення"
         }
       }
     ]
