@@ -1,0 +1,232 @@
+# Cerkiew Narodzenia Pańskiego
+
+> Prawosławna cerkiew Narodzenia Pańskiego w Bukiszkach koło Wilna: porządek nabożeństw, karteczki z imionami do modlitwy, sakramenty, historia cerkwi.
+
+Source: https://bukiski-hram.net/pl/
+Language: pl
+
+Cerkiew prawosławna
+
+Bukiszki · rejon wileński
+
+Wsparcie parafii
+
+## Twój wybór pomaga cerkwi
+
+Dowiedz się, jak przekazać część podatku dochodowego na życie parafii.
+
+[Zobacz, jak pomóc](https://bukiski-hram.net/pl/gpm.html)
+
+Składanie wniosków jeszcze się nie rozpoczęło
+
+Nabożeństwa
+
+## Najbliższe nabożeństwa
+
+[Otwórz porządek nabożeństw](https://bukiski-hram.net/pl/schedule.html)
+
+1. niedziela, 6 grudnia
+   **08:00 Boska Liturgia**
+   27. niedziela po Pięćdziesiątnicy
+   Kalendarz cerkiewny
+   Podano po rosyjsku, tak jak w kalendarzu parafialnym.
+   Według starego stylu: 23 listopada
+   Неделя 27-я по Пятидесятнице. Глас вторый.
+   **Wspomnienie świętych**
+   - Свт. Амфилохия, еп. Иконийского (после 394).
+   - Свт. Григория, еп. Акрагантийского в Сицилии (VI-VII).
+   - Блгв. вел. кн. Александра Невского, в схиме Алексия (1263).
+   - Свт. Митрофана, в схиме Макария, еп. Воронежского (1703).
+   - Прмч. Серафима (1931).
+   - Св. Иоанна исп (1932).
+   - Сщмчч. Бориса, еп. Ивановского, Елеазара пресвитера и мч. Александра (1937).
+   - Сщмч. архим. Григория (Перадзе) пострадавшего в Освенциме (1942) (Груз.).
+   - Мчч. Сисиния, еп. Кизического (III), и Феодора Антиохийского (IV).
+   - Прп. Исхириона, еп. в Египте и пустынника Скитского.
+   - Свт. Амфилохия, Киево-Печерского, еп. Волынского.
+   - Св. Антония из Иезеру-Вилсеа (Рум.).
+   - Прп. Трудо, игумена (Нидерл.).
+   - Свт. Елена Тарсийского, епископа (Греч.).
+   - Св. Дионисия I, патр. Константинопольского (XV).
+   **Czytania dnia**
+   - Луки 24:12-35 (на утрене. Евангелие 5-e)
+   - Ефесянам 6:10-17
+   - Луки 12:16-21
+   - Галатам 5:22-6:2 (благоверному князю)
+   - Матфея 11:27-30 (благоверному князю)
+   [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=6&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
+2. niedziela, 13 grudnia
+   **08:00 Boska Liturgia**
+   28. niedziela po Pięćdziesiątnicy
+   Kalendarz cerkiewny
+   Podano po rosyjsku, tak jak w kalendarzu parafialnym.
+   Według starego stylu: 30 listopada
+   Неделя 28-я по Пятидесятнице. Глас третий.
+   **Wspomnienie świętych**
+   - Апостола Андрея Первозванного (62).
+   - Св. Илии схимонаха Валаамского и Верхотурского (1900).
+   - Сщмч. Иоанна пресвитера (1937).
+   - Свт. Фрументия, архиеп. Абиссинского (Индийского, Ефиопского) (ок. 380).
+   - Свт. Тудвала, еп. в Уэльсе и Британии (VI) (Кельт. и Брит.).
+   - Свт. еп. Александра Мифимнийского (Греч.).
+   - Св. Петра I (V) в св. Самуила (V-VI) католикосов Грузии.
+   - Св. царя Вахтанга Горгасали (502) (Груз.).
+   **Czytania dnia**
+   - Луки 24:36-53 (на утрене. Евангелие 6-e)
+   - Колоссянам 1:12-18
+   - Луки 13:10-17
+   - 1 Коринфянам 4:9-16 (апостолу)
+   - Иоанна 1:35-51 (апостолу)
+   [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=13&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
+3. sobota, 19 grudnia
+   **08:00 Boska Liturgia**
+   Kalendarz cerkiewny
+   Podano po rosyjsku, tak jak w kalendarzu parafialnym.
+   Według starego stylu: 6 grudnia
+   Седмица 29-я по Пятидесятнице. Глас третий.
+   **Wspomnienie świętych**
+   - Святителя Николая, архиепископа Мир Ликийских чудотворца (ок. 345).
+   - Блж. Максима, митр. Киевского.
+   - Новомч. Николая Караманийского, в Малой Азии (1657) (Греч.).
+   - Свт. Николая, еп. Патарского.
+   - Св. Феофила, еп. Антиохского (181).
+   - Св. Аврамия еп. Битинского в Кратии (VI).
+   **Czytania dnia**
+   - Иоанна 10:9-16 (на утрене)
+   - Евреям 13:17-21
+   - Луки 6:17-23
+   [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=19&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
+4. niedziela, 20 grudnia
+   **08:00 Boska Liturgia**
+   29. niedziela po Pięćdziesiątnicy
+   Kalendarz cerkiewny
+   Podano po rosyjsku, tak jak w kalendarzu parafialnym.
+   Według starego stylu: 7 grudnia
+   Неделя 29-я по Пятидесятнице. Глас четвертый.
+   **Wspomnienie świętych**
+   - Свт. Амвросия, еп. Медиоланского (397).
+   - Прп. Нила Столобенского (1554).
+   - Прп. Антония Сийского (1556).
+   - Прмчч. Сергия, Андроника (1917).
+   - Сщмч. Антония пресвитера (1918).
+   - Св. Амвросия исп. еп. Каменец-Подольского (1932).
+   - Сщмчч. Сергия, Михаила и Сергия пресвитеров, Никифора диакона и прмч. Галактиона и Гурия, мч. Иоанна (1937).
+   - Сщмчч. Петра и Василия пресвитеров (1941).
+   - Прп. Иоанна, постника Печерского, в Ближних пещерах (XII).
+   - Мч. Афинодора (ок. 304).
+   - Прп. Павла Послушливого.
+   - Св. Филофеи Турновской (1060), чьи мощи находятся в Аргесе, Румыния.
+   - Селигерской-Владимирской иконы Божией Матери.
+   - Прп. Григория молчальника, Сербского (Греч.).
+   - Прп. Игнатия, монаха (Греч.).
+   - Св. Вассы, игум. Иерусалимской (V).
+   - Св. Диума, еп. Меркианского.
+   - Мч. Неофита (Греч.).
+   - Мч. Дометия (Греч.).
+   - Мчч. Исидора, Акепсимы и Льва (Греч.).
+   **Czytania dnia**
+   - Иоанна 20:1-10 (на утрене. Евангелие 7-e)
+   - Колоссянам 3:12-16
+   - Луки 17:12-19
+   [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=20&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
+
+Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąteczne i zmiany sprawdzaj w kalendarzu.
+
+Według kalendarza parafialnego. Źródło zaktualizowano 4 gru 2026, 15:23 (czas wileński).
+
+Kalendarz cerkiewny
+
+## Kalendarz prawosławny 2027
+
+Czytania, święta, posty i wspomnienia świętych na każdy dzień 2027 roku. Można go kartkować jak papierową książkę, a teksty Ewangelii i Apostoła otwierają się prosto z kalendarza.
+
+- Kartki jak z papieru
+- Karta każdego dnia
+- Wyszukiwanie po dacie i świętych
+
+[Otwórz kalendarz](https://bukiski-hram.net/ru/calendar-2027.html) Po rosyjsku
+
+Wsparcie parafii
+
+## Niewielka część podatku — odczuwalna pomoc dla parafii
+
+Do 1,2% podatku dochodowego za 2026 r. można przekazać na wsparcie parafii — bez dodatkowych kosztów. Zobacz przykład i poznaj sposób złożenia wniosku FR0512 w 2027 r.
+
+Jak to wygląda w liczbach
+
+7,20 €Umowny przykład rocznego wsparcia
+
+- 600 € GPM rocznie → **7,20 €**
+- 1500 € GPM rocznie → **18,00 €**
+- 3000 € GPM rocznie → **36,00 €**
+
+Obliczenie od kwoty podatku dochodowego. Ostateczną kwotę ustala VMI.
+
+[Otwórz instrukcję krok po kroku](https://bukiski-hram.net/pl/gpm.html#steps) [Oblicz własny przykład](https://bukiski-hram.net/pl/gpm.html#calculator)
+
+Życie parafii
+
+## Zdjęcia
+
+[Wszystkie zdjęcia](https://bukiski-hram.net/pl/gallery.html)
+
+- [Niedziela Palmowa](https://bukiski-hram.net/pl/gallery.html)
+- [Ikonostas](https://bukiski-hram.net/pl/gallery.html)
+- [Molebien z poświęceniem wody](https://bukiski-hram.net/pl/gallery.html)
+- [Przy Carskich Wrotach](https://bukiski-hram.net/pl/gallery.html)
+- [Święty ołtarz](https://bukiski-hram.net/pl/gallery.html)
+
+Odwiedziny
+
+## Jesteś tu po raz pierwszy?
+
+Zacznij od prostych kroków. Wybierz dogodne nabożeństwo lub skontaktuj się z parafią — pomożemy się zorientować.
+
+1. Sprawdź porządek nabożeństw i ewentualne zmiany przed przyjazdem.
+2. O przygotowaniu do spowiedzi, Komunii Świętej, chrztu lub ślubu porozmawiaj z kapłanem.
+
+### Jak dojechać
+
+Sodų g. 8, Bukiškis, LT-14182, Lietuva
+
+- Autobusy: **57, 87, 110, 124, 127** · Przystanek Bukiškių st., 1-iosios Bukiškės
+- W dni nabożeństw cerkiew jest otwarta od 07:45.
+
+[Wyznacz trasę](https://www.google.com/maps/dir/?api=1&destination=54.76091%2C25.207621) [Zadzwoń do parafii +370 636 93506](tel:+37063693506)
+
+Bądźmy w kontakcie
+
+## Parafia w mediach społecznościowych
+
+Bądź na bieżąco z wiadomościami parafii.
+
+- [Telegram @bukhram Otwórz](https://t.me/bukhram)
+- [Facebook bukiski Otwórz](https://www.facebook.com/bukiski)
+- [Instagram @bukhram1863 Otwórz](https://www.instagram.com/bukhram1863/)
+
+Działy strony
+
+## Parafia blisko ciebie
+
+Dla modlitwy, poznania i dobrych uczynków
+
+[Życie parafii](https://bukiski-hram.net/pl/news.html)
+
+- **[Złożyć karteczkę z imionami](https://bukiski-hram.net/pl/notes.html)**
+  Złóż karteczkę z imionami przez internet lub przygotuj ją do wydruku.
+- **[O cerkwi](https://bukiski-hram.net/pl/history.html)**
+  Domowa cerkiew generalskiego majątku, lata zaniedbania, odbudowa i nowe życie parafii – według dokumentów, ze wskazaniem źródeł.
+- **[Zdjęcia](https://bukiski-hram.net/pl/gallery.html)**
+  Cerkiew o różnych porach roku, nabożeństwa i święta parafii.
+- **[Biblioteka](https://bukiski-hram.net/pl/library.html)**
+  Zachowane artykuły o wierze, nabożeństwach i życiu chrześcijańskim.
+
+## Wesprzyj parafię
+
+Twoja pomoc wspiera codzienne życie cerkwi.
+
+[Dane do darowizny](https://bukiski-hram.net/pl/support.html)
+
+---
+
+[O parafii](https://bukiski-hram.net/pl/about.html) · [Porządek nabożeństw](https://bukiski-hram.net/pl/schedule.html) · [Kontakt](https://bukiski-hram.net/pl/contacts.html) · [Prywatność](https://bukiski-hram.net/pl/privacy.html)

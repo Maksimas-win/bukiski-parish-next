@@ -4,10 +4,10 @@
 //
 // Every service is already in the HTML. Nothing is fetched.
 
-import { calendarDaysBetween, icsCalendar, isStale, localDate } from '../domain.js?v=efafe5cc0a';
-import { $, $$, show, downloadText } from '../ui/dom.js?v=efafe5cc0a';
-import { toast } from '../ui/toast.js?v=efafe5cc0a';
-import { track } from '../analytics.js?v=efafe5cc0a';
+import { calendarDaysBetween, icsCalendar, isStale, localDate } from '../domain.js?v=4a3d2407d0';
+import { $, $$, show, downloadText } from '../ui/dom.js?v=4a3d2407d0';
+import { toast } from '../ui/toast.js?v=4a3d2407d0';
+import { track } from '../analytics.js?v=4a3d2407d0';
 
 const REFRESH_MS = 60000;
 /** How far ahead the featured service is labelled with «через N дней». */

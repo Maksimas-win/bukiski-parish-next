@@ -2,8 +2,8 @@
 // them by language and query. Searching inside article text is opt-in, because
 // it downloads the full text of every article.
 
-import { searchText } from '../domain.js?v=efafe5cc0a';
-import { $, $$, show, create } from '../ui/dom.js?v=efafe5cc0a';
+import { searchText } from '../domain.js?v=4a3d2407d0';
+import { $, $$, show, create } from '../ui/dom.js?v=4a3d2407d0';
 
 const SNIPPET_BEFORE = 70;
 const SNIPPET_AFTER = 130;

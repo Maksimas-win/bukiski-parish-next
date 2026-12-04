@@ -2,11 +2,11 @@
  "version": 1,
  "pages": {
   "/ru/": {
-   "fingerprint": "68c4e27b8d6b1b8f7fde",
+   "fingerprint": "a98528881c7f5d4cc5e4",
    "lastmod": "2026-12-04"
   },
   "/ru/schedule.html": {
-   "fingerprint": "7742dd2fc78c88363823",
+   "fingerprint": "c39702b213bba04ad631",
    "lastmod": "2026-12-04"
   },
   "/ru/history.html": {
@@ -49,12 +49,16 @@
    "fingerprint": "4b856d4b240415edfad4",
    "lastmod": "2026-11-26"
   },
+  "/ru/about.html": {
+   "fingerprint": "91adf70ae5f1ccd77084",
+   "lastmod": "2026-12-04"
+  },
   "/lt/": {
-   "fingerprint": "0491d7ac1a2f2327eec4",
+   "fingerprint": "d93feb461e020c19feba",
    "lastmod": "2026-12-04"
   },
   "/lt/schedule.html": {
-   "fingerprint": "f3077a333967b2e39053",
+   "fingerprint": "c4becb5becafe53d294e",
    "lastmod": "2026-12-04"
   },
   "/lt/history.html": {
@@ -97,12 +101,16 @@
    "fingerprint": "7288d619e47c2f00d30d",
    "lastmod": "2026-11-26"
   },
+  "/lt/about.html": {
+   "fingerprint": "1cd977e00e29ea012f99",
+   "lastmod": "2026-12-04"
+  },
   "/en/": {
-   "fingerprint": "2d14450264be5ee1f838",
+   "fingerprint": "9330759b9be2c6f949b1",
    "lastmod": "2026-12-04"
   },
   "/en/schedule.html": {
-   "fingerprint": "193e4b87aea81bdc9534",
+   "fingerprint": "56a92f4d5b6760fd4bcd",
    "lastmod": "2026-12-04"
   },
   "/en/history.html": {
@@ -145,12 +153,16 @@
    "fingerprint": "6b896d9ebb2828fe1111",
    "lastmod": "2026-11-26"
   },
+  "/en/about.html": {
+   "fingerprint": "d5c867285a8d95cd85b6",
+   "lastmod": "2026-12-04"
+  },
   "/pl/": {
-   "fingerprint": "632252e339ecc3714fc4",
+   "fingerprint": "15bc130715ba38a8f3f1",
    "lastmod": "2026-12-04"
   },
   "/pl/schedule.html": {
-   "fingerprint": "7e8787a8c1a8996ef560",
+   "fingerprint": "31e3e6a8596b57c5fd5b",
    "lastmod": "2026-12-04"
   },
   "/pl/history.html": {
@@ -193,12 +205,16 @@
    "fingerprint": "192c9b60fc67e78fd04c",
    "lastmod": "2026-11-26"
   },
+  "/pl/about.html": {
+   "fingerprint": "39a0661ef6c1a476bb70",
+   "lastmod": "2026-12-04"
+  },
   "/de/": {
-   "fingerprint": "34a7b5db9585dd93137a",
+   "fingerprint": "ef15789f9751c9444336",
    "lastmod": "2026-12-04"
   },
   "/de/schedule.html": {
-   "fingerprint": "c62dccfb989fa76c6d82",
+   "fingerprint": "5cfb4e0ef68a4b42aedc",
    "lastmod": "2026-12-04"
   },
   "/de/history.html": {
@@ -241,12 +257,16 @@
    "fingerprint": "255669ac56c2632f2382",
    "lastmod": "2026-11-26"
   },
+  "/de/about.html": {
+   "fingerprint": "a08c852f2e06674fc9b8",
+   "lastmod": "2026-12-04"
+  },
   "/uk/": {
-   "fingerprint": "eaae3bdd5e75c758d397",
+   "fingerprint": "057b0d34d61da5217cfd",
    "lastmod": "2026-12-04"
   },
   "/uk/schedule.html": {
-   "fingerprint": "6dcb53b2055eeaffe5e8",
+   "fingerprint": "998673885589102939c6",
    "lastmod": "2026-12-04"
   },
   "/uk/history.html": {
@@ -288,6 +308,10 @@
   "/uk/privacy.html": {
    "fingerprint": "38d3733aef5cc10d717d",
    "lastmod": "2026-11-26"
+  },
+  "/uk/about.html": {
+   "fingerprint": "66d5239ea9bc12923208",
+   "lastmod": "2026-12-04"
   },
   "/ru/library/ananiya-i-sapfira-pravda-serdca-i-svyatost-cerkvi.html": {
    "fingerprint": "11bd3daaeffe64abc68b",

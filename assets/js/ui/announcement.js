@@ -1,4 +1,4 @@
-import { $, show } from './dom.js?v=efafe5cc0a';
+import { $, show } from './dom.js?v=4a3d2407d0';
 
 /** Today's date in Vilnius as YYYY-MM-DD, whatever the visitor's clock zone. */
 function vilniusToday() {

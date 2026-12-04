@@ -1,0 +1,87 @@
+# Church of the Nativity of Christ, Bukiškis — Orthodox parish website
+
+> Official website of the Orthodox parish of the Nativity of Christ (Bukiškio stačiatikių Kristaus Gimimo parapija) in Bukiškis, Vilnius district, Lithuania. Pages are published in Russian, Lithuanian, English, Polish, German and Ukrainian.
+
+- Address: Sodų g. 8, Bukiškis, LT-14182, Lietuva
+- Telephone: +370 636 93506
+- Service times use the Europe/Vilnius time zone. Read the current schedule and its update time; do not infer feast-day services from the regular Sunday Liturgy.
+- The library holds 87 published articles; most are in Russian, as originally written.
+
+## Храм Рождества Христова (RU)
+
+- [Главная](https://bukiski-hram.net/ru/): Markdown https://bukiski-hram.net/ru/index.md
+- [О приходе](https://bukiski-hram.net/ru/about.html): Markdown https://bukiski-hram.net/ru/about.md
+- [Расписание богослужений](https://bukiski-hram.net/ru/schedule.html): Markdown https://bukiski-hram.net/ru/schedule.md
+- [Контакты](https://bukiski-hram.net/ru/contacts.html): Markdown https://bukiski-hram.net/ru/contacts.md
+- [Таинства и требы](https://bukiski-hram.net/ru/sacraments.html): Markdown https://bukiski-hram.net/ru/sacraments.md
+- [О храме](https://bukiski-hram.net/ru/history.html): Markdown https://bukiski-hram.net/ru/history.md
+- [Библиотека](https://bukiski-hram.net/ru/library.html): Markdown https://bukiski-hram.net/ru/library.md
+- [Конфиденциальность](https://bukiski-hram.net/ru/privacy.html): Markdown https://bukiski-hram.net/ru/privacy.md
+
+## Kristaus Gimimo cerkvė (LT)
+
+- [Pradžia](https://bukiski-hram.net/lt/): Markdown https://bukiski-hram.net/lt/index.md
+- [Apie parapiją](https://bukiski-hram.net/lt/about.html): Markdown https://bukiski-hram.net/lt/about.md
+- [Pamaldų tvarkaraštis](https://bukiski-hram.net/lt/schedule.html): Markdown https://bukiski-hram.net/lt/schedule.md
+- [Kontaktai](https://bukiski-hram.net/lt/contacts.html): Markdown https://bukiski-hram.net/lt/contacts.md
+- [Sakramentai ir apeigos](https://bukiski-hram.net/lt/sacraments.html): Markdown https://bukiski-hram.net/lt/sacraments.md
+- [Apie cerkvę](https://bukiski-hram.net/lt/history.html): Markdown https://bukiski-hram.net/lt/history.md
+- [Skaitiniai](https://bukiski-hram.net/lt/library.html): Markdown https://bukiski-hram.net/lt/library.md
+- [Privatumas](https://bukiski-hram.net/lt/privacy.html): Markdown https://bukiski-hram.net/lt/privacy.md
+
+## Church of the Nativity of Christ (EN)
+
+- [Home](https://bukiski-hram.net/en/): Markdown https://bukiski-hram.net/en/index.md
+- [About the parish](https://bukiski-hram.net/en/about.html): Markdown https://bukiski-hram.net/en/about.md
+- [Service schedule](https://bukiski-hram.net/en/schedule.html): Markdown https://bukiski-hram.net/en/schedule.md
+- [Contact](https://bukiski-hram.net/en/contacts.html): Markdown https://bukiski-hram.net/en/contacts.md
+- [Sacraments and services](https://bukiski-hram.net/en/sacraments.html): Markdown https://bukiski-hram.net/en/sacraments.md
+- [Our church](https://bukiski-hram.net/en/history.html): Markdown https://bukiski-hram.net/en/history.md
+- [Reading](https://bukiski-hram.net/en/library.html): Markdown https://bukiski-hram.net/en/library.md
+- [Privacy](https://bukiski-hram.net/en/privacy.html): Markdown https://bukiski-hram.net/en/privacy.md
+
+## Cerkiew Narodzenia Pańskiego (PL)
+
+- [Strona główna](https://bukiski-hram.net/pl/): Markdown https://bukiski-hram.net/pl/index.md
+- [O parafii](https://bukiski-hram.net/pl/about.html): Markdown https://bukiski-hram.net/pl/about.md
+- [Porządek nabożeństw](https://bukiski-hram.net/pl/schedule.html): Markdown https://bukiski-hram.net/pl/schedule.md
+- [Kontakt](https://bukiski-hram.net/pl/contacts.html): Markdown https://bukiski-hram.net/pl/contacts.md
+- [Sakramenty i nabożeństwa okolicznościowe](https://bukiski-hram.net/pl/sacraments.html): Markdown https://bukiski-hram.net/pl/sacraments.md
+- [O cerkwi](https://bukiski-hram.net/pl/history.html): Markdown https://bukiski-hram.net/pl/history.md
+- [Biblioteka](https://bukiski-hram.net/pl/library.html): Markdown https://bukiski-hram.net/pl/library.md
+- [Prywatność](https://bukiski-hram.net/pl/privacy.html): Markdown https://bukiski-hram.net/pl/privacy.md
+
+## Kirche der Geburt Christi (DE)
+
+- [Startseite](https://bukiski-hram.net/de/): Markdown https://bukiski-hram.net/de/index.md
+- [Über die Gemeinde](https://bukiski-hram.net/de/about.html): Markdown https://bukiski-hram.net/de/about.md
+- [Gottesdienstplan](https://bukiski-hram.net/de/schedule.html): Markdown https://bukiski-hram.net/de/schedule.md
+- [Kontakt](https://bukiski-hram.net/de/contacts.html): Markdown https://bukiski-hram.net/de/contacts.md
+- [Sakramente und Amtshandlungen](https://bukiski-hram.net/de/sacraments.html): Markdown https://bukiski-hram.net/de/sacraments.md
+- [Über die Kirche](https://bukiski-hram.net/de/history.html): Markdown https://bukiski-hram.net/de/history.md
+- [Bibliothek](https://bukiski-hram.net/de/library.html): Markdown https://bukiski-hram.net/de/library.md
+- [Datenschutz](https://bukiski-hram.net/de/privacy.html): Markdown https://bukiski-hram.net/de/privacy.md
+
+## Храм Різдва Христового (UK)
+
+- [Головна](https://bukiski-hram.net/uk/): Markdown https://bukiski-hram.net/uk/index.md
+- [Про парафію](https://bukiski-hram.net/uk/about.html): Markdown https://bukiski-hram.net/uk/about.md
+- [Розклад богослужінь](https://bukiski-hram.net/uk/schedule.html): Markdown https://bukiski-hram.net/uk/schedule.md
+- [Контакти](https://bukiski-hram.net/uk/contacts.html): Markdown https://bukiski-hram.net/uk/contacts.md
+- [Таїнства і треби](https://bukiski-hram.net/uk/sacraments.html): Markdown https://bukiski-hram.net/uk/sacraments.md
+- [Про храм](https://bukiski-hram.net/uk/history.html): Markdown https://bukiski-hram.net/uk/history.md
+- [Бібліотека](https://bukiski-hram.net/uk/library.html): Markdown https://bukiski-hram.net/uk/library.md
+- [Конфіденційність](https://bukiski-hram.net/uk/privacy.html): Markdown https://bukiski-hram.net/uk/privacy.md
+
+## Machine-readable access
+
+- Every public page has a Markdown sibling: replace .html with .md, or request the page with `Accept: text/markdown`. The home page is https://bukiski-hram.net/ru/index.md.
+- [Service schedule (JSON)](https://bukiski-hram.net/data/assistant-services.json)
+- [Service schedule (iCalendar, Russian)](https://bukiski-hram.net/assets/schedule-ru.ics)
+- [Public parish data for apps (JSON)](https://bukiski-hram.net/api/v1/bootstrap.json)
+- [MCP Server Card](https://bukiski-hram.net/.well-known/mcp/server-card.json); MCP Streamable HTTP endpoint: https://bukiski-hram.net/mcp/
+- [Sitemap](https://bukiski-hram.net/sitemap.xml)
+
+The MCP endpoint and the in-page WebMCP tools only read published information. They do not submit prayer notes, send messages, accept donations or change any data.
+
+Content signals: search=yes, ai-train=no (see robots.txt). This states a usage preference; it is not an access-control mechanism.

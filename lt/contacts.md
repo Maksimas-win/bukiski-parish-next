@@ -1,0 +1,85 @@
+# Kontaktai
+
+> Bukiškio Kristaus Gimimo cerkvės prie Vilniaus adresas ir telefonas. Sužinokite, kaip atvykti į cerkvę ir susisiekti su kunigu prieš apsilankymą.
+
+Source: https://bukiski-hram.net/lt/contacts.html
+Language: lt
+
+Apsilankymas
+
+Laukiame jūsų Bukiškyje. Prieš vykdami pasitikrinkite pamaldų laiką ir galimybę apsilankyti.
+
+## Kristaus Gimimo cerkvė
+
+**Cerkvės adresas**
+Sodų g. 8, Bukiškis, LT-14182, Lietuva
+
+**Telefonas**
+[+370 636 93506](tel:+37063693506)
+
+[Planuoti maršrutą](https://www.google.com/maps/dir/?api=1&destination=54.76091%2C25.207621) [Atverti žemėlapį](https://www.openstreetmap.org/?mlat=54.76091&mlon=25.207621#map=17/54.76091/25.207621) [Išsaugoti kontaktą (.vcf)](https://bukiski-hram.net/assets/parish.vcf)
+
+Pamaldų dienomis cerkvė atidaryta nuo 07:45.
+
+Žemėlapis išorinėje svetainėje atsidarys tik paspaudus nuorodą.
+
+Palyginta su parapijos svetaine: 2026 m. spalio 11 d. [Šaltinis](https://bukiski-hram.net/kontaktai-hram-rozhdestva-hristova)
+
+Sodų g. 8, Bukiškis
+
+## Parapijos dokumentai ir rekvizitai
+
+**Gavėjas**
+Bukiškio stačiatikių Kristaus Gimimo parapija
+
+**Organizacijos kodas**
+301004570
+
+**Pažymėjimo išdavimo data**
+2007 m. rugpjūčio 13 d.
+
+[Parapijos registravimo pažymėjimas (JPG)](https://bukiski-hram.net/assets/img/parish/parish-registration-2007.jpg)
+
+Būkime ryšyje
+
+## Parapija socialiniuose tinkluose
+
+Sekite parapijos naujienas.
+
+- [Telegram @bukhram Atidaryti](https://t.me/bukhram)
+- [Facebook bukiski Atidaryti](https://www.facebook.com/bukiski)
+- [Instagram @bukhram1863 Atidaryti](https://www.instagram.com/bukhram1863/)
+
+## Viešasis transportas
+
+Maršrutai nurodyti pagal ankstesnę parapijos svetainę. Prieš kelionę patikrinkite tvarkaraštį pas vežėją: jis gali keistis.
+
+### Autobusai
+
+- 57 [Fabijoniškių žiedas – Bukiškis](https://www.stops.lt/vilnius/#bus/57/a-b)
+- 87 [Ateities g. – Molėtų pl. – Riešė – Bendorėliai – Šeškinė](https://www.stops.lt/vilnius/#bus/87/a-b)
+- 110 [Vilniaus autobusų stotis – Brinkiškės](https://moovitapp.com/index/lt/vie%C5%A1asis_transportas-line-110-Vilnius-2863-3764883-200184546-0)
+- 124 [Šeškinės poliklinika – Karvys](https://moovitapp.com/index/lt/vie%C5%A1asis_transportas-line-124-Vilnius-2863-3764883-200184214-0)
+- 127 [Vilniaus autobusų stotis – Širvintos](https://moovitapp.com/index/lt/vie%C5%A1asis_transportas-line-127-Vilnius-2863-3764883-200184862-0)
+
+**Stotelė:** Bukiškių st., 1-iosios Bukiškės
+
+### Automobiliu
+
+Nuo prekybos centro BIG (Ukmergės g. 369) iki cerkvės – apie 6 minutes, nuo Fabijoniškių – apie 5 km.
+
+[JUDU](https://judu.lt/viesojo-transporto-keleiviams/marsrutai/) [stops.lt](https://www.stops.lt/vilnius/)
+
+Cerkvės klebonas
+
+## kun. Maksim Krutolevič
+
+Su kunigu galima pasikalbėti po pamaldų cerkvėje arba telefonu.
+
+[+370 636 93506](tel:+37063693506) [Rašyti per WhatsApp](https://wa.me/37063693506)
+
+[Asmeninė svetainė](https://maksimas.name/)
+
+---
+
+[Apie parapiją](https://bukiski-hram.net/lt/about.html) · [Pamaldų tvarkaraštis](https://bukiski-hram.net/lt/schedule.html) · [Kontaktai](https://bukiski-hram.net/lt/contacts.html) · [Privatumas](https://bukiski-hram.net/lt/privacy.html)

@@ -5,9 +5,9 @@
 // helper with progress, copy buttons with their own confirmation, the answer
 // search, share and print, and the WebGL figure when the browser allows it.
 
-import { $, $$, show, fill, prefersReducedMotion } from '../ui/dom.js?v=efafe5cc0a';
-import { toast } from '../ui/toast.js?v=efafe5cc0a';
-import { parseAmountToCents, supportCents, transferableSupportCents, campaignPhase, formatCents } from './gpm/math.js?v=efafe5cc0a';
+import { $, $$, show, fill, prefersReducedMotion } from '../ui/dom.js?v=4a3d2407d0';
+import { toast } from '../ui/toast.js?v=4a3d2407d0';
+import { parseAmountToCents, supportCents, transferableSupportCents, campaignPhase, formatCents } from './gpm/math.js?v=4a3d2407d0';
 
 /** Today's calendar date in Lithuania, so the state flips at Vilnius midnight. */
 function vilniusToday() {
@@ -248,5 +248,5 @@ export function init() {
   initSteps();
   initFaq();
   initShare();
-  import('./gpm/hero.js?v=efafe5cc0a').then(hero => hero.init()).catch(() => {});
+  import('./gpm/hero.js?v=4a3d2407d0').then(hero => hero.init()).catch(() => {});
 }

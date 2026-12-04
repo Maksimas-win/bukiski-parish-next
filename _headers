@@ -5,6 +5,7 @@
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Link: <https://bukiski-hram.net/llms.txt>; rel="describedby"; type="text/plain", <https://bukiski-hram.net/.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"
 
 /*.html
   Cache-Control: no-cache
