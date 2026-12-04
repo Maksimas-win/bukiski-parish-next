@@ -15,7 +15,7 @@ import { PAGE_DATES_FILE, contentFingerprint, lastmodOf, loadPageDates, pageDate
 import { renderDocument } from './lib/layout.mjs';
 import { homePage } from './lib/pages/home.mjs';
 import { schedulePage } from './lib/pages/schedule.mjs';
-import { contactsPage, historyPage, sacramentsPage, galleryPage, supportPage, privacyPage, notFoundPage } from './lib/pages/parish.mjs';
+import { contactsPage, historyPage, sacramentsPage, galleryPage, supportPage, privacyPage, aboutPage, notFoundPage } from './lib/pages/parish.mjs';
 import { lightboxDialog as galleryLightbox } from './lib/pages/article.mjs';
 import { notesPage } from './lib/pages/notes.mjs';
 import { libraryPage, newsPage } from './lib/pages/library.mjs';
@@ -26,6 +26,7 @@ import { CALENDAR_BOOK, CALENDAR_BOOK_PATH, calendarBookPage } from './lib/pages
 import { documentPage, loadDocument } from './lib/pages/document.mjs';
 import { appBootstrap } from './lib/app-bootstrap.mjs';
 import * as outputs from './lib/outputs.mjs';
+import * as agents from './lib/agents.mjs';
 import { announcementActive, announcementPage, announcementPath } from './lib/announcement.mjs';
 
 const site = await loadSite();
@@ -127,7 +128,8 @@ function addCorePages() {
       notes: () => notesPage(site, lang, t),
       support: () => supportPage(site, lang, t),
       gpm: () => gpmPage(site, lang, t),
-      privacy: () => privacyPage(site, lang, t)
+      privacy: () => privacyPage(site, lang, t),
+      about: () => aboutPage(site, lang, t)
     };
     const gpm = gpmMeta(site, lang);
     for (const pageId of CORE_PAGES) {
@@ -351,6 +353,39 @@ await writeOutput('.htaccess', outputs.htaccess(site, catalog.redirects, RETIRED
 await writeOutput('assets/parish.vcf', outputs.contactCard(site));
 for (const lang of site.languages) await writeOutput(`assets/schedule-${lang}.ics`, outputs.scheduleCalendar(site, lang));
 
+// --- Agent access: Markdown siblings, llms.txt, MCP (docs/AGENT_ACCESS.md) ---
+
+async function writeAgentResources() {
+  const resources = [];
+  for (const [path, route] of routes) {
+    if (!outputs.inSitemap([path, route])) continue;
+    const page = pageDefinitions.get(path);
+    const { title, markdown } = agents.pageMarkdown(site, route, agents.footerLinks(site, page.uiLocale ?? route.lang));
+    const file = agents.markdownPath(path);
+    await writeOutput(`.${file}`, markdown);
+    // Other indexable addresses of the same page (the root serves the Russian home).
+    const aliases = [...routes].filter(([other, alias]) => other !== path && alias.canonicalPath === path && !alias.noindex).map(([other]) => other);
+    resources.push({
+      uri: site.canonical(file),
+      url: site.canonical(path),
+      name: file.slice(1, -3),
+      title,
+      language: route.lang,
+      path: file.slice(1),
+      mimeType: 'text/markdown',
+      ...(aliases.length ? { aliases: aliases.map(alias => site.base + alias) } : {})
+    });
+    for (const alias of aliases) await writeOutput(`.${agents.markdownPath(alias)}`, markdown);
+  }
+  resources.sort((a, b) => a.uri.localeCompare(b.uri));
+  await writeOutput('llms.txt', agents.llmsTxt(site, resources));
+  await cp(resolve(ROOT, 'server/mcp'), resolve(DIST, 'mcp'), { recursive: true });
+  await writeOutput('mcp/catalog.json', agents.mcpCatalog(resources));
+  await writeOutput('.well-known/mcp/server-card.json', agents.serverCard(site));
+  return resources;
+}
+const agentResources = await writeAgentResources();
+
 // Files kept in the repository for review. They depend only on committed
 // content, never on the environment of a particular build.
 await writeFile(resolve(ROOT, 'deploy/bukiski-hram-org.htaccess'), outputs.orgDomainHtaccess(site));
@@ -366,6 +401,7 @@ await writeOutput('build-info.json', JSON.stringify({
   sourcePages: site.pages.length,
   generatedPages: routes.size,
   documents: documentFiles.length,
+  markdownPages: agentResources.length,
   pageDates: pageHistory ? 'previous publication' : 'publication dates only',
   confirmedServices: site.schedule.events.length,
   sourceUpdatedAt: site.schedule.sourceUpdatedAt

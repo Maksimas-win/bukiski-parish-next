@@ -4,6 +4,7 @@ import { html, attrs, raw } from './html.mjs';
 import { icon, socialIcon, svgDefs } from './icons.mjs';
 import { LANGUAGE_NAMES } from './pages/library.mjs';
 import { structuredData } from './structured-data.mjs';
+import { markdownPath } from './agents.mjs';
 import { externalLink, siteLink } from './components.mjs';
 import { announcementStrip } from './announcement.mjs';
 import { thanksDialog, thanksFooterLink } from './thanks.mjs';
@@ -30,7 +31,7 @@ export function contentSecurityPolicy(site) {
 }
 
 const NAVIGATION = ['schedule', 'history', 'sacraments', 'library', 'notes', 'contacts'];
-const FOOTER_NAVIGATION = ['schedule', 'notes', 'sacraments', 'gallery', 'support', 'gpm', 'news', 'library', 'privacy'];
+const FOOTER_NAVIGATION = ['about', 'schedule', 'notes', 'sacraments', 'gallery', 'support', 'gpm', 'news', 'library', 'privacy'];
 const OG_LOCALES = { ru: 'ru_RU', lt: 'lt_LT', en: 'en_GB', pl: 'pl_PL', de: 'de_DE', uk: 'uk_UA' };
 
 /** Every site language, each in its own name, linking to this page in that language. */
@@ -155,6 +156,10 @@ export function renderDocument(site, page) {
   if (!noindex) {
     const jsonld = structuredData(site, t, uiLocale, { ...page, pageId, title, canonicalPath });
     if (jsonld) alternateLinks.push(raw(jsonld));
+  }
+  // Indexable pages have a Markdown sibling for agents (scripts/lib/agents.mjs).
+  if (!noindex && !noFollow) {
+    alternateLinks.push(html`<link rel="alternate" type="text/markdown" href="${site.url(markdownPath(canonicalPath))}">`);
   }
 
   const values = {

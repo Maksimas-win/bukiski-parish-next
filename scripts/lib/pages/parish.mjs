@@ -160,6 +160,37 @@ export function supportPage(site, lang, t) {
   </section>`;
 }
 
+/**
+ * Who the parish is, from facts already published elsewhere on the site
+ * (settings.json, history, contacts). Linked from every footer.
+ */
+export function aboutPage(site, lang, t) {
+  const { settings } = site;
+  const sections = [
+    ['history', t.historyMore],
+    ['schedule', t.allServices],
+    ['sacraments', t.sacraments],
+    ['contacts', t.directions],
+    ['support', t.support],
+    ['privacy', t.privacy]
+  ];
+  return html`${pageHead({ title: t.about, intro: t.aboutIntro, site, page: 'about', t })}
+  <section class="shell prose prose--narrow">
+    ${t.aboutText.map(text => html`<p>${text}</p>`)}
+    <dl class="facts">
+      <div><dt>${t.addressLabel}</dt><dd>${settings.address}</dd></div>
+      <div><dt>${t.phoneLabel}</dt><dd><a class="facts__phone" href="tel:${settings.phone}">${settings.phoneDisplay}</a></dd></div>
+      <div><dt>${t.aboutLegalName}</dt><dd>${settings.legalName}</dd></div>
+      <div><dt>${t.orgCode}</dt><dd>${settings.organizationCode}</dd></div>
+    </dl>
+    <h2>${t.eyebrowExplore}</h2>
+    <ul>${sections.map(([id, label]) => html`<li>${siteLink(site, site.route(lang, id), label)}</li>`)}</ul>
+  </section>
+  <section class="shell services-grid">
+    ${rectorCard(site, lang, t)}
+  </section>`;
+}
+
 export function privacyPage(site, lang, t) {
   const onGitHubPages = new URL(site.origin).hostname.endsWith('.github.io');
   const analytics = ANALYTICS_TEXT[lang];
