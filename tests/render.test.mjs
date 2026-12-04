@@ -61,14 +61,15 @@ test('Numbered section titles become headings only when they are clearly titles'
 
 test('Production robots.txt lets crawlers reach noindex pages; previews block everything', () => {
   const site = { production: true, canonical: path => `https://bukiski-hram.org${path}` };
-  assert.equal(robots(site), 'User-agent: *\nAllow: /\nSitemap: https://bukiski-hram.org/sitemap.xml\n');
+  // Content Signals (contentsignals.org): usage preference inside the user-agent group.
+  assert.equal(robots(site), 'User-agent: *\nContent-Signal: search=yes, ai-train=no\nAllow: /\nSitemap: https://bukiski-hram.org/sitemap.xml\n');
   assert.doesNotMatch(robots(site), /Disallow/);
   assert.equal(robots({ ...site, production: false }), 'User-agent: *\nDisallow: /\n');
 });
 
 test('Host configuration is derived from committed settings', () => {
   const redirects = [{ from: '/', to: '/ru/' }, { from: '/podat-zapisku', to: '/ru/notes.html' }];
-  const preview = { base: '/bukiski-parish-next', productionOrigin: 'https://bukiski-hram.net', documentDelivery: 'direct', settings: {} };
+  const preview = { base: '/bukiski-parish-next', productionOrigin: 'https://bukiski-hram.net', documentDelivery: 'direct', settings: {}, canonical: path => `https://maksimas-win.github.io/bukiski-parish-next${path}` };
   const org = orgDomainHtaccess({ ...preview, productionOrigin: 'https://bukiski-hram.net' });
   assert.match(org, /RewriteRule \^\(\.\*\)\$ https:\/\/bukiski-hram\.net\/\$1 \[R=301,L,NE\]/);
   assert.doesNotMatch(org, /bukiski-parish-next/);
@@ -77,7 +78,7 @@ test('Host configuration is derived from committed settings', () => {
   const current = htaccess(preview, redirects);
   assert.match(current, /RewriteRule \^podat-zapisku\/\?\$ \/bukiski-parish-next\/ru\/notes\.html \[R=301,L,NE\]/);
   assert.match(current, /<FilesMatch "\\\.\(pdf\|doc\)\$">\nHeader set X-Robots-Tag "noindex, nofollow"/);
-  assert.match(current, /<FilesMatch "\\\.\(html\|json\|ics\|vcf\|xml\|txt\)\$">\nHeader set Cache-Control "no-cache"/);
+  assert.match(current, /<FilesMatch "\\\.\(html\|json\|ics\|vcf\|xml\|txt\|md\)\$">\nHeader set Cache-Control "no-cache"/);
   assert.doesNotMatch(htaccess({ ...preview, documentDelivery: 'envelope' }, redirects), /FilesMatch "\\\.\(pdf\|doc\)/);
   assert.match(current, /X-Robots-Tag "noindex, nofollow" env=preview_site/);
 });

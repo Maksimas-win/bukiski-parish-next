@@ -1,7 +1,8 @@
 // Non-HTML outputs: crawler files, host configuration, calendar and contact files.
 
-import { icsCalendar } from '../../assets/js/domain.js';
+import { icsCalendar, SITE_LANGUAGES } from '../../assets/js/domain.js';
 import { contentSecurityPolicy } from './layout.mjs';
+import { CONTENT_SIGNAL } from './agents.mjs';
 
 const securityHeaders = site => [
   ['Content-Security-Policy', `${contentSecurityPolicy(site)}; frame-ancestors 'none'`],
@@ -18,7 +19,7 @@ const securityHeaders = site => [
 // content does, so they may be cached for a long time. HTML and data must be
 // revalidated so that a new schedule is seen at once.
 const CACHE_RULES = [
-  ['html|json|ics|vcf|xml|txt', 'no-cache'],
+  ['html|json|ics|vcf|xml|txt|md', 'no-cache'],
   ['css|js|woff2', 'public, max-age=31536000, immutable'],
   ['webp|jpg|jpeg|png|gif|svg', 'public, max-age=2592000']
 ];
@@ -43,9 +44,12 @@ export function sitemap(site, routes) {
  */
 export function robots(site) {
   return site.production
-    ? `User-agent: *\nAllow: /\nSitemap: ${site.canonical('/sitemap.xml')}\n`
+    ? `User-agent: *\nContent-Signal: ${CONTENT_SIGNAL}\nAllow: /\nSitemap: ${site.canonical('/sitemap.xml')}\n`
     : 'User-agent: *\nDisallow: /\n';
 }
+
+/** RFC 8288 Link header: where agents find llms.txt and the MCP Server Card. */
+export const discoveryLinks = site => `<${site.canonical('/llms.txt')}>; rel="describedby"; type="text/plain", <${site.canonical('/.well-known/mcp/server-card.json')}>; rel="service-desc"; type="application/json"`;
 
 /**
  * Apache configuration for the new site. `gone` lists old addresses that never
@@ -70,7 +74,19 @@ export function htaccess(site, redirects, gone = []) {
     'RewriteCond %{THE_REQUEST} \\s/+(?:[^\\s?]*/)?index\\.html(?:[\\s?]|$) [NC]',
     `RewriteRule ^(.*/)?index\\.html$ ${base}/$1 [R=301,L,NE]`
   ].join('\n');
-  return `Options -Indexes\n<IfModule mod_setenvif.c>\nSetEnvIfNoCase Host "\\.hostingersite\\.com$" preview_site\n</IfModule>\n<IfModule mod_headers.c>\n${headers}\nHeader always set X-Robots-Tag "noindex, nofollow" env=preview_site\n${caching}\n${documents}</IfModule>\n\n<IfModule mod_rewrite.c>\nRewriteEngine On\nRewriteRule (^|/)\\.git(?:/|$) - [F,L,NC]\n${canonicalHost}\n${rules}\n</IfModule>\nErrorDocument 404 ${base}/404.html\nErrorDocument 410 ${base}/404.html\n`;
+  // Agent access (docs/AGENT_ACCESS.md). A public page requested with
+  // Accept: text/markdown goes to the PHP responder, which compares q-values
+  // and answers with the prebuilt Markdown sibling or the same HTML page.
+  const agents = [
+    'RewriteRule ^mcp/server-card$ .well-known/mcp/server-card.json [L]',
+    'RewriteCond %{HTTP_ACCEPT} text/markdown [NC]',
+    `RewriteRule ^(?:(?:${SITE_LANGUAGES.join('|')})/(?:[a-z0-9-]+/)*(?:[a-z0-9-]+\\.html)?)?$ mcp/representation.php [L]`
+  ].join('\n');
+  const discovery = [
+    `Header always set Link "${discoveryLinks(site).replaceAll('"', '\\"')}"`,
+    '<FilesMatch "\\.(html|md)$">\nHeader always merge Vary "Accept"\n</FilesMatch>'
+  ].join('\n');
+  return `Options -Indexes -MultiViews\nAddType text/markdown .md\nAddCharset UTF-8 .md .txt\n<IfModule mod_setenvif.c>\nSetEnvIfNoCase Host "\\.hostingersite\\.com$" preview_site\n</IfModule>\n<IfModule mod_headers.c>\n${headers}\nHeader always set X-Robots-Tag "noindex, nofollow" env=preview_site\n${caching}\n${documents}${discovery}\n</IfModule>\n\n<IfModule mod_rewrite.c>\nRewriteEngine On\nRewriteRule (^|/)\\.git(?:/|$) - [F,L,NC]\n${canonicalHost}\n${rules}\n${agents}\n</IfModule>\nErrorDocument 404 ${base}/404.html\nErrorDocument 410 ${base}/404.html\n`;
 }
 
 /**
@@ -96,7 +112,7 @@ export function orgDomainHtaccess(site) {
 /** Cloudflare Pages / Netlify style headers. */
 export function headersFile(site) {
   const security = securityHeaders(site).map(([name, value]) => `  ${name}: ${value}`).join('\n');
-  return `/*\n${security}\n\n${site.base}/*.html\n  Cache-Control: no-cache\n\n${site.base}/assets/data/*\n  Cache-Control: no-cache\n`;
+  return `/*\n${security}\n  Link: ${discoveryLinks(site)}\n\n${site.base}/*.html\n  Cache-Control: no-cache\n\n${site.base}/assets/data/*\n  Cache-Control: no-cache\n`;
 }
 
 export function redirectsFile(site, redirects) {

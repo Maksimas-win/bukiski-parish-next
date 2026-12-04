@@ -15,6 +15,7 @@
     "notes": "Подать записку",
     "support": "Помочь приходу",
     "privacy": "Конфиденциальность",
+    "about": "О приходе",
     "skip": "Перейти к содержанию",
     "menu": "Меню",
     "languages": "Выбрать язык",
@@ -162,6 +163,11 @@
         "Предполагаемый оператор — Bukiškio stačiatikių Kristaus Gimimo parapija. До запуска приход должен подтвердить оператора, правовые основания и канал обращений. Сейчас связаться с приходом можно по телефону +370 636 93506."
       ]
     ],
+    "aboutIntro": "Православный приход Рождества Христова находится в Букишках, в Вильнюсском районе Литвы. Храм — место общей молитвы, участия в богослужениях и пастырского общения.",
+    "aboutText": [
+      "Здесь совершаются Божественная литургия, Исповедь и Причастие. По вопросам крещения, венчания и других треб можно обратиться в приход. Даты и время служб опубликованы в расписании."
+    ],
+    "aboutLegalName": "Юридическое название",
     "newsIntro": "Материалы и объявления из приходского архива. Текущие изменения в богослужениях смотрите в расписании.",
     "footerLine": "Рады каждому, кто ищет путь к храму.",
     "rights": "Тексты и фотографии — приход и указанные авторы.",
@@ -333,7 +339,8 @@
       "notes": "Молитва Церкви",
       "support": "Пожертвования",
       "gallery": "Жизнь прихода",
-      "privacy": "Документы"
+      "privacy": "Документы",
+      "about": "Православный приход"
     },
     "nextService": "Ближайшая служба",
     "followingServices": "Следующие службы",
@@ -392,6 +399,7 @@
     "notes": "Pateikti maldos raštelį",
     "support": "Parama parapijai",
     "privacy": "Privatumas",
+    "about": "Apie parapiją",
     "skip": "Pereiti prie turinio",
     "menu": "Meniu",
     "languages": "Pasirinkti kalbą",
@@ -539,6 +547,11 @@
         "Numatomas valdytojas — Bukiškio stačiatikių Kristaus Gimimo parapija. Prieš paleidimą parapija turi patvirtinti valdytoją, teisinius pagrindus ir kreipimosi kanalą. Šiuo metu su parapija galima susisiekti telefonu +370 636 93506."
       ]
     ],
+    "aboutIntro": "Kristaus Gimimo stačiatikių parapija įsikūrusi Bukiškyje, Vilniaus rajone, Lietuvoje. Cerkvė yra bendros maldos, dalyvavimo pamaldose ir bendravimo su kunigu vieta.",
+    "aboutText": [
+      "Cerkvėje švenčiama Dieviškoji liturgija, klausoma išpažinčių ir teikiama Komunija. Dėl krikšto, santuokos ir kitų bažnytinių apeigų galima kreiptis į parapiją. Pamaldų datos ir laikas skelbiami tvarkaraštyje."
+    ],
+    "aboutLegalName": "Juridinis pavadinimas",
     "newsIntro": "Tekstai ir pranešimai iš parapijos archyvo. Aktualius pamaldų pakeitimus rasite tvarkaraštyje.",
     "footerLine": "Laukiame kiekvieno, ieškančio kelio į cerkvę.",
     "rights": "Tekstai ir nuotraukos — parapija ir nurodyti autoriai.",
@@ -710,7 +723,8 @@
       "notes": "Bažnyčios malda",
       "support": "Aukos",
       "gallery": "Parapijos gyvenimas",
-      "privacy": "Dokumentai"
+      "privacy": "Dokumentai",
+      "about": "Stačiatikių parapija"
     },
     "nextService": "Artimiausios pamaldos",
     "followingServices": "Kitos pamaldos",
@@ -769,6 +783,7 @@
     "notes": "Send a prayer request",
     "support": "Support the parish",
     "privacy": "Privacy",
+    "about": "About the parish",
     "skip": "Skip to content",
     "menu": "Menu",
     "languages": "Choose a language",
@@ -916,6 +931,11 @@
         "The intended controller is Bukiškio stačiatikių Kristaus Gimimo parapija. Before launch, the parish must confirm the controller, legal bases and contact channel. You can currently contact the parish on +370 636 93506."
       ]
     ],
+    "aboutIntro": "The Orthodox parish of the Nativity of Christ is in Bukiškis, Vilnius district, Lithuania. The church is a place for shared prayer, worship and pastoral conversation.",
+    "aboutText": [
+      "Divine Liturgy, Confession and Communion are celebrated here. Contact the parish about baptism, marriage and other church services. Service dates and times are published in the schedule."
+    ],
+    "aboutLegalName": "Legal name",
     "newsIntro": "Articles and announcements from the parish archive. See the service schedule for current changes.",
     "footerLine": "Welcoming everyone seeking a path to the church.",
     "rights": "Texts and photographs belong to the parish and credited authors.",
@@ -1087,7 +1107,8 @@
       "notes": "Prayer of the Church",
       "support": "Donations",
       "gallery": "Parish life",
-      "privacy": "Documents"
+      "privacy": "Documents",
+      "about": "Orthodox parish"
     },
     "nextService": "Next service",
     "followingServices": "Following services",
@@ -1146,6 +1167,7 @@
     "notes": "Złożyć karteczkę z imionami",
     "support": "Wesprzyj parafię",
     "privacy": "Prywatność",
+    "about": "O parafii",
     "skip": "Przejdź do treści",
     "menu": "Menu",
     "languages": "Wybierz język",
@@ -1293,6 +1315,11 @@
         "Planowanym administratorem jest Bukiškio stačiatikių Kristaus Gimimo parapija. Przed uruchomieniem parafia musi potwierdzić administratora, podstawy prawne i kanał kontaktu. Obecnie można kontaktować się z parafią pod numerem +370 636 93506."
       ]
     ],
+    "aboutIntro": "Prawosławna parafia Narodzenia Pańskiego znajduje się w Bukiszkach, w rejonie wileńskim na Litwie. Cerkiew jest miejscem wspólnej modlitwy, udziału w nabożeństwach i rozmowy duszpasterskiej.",
+    "aboutText": [
+      "W cerkwi sprawowana jest Boska Liturgia, można przystąpić do spowiedzi i Komunii Świętej. W sprawie chrztu, ślubu i innych posług cerkiewnych można skontaktować się z parafią. Daty i godziny nabożeństw są podane w porządku nabożeństw."
+    ],
+    "aboutLegalName": "Nazwa prawna",
     "newsIntro": "Materiały i ogłoszenia z archiwum parafii. Bieżące zmiany w nabożeństwach sprawdzaj w porządku nabożeństw.",
     "footerLine": "Witamy każdego, kto szuka drogi do cerkwi.",
     "rights": "Teksty i zdjęcia należą do parafii i wskazanych autorów.",
@@ -1464,7 +1491,8 @@
       "notes": "Modlitwa Cerkwi",
       "support": "Ofiary",
       "gallery": "Życie parafii",
-      "privacy": "Dokumenty"
+      "privacy": "Dokumenty",
+      "about": "Parafia prawosławna"
     },
     "nextService": "Najbliższe nabożeństwo",
     "followingServices": "Kolejne nabożeństwa",
@@ -1523,6 +1551,7 @@
     "notes": "Gebetsanliegen einreichen",
     "support": "Gemeinde unterstützen",
     "privacy": "Datenschutz",
+    "about": "Über die Gemeinde",
     "skip": "Zum Inhalt springen",
     "menu": "Menü",
     "languages": "Sprache wählen",
@@ -1670,6 +1699,11 @@
         "Vorgesehener Verantwortlicher ist die Bukiškio stačiatikių Kristaus Gimimo parapija. Vor dem Start muss die Gemeinde den Verantwortlichen, die Rechtsgrundlagen und den Kontaktweg bestätigen. Derzeit erreichen Sie die Gemeinde unter +370 636 93506."
       ]
     ],
+    "aboutIntro": "Die orthodoxe Gemeinde der Geburt Christi befindet sich in Bukiškis im Bezirk Vilnius in Litauen. Die Kirche ist ein Ort des gemeinsamen Gebets, der Teilnahme an den Gottesdiensten und des seelsorglichen Gesprächs.",
+    "aboutText": [
+      "Hier werden die Göttliche Liturgie, die Beichte und die Kommunion gefeiert. Wegen Taufe, Trauung und anderer Amtshandlungen können Sie sich an die Gemeinde wenden. Daten und Uhrzeiten der Gottesdienste stehen im Gottesdienstplan."
+    ],
+    "aboutLegalName": "Rechtlicher Name",
     "newsIntro": "Beiträge und Ankündigungen aus dem Gemeindearchiv. Aktuelle Änderungen der Gottesdienste finden Sie im Gottesdienstplan.",
     "footerLine": "Willkommen allen, die den Weg zur Kirche suchen.",
     "rights": "Texte und Fotos gehören der Gemeinde und den genannten Urhebern.",
@@ -1841,7 +1875,8 @@
       "notes": "Gebet der Kirche",
       "support": "Spenden",
       "gallery": "Gemeindeleben",
-      "privacy": "Dokumente"
+      "privacy": "Dokumente",
+      "about": "Orthodoxe Gemeinde"
     },
     "nextService": "Nächster Gottesdienst",
     "followingServices": "Weitere Gottesdienste",
@@ -1900,6 +1935,7 @@
     "notes": "Подати записку",
     "support": "Допомогти парафії",
     "privacy": "Конфіденційність",
+    "about": "Про парафію",
     "skip": "Перейти до змісту",
     "menu": "Меню",
     "languages": "Обрати мову",
@@ -2047,6 +2083,11 @@
         "Передбачуваним розпорядником даних є Bukiškio stačiatikių Kristaus Gimimo parapija. Перед запуском парафія має підтвердити розпорядника, правові підстави і канал зв’язку. Наразі з парафією можна зв’язатися за номером +370 636 93506."
       ]
     ],
+    "aboutIntro": "Православна парафія Різдва Христового розташована в Букішках, у Вільнюському районі Литви. Храм — місце спільної молитви, участі в богослужіннях і пастирського спілкування.",
+    "aboutText": [
+      "Тут звершуються Божественна літургія, Сповідь і Причастя. З питань хрещення, вінчання та інших треб можна звернутися до парафії. Дати й час богослужінь опубліковано в розкладі."
+    ],
+    "aboutLegalName": "Юридична назва",
     "newsIntro": "Матеріали й оголошення з парафіяльного архіву. Поточні зміни в богослужіннях дивіться в розкладі.",
     "footerLine": "Раді кожному, хто шукає шлях до храму.",
     "rights": "Тексти і фотографії — парафія і зазначені автори.",
@@ -2218,7 +2259,8 @@
       "notes": "Молитва Церкви",
       "support": "Пожертви",
       "gallery": "Життя парафії",
-      "privacy": "Документи"
+      "privacy": "Документи",
+      "about": "Православна парафія"
     },
     "nextService": "Найближча служба",
     "followingServices": "Наступні служби",

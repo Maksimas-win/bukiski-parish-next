@@ -16,7 +16,7 @@ export const DIST = resolve(ROOT, 'dist');
 if (relative(ROOT, DIST) !== 'dist') throw new Error('Unsafe output path');
 
 /** Sections that exist in every site language, in navigation order. */
-export const CORE_PAGES = ['home', 'schedule', 'history', 'sacraments', 'gallery', 'news', 'contacts', 'library', 'notes', 'support', 'gpm', 'privacy'];
+export const CORE_PAGES = ['home', 'schedule', 'history', 'sacraments', 'gallery', 'news', 'contacts', 'library', 'notes', 'support', 'gpm', 'privacy', 'about'];
 
 const DOCUMENT_DELIVERY = ['envelope', 'direct'];
 
