@@ -2151,10 +2151,34 @@ Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for
    - Галатам 4:4-7
    - Матфея 2:1-12
    [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=7&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
+5. Sunday, January 9
+   **08:00 Divine Liturgy**
+   29th Sunday after Pentecost
+   Church calendar
+   Given in Russian, as published in the parish calendar.
+   Old style (Julian): December 27
+   Неделя 29-я по Пятидесятнице, по Рождестве Христовом, богоотцев. Глас четвертый.
+   **Saints commemorated**
+   - Прав. Иосифа Обручника, Давида царя и Иакова, брата Господня (переходящее празднование в Неделю по Рождестве Христовом ).
+   - Ап. первомч. и архидиакона Стефана (ок. 34).
+   - Прп. Феодора Начертанного, исп., брата Феофана, творца канонов (ок. 840).
+   - Новосщмч. Тихона, архиеп. Воронежского и с ним 160 иереев (1919).
+   - Мц. Антонина (1937).
+   - Прп. Вонифатия Феофановского, Киевского (1871).
+   - Свт. Феодора, архиеп. Константинопольского (ок. 686).
+   - Обретение мощей прп. Ферапонта Белоезерского, Можайского (1514).
+   - Прп. Луки, монаха Триглийского.
+   - Св. Максима, еп. Александрийского (282).
+   - Св. Муриса и Фибанского легиона (Кандида, Иннокентия, Ексуперия и 6600 других) (302).
+   **Readings of the day**
+   - Иоанна 20:1-10 (на утрене. Евангелие 7-e)
+   - Галатам 1:11-19 (недели по Рождестве Xристовом)
+   - Матфея 2:13-23 (недели по Рождестве Xристовом)
+   [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=9&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 [Orthodox calendar 2027Daily readings and feasts in a book you can leaf through (in Russian).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-From the parish calendar. Source updated Dec 4, 2026, 11:21 PM (Vilnius time).
+From the parish calendar. Source updated Dec 5, 2026, 5:24 AM (Vilnius time).
 
 [Parish calendar](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=en) [Download schedule (.ics)](https://bukiski-hram.net/assets/schedule-en.ics) [Call the parish +370 636 93506](tel:+37063693506)
 

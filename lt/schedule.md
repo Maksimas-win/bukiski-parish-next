@@ -2151,10 +2151,34 @@ Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pam
    - Галатам 4:4-7
    - Матфея 2:1-12
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=7&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
+5. sausio 9 d., sekmadienis
+   **08:00 Dieviškoji liturgija**
+   29-asis sekmadienis po Sekminių
+   Bažnytinis kalendorius
+   Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
+   Pagal senąjį kalendorių: gruodžio 27 d.
+   Неделя 29-я по Пятидесятнице, по Рождестве Христовом, богоотцев. Глас четвертый.
+   **Šventųjų minėjimas**
+   - Прав. Иосифа Обручника, Давида царя и Иакова, брата Господня (переходящее празднование в Неделю по Рождестве Христовом ).
+   - Ап. первомч. и архидиакона Стефана (ок. 34).
+   - Прп. Феодора Начертанного, исп., брата Феофана, творца канонов (ок. 840).
+   - Новосщмч. Тихона, архиеп. Воронежского и с ним 160 иереев (1919).
+   - Мц. Антонина (1937).
+   - Прп. Вонифатия Феофановского, Киевского (1871).
+   - Свт. Феодора, архиеп. Константинопольского (ок. 686).
+   - Обретение мощей прп. Ферапонта Белоезерского, Можайского (1514).
+   - Прп. Луки, монаха Триглийского.
+   - Св. Максима, еп. Александрийского (282).
+   - Св. Муриса и Фибанского легиона (Кандида, Иннокентия, Ексуперия и 6600 других) (302).
+   **Dienos skaitiniai**
+   - Иоанна 20:1-10 (на утрене. Евангелие 7-e)
+   - Галатам 1:11-19 (недели по Рождестве Xристовом)
+   - Матфея 2:13-23 (недели по Рождестве Xристовом)
+   [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=9&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 [Stačiatikių kalendorius 2027Dienos skaitiniai ir šventės – knyga, kurią galima vartyti (rusų kalba).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-04 23:21 (Vilniaus laiku).
+Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-05 05:24 (Vilniaus laiku).
 
 [Parapijos kalendorius](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=lt) [Atsisiųsti tvarkaraštį (.ics)](https://bukiski-hram.net/assets/schedule-lt.ics) [Skambinti parapijai +370 636 93506](tel:+37063693506)
 

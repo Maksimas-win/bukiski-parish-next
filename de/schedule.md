@@ -2151,10 +2151,34 @@ Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgo
    - Галатам 4:4-7
    - Матфея 2:1-12
    [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=7&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
+5. Sonntag, 9. Januar
+   **08:00 Göttliche Liturgie**
+   29. Sonntag nach Pfingsten
+   Kirchenkalender
+   Auf Russisch, wie im Gemeindekalender veröffentlicht.
+   Nach dem alten Stil: 27. Dezember
+   Неделя 29-я по Пятидесятнице, по Рождестве Христовом, богоотцев. Глас четвертый.
+   **Gedächtnis der Heiligen**
+   - Прав. Иосифа Обручника, Давида царя и Иакова, брата Господня (переходящее празднование в Неделю по Рождестве Христовом ).
+   - Ап. первомч. и архидиакона Стефана (ок. 34).
+   - Прп. Феодора Начертанного, исп., брата Феофана, творца канонов (ок. 840).
+   - Новосщмч. Тихона, архиеп. Воронежского и с ним 160 иереев (1919).
+   - Мц. Антонина (1937).
+   - Прп. Вонифатия Феофановского, Киевского (1871).
+   - Свт. Феодора, архиеп. Константинопольского (ок. 686).
+   - Обретение мощей прп. Ферапонта Белоезерского, Можайского (1514).
+   - Прп. Луки, монаха Триглийского.
+   - Св. Максима, еп. Александрийского (282).
+   - Св. Муриса и Фибанского легиона (Кандида, Иннокентия, Ексуперия и 6600 других) (302).
+   **Lesungen des Tages**
+   - Иоанна 20:1-10 (на утрене. Евангелие 7-e)
+   - Галатам 1:11-19 (недели по Рождестве Xристовом)
+   - Матфея 2:13-23 (недели по Рождестве Xристовом)
+   [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=9&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 [Orthodoxer Kalender 2027Tageslesungen und Feste als Buch zum Durchblättern (auf Russisch).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Nach dem Gemeindekalender. Quelle aktualisiert 04.12.2026, 23:21 (Vilniuser Zeit).
+Nach dem Gemeindekalender. Quelle aktualisiert 05.12.2026, 05:24 (Vilniuser Zeit).
 
 [Gemeindekalender](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=de) [Gottesdienstplan herunterladen (.ics)](https://bukiski-hram.net/assets/schedule-de.ics) [Gemeinde anrufen +370 636 93506](tel:+37063693506)
 

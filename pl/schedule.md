@@ -2151,10 +2151,34 @@ Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąt
    - Галатам 4:4-7
    - Матфея 2:1-12
    [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=7&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
+5. niedziela, 9 stycznia
+   **08:00 Boska Liturgia**
+   29. niedziela po Pięćdziesiątnicy
+   Kalendarz cerkiewny
+   Podano po rosyjsku, tak jak w kalendarzu parafialnym.
+   Według starego stylu: 27 grudnia
+   Неделя 29-я по Пятидесятнице, по Рождестве Христовом, богоотцев. Глас четвертый.
+   **Wspomnienie świętych**
+   - Прав. Иосифа Обручника, Давида царя и Иакова, брата Господня (переходящее празднование в Неделю по Рождестве Христовом ).
+   - Ап. первомч. и архидиакона Стефана (ок. 34).
+   - Прп. Феодора Начертанного, исп., брата Феофана, творца канонов (ок. 840).
+   - Новосщмч. Тихона, архиеп. Воронежского и с ним 160 иереев (1919).
+   - Мц. Антонина (1937).
+   - Прп. Вонифатия Феофановского, Киевского (1871).
+   - Свт. Феодора, архиеп. Константинопольского (ок. 686).
+   - Обретение мощей прп. Ферапонта Белоезерского, Можайского (1514).
+   - Прп. Луки, монаха Триглийского.
+   - Св. Максима, еп. Александрийского (282).
+   - Св. Муриса и Фибанского легиона (Кандида, Иннокентия, Ексуперия и 6600 других) (302).
+   **Czytania dnia**
+   - Иоанна 20:1-10 (на утрене. Евангелие 7-e)
+   - Галатам 1:11-19 (недели по Рождестве Xристовом)
+   - Матфея 2:13-23 (недели по Рождестве Xристовом)
+   [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=9&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 [Kalendarz prawosławny 2027Czytania na każdy dzień i święta w książce, którą można kartkować (po rosyjsku).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Według kalendarza parafialnego. Źródło zaktualizowano 4 gru 2026, 23:21 (czas wileński).
+Według kalendarza parafialnego. Źródło zaktualizowano 5 gru 2026, 05:24 (czas wileński).
 
 [Kalendarz parafialny](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=pl) [Pobierz porządek nabożeństw (.ics)](https://bukiski-hram.net/assets/schedule-pl.ics) [Zadzwoń do parafii +370 636 93506](tel:+37063693506)
 
