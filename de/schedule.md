@@ -2148,7 +2148,7 @@ Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgo
 
 [Orthodoxer Kalender 2027Tageslesungen und Feste als Buch zum Durchblättern (auf Russisch).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Nach dem Gemeindekalender. Quelle aktualisiert 06.12.2026, 11:22 (Vilniuser Zeit).
+Nach dem Gemeindekalender. Quelle aktualisiert 06.12.2026, 17:22 (Vilniuser Zeit).
 
 [Gemeindekalender](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=de) [Gottesdienstplan herunterladen (.ics)](https://bukiski-hram.net/assets/schedule-de.ics) [Gemeinde anrufen +370 636 93506](tel:+37063693506)
 
