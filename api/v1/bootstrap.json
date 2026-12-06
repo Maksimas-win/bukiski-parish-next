@@ -78,39 +78,10 @@
     }
   },
   "schedule": {
-    "sourceUpdatedAt": "2026-12-06T03:25:23.755Z",
+    "sourceUpdatedAt": "2026-12-06T09:22:21.956Z",
     "maxAgeHours": 48,
     "stale": false,
     "items": [
-      {
-        "id": "svc-ff973fe3690d4f1d844c",
-        "start": "2026-12-06T06:00:00.000Z",
-        "type": "service",
-        "title": {
-          "ru": "Божественная литургия",
-          "lt": "Dieviškoji liturgija",
-          "en": "Divine Liturgy",
-          "pl": "Boska Liturgia",
-          "de": "Göttliche Liturgie",
-          "uk": "Божественна літургія"
-        },
-        "detailsUrl": {
-          "ru": "https://bukiski-hram.net/ru/schedule.html",
-          "lt": "https://bukiski-hram.net/lt/schedule.html",
-          "en": "https://bukiski-hram.net/en/schedule.html",
-          "pl": "https://bukiski-hram.net/pl/schedule.html",
-          "de": "https://bukiski-hram.net/de/schedule.html",
-          "uk": "https://bukiski-hram.net/uk/schedule.html"
-        },
-        "summary": {
-          "ru": "Неделя 27-я по Пятидесятнице",
-          "lt": "27-asis sekmadienis po Sekminių",
-          "en": "27th Sunday after Pentecost",
-          "pl": "27. niedziela po Pięćdziesiątnicy",
-          "de": "27. Sonntag nach Pfingsten",
-          "uk": "Неділя 27-ма по П’ятидесятниці"
-        }
-      },
       {
         "id": "svc-1822e6872f250c6e280c",
         "start": "2026-12-13T06:00:00.000Z",
@@ -412,6 +383,35 @@
           "pl": "Chrzest Pański. Objawienie Pańskie",
           "de": "Theophanie. Taufe des Herrn",
           "uk": "Хрещення Господнє. Богоявлення"
+        }
+      },
+      {
+        "id": "svc-3c34aae5307e935f29bb",
+        "start": "2027-01-24T06:00:00.000Z",
+        "type": "service",
+        "title": {
+          "ru": "Божественная литургия",
+          "lt": "Dieviškoji liturgija",
+          "en": "Divine Liturgy",
+          "pl": "Boska Liturgia",
+          "de": "Göttliche Liturgie",
+          "uk": "Божественна літургія"
+        },
+        "detailsUrl": {
+          "ru": "https://bukiski-hram.net/ru/schedule.html",
+          "lt": "https://bukiski-hram.net/lt/schedule.html",
+          "en": "https://bukiski-hram.net/en/schedule.html",
+          "pl": "https://bukiski-hram.net/pl/schedule.html",
+          "de": "https://bukiski-hram.net/de/schedule.html",
+          "uk": "https://bukiski-hram.net/uk/schedule.html"
+        },
+        "summary": {
+          "ru": "Неделя 34-я по Пятидесятнице",
+          "lt": "34-asis sekmadienis po Sekminių",
+          "en": "34th Sunday after Pentecost",
+          "pl": "34. niedziela po Pięćdziesiątnicy",
+          "de": "34. Sonntag nach Pfingsten",
+          "uk": "Неділя 34-та по П’ятидесятниці"
         }
       }
     ]

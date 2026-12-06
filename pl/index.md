@@ -25,37 +25,7 @@ Nabożeństwa
 
 [Otwórz porządek nabożeństw](https://bukiski-hram.net/pl/schedule.html)
 
-1. niedziela, 6 grudnia
-   **08:00 Boska Liturgia**
-   27. niedziela po Pięćdziesiątnicy
-   Kalendarz cerkiewny
-   Podano po rosyjsku, tak jak w kalendarzu parafialnym.
-   Według starego stylu: 23 listopada
-   Неделя 27-я по Пятидесятнице. Глас вторый.
-   **Wspomnienie świętych**
-   - Свт. Амфилохия, еп. Иконийского (после 394).
-   - Свт. Григория, еп. Акрагантийского в Сицилии (VI-VII).
-   - Блгв. вел. кн. Александра Невского, в схиме Алексия (1263).
-   - Свт. Митрофана, в схиме Макария, еп. Воронежского (1703).
-   - Прмч. Серафима (1931).
-   - Св. Иоанна исп (1932).
-   - Сщмчч. Бориса, еп. Ивановского, Елеазара пресвитера и мч. Александра (1937).
-   - Сщмч. архим. Григория (Перадзе) пострадавшего в Освенциме (1942) (Груз.).
-   - Мчч. Сисиния, еп. Кизического (III), и Феодора Антиохийского (IV).
-   - Прп. Исхириона, еп. в Египте и пустынника Скитского.
-   - Свт. Амфилохия, Киево-Печерского, еп. Волынского.
-   - Св. Антония из Иезеру-Вилсеа (Рум.).
-   - Прп. Трудо, игумена (Нидерл.).
-   - Свт. Елена Тарсийского, епископа (Греч.).
-   - Св. Дионисия I, патр. Константинопольского (XV).
-   **Czytania dnia**
-   - Луки 24:12-35 (на утрене. Евангелие 5-e)
-   - Ефесянам 6:10-17
-   - Луки 12:16-21
-   - Галатам 5:22-6:2 (благоверному князю)
-   - Матфея 11:27-30 (благоверному князю)
-   [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=6&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-2. niedziela, 13 grudnia
+1. niedziela, 13 grudnia
    **08:00 Boska Liturgia**
    28. niedziela po Pięćdziesiątnicy
    Kalendarz cerkiewny
@@ -78,7 +48,7 @@ Nabożeństwa
    - 1 Коринфянам 4:9-16 (апостолу)
    - Иоанна 1:35-51 (апостолу)
    [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=13&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-3. sobota, 19 grudnia
+2. sobota, 19 grudnia
    **08:00 Boska Liturgia**
    Kalendarz cerkiewny
    Podano po rosyjsku, tak jak w kalendarzu parafialnym.
@@ -96,7 +66,7 @@ Nabożeństwa
    - Евреям 13:17-21
    - Луки 6:17-23
    [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=19&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-4. niedziela, 20 grudnia
+3. niedziela, 20 grudnia
    **08:00 Boska Liturgia**
    29. niedziela po Pięćdziesiątnicy
    Kalendarz cerkiewny
@@ -129,10 +99,34 @@ Nabożeństwa
    - Колоссянам 3:12-16
    - Луки 17:12-19
    [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=20&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
+4. niedziela, 27 grudnia
+   **08:00 Boska Liturgia**
+   30. niedziela po Pięćdziesiątnicy
+   Kalendarz cerkiewny
+   Podano po rosyjsku, tak jak w kalendarzu parafialnym.
+   Według starego stylu: 14 grudnia
+   Неделя 30-я по Пятидесятнице. Неделя святых праотец. Глас пятый.
+   **Wspomnienie świętych**
+   - Мчч. Фирса, Левкия и Каллиника (249-251).
+   - Мчч. Филимона, Аполлония, Ариана и Феотиха Александрийских (286-287).
+   - Сщмч. Николая пресвитера (1937).
+   - Св. Вассиана исп., архиеп. Тамбовского (1940).
+   - Свт. Илариона, митрополита Суздальского (1707).
+   - Свт. Венатия Фортуната, еп. Пуатье (VII) (Кельт. и Брит.).
+   - Прп. Хибальда, игумена Линкольнширского (VII) (Кельт. и Брит.).
+   - Свв. Фингара и Филы, брата и сестры в Корневиле пострадавших.
+   - Прп. Даниила, безмолвника Воронецкого (Рум.).
+   - 4 мчч.-стражей, обращенных св. Арианом (Греч.).
+   - Св. Фолсинуса, еп. Тервасского 855) (Нидерл.).
+   **Czytania dnia**
+   - Иоанна 20:11-18 (на утрене. Евангелие 8-e)
+   - Колоссянам 3:4-11 (недели 29-й)
+   - Луки 14:16-24 (недели 28-й)
+   [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=27&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąteczne i zmiany sprawdzaj w kalendarzu.
 
-Według kalendarza parafialnego. Źródło zaktualizowano 6 gru 2026, 05:25 (czas wileński).
+Według kalendarza parafialnego. Źródło zaktualizowano 6 gru 2026, 11:22 (czas wileński).
 
 Kalendarz cerkiewny
 

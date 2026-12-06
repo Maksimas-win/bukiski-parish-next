@@ -25,37 +25,7 @@ Pamaldos
 
 [Atidaryti tvarkaraštį](https://bukiski-hram.net/lt/schedule.html)
 
-1. gruodžio 6 d., sekmadienis
-   **08:00 Dieviškoji liturgija**
-   27-asis sekmadienis po Sekminių
-   Bažnytinis kalendorius
-   Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
-   Pagal senąjį kalendorių: lapkričio 23 d.
-   Неделя 27-я по Пятидесятнице. Глас вторый.
-   **Šventųjų minėjimas**
-   - Свт. Амфилохия, еп. Иконийского (после 394).
-   - Свт. Григория, еп. Акрагантийского в Сицилии (VI-VII).
-   - Блгв. вел. кн. Александра Невского, в схиме Алексия (1263).
-   - Свт. Митрофана, в схиме Макария, еп. Воронежского (1703).
-   - Прмч. Серафима (1931).
-   - Св. Иоанна исп (1932).
-   - Сщмчч. Бориса, еп. Ивановского, Елеазара пресвитера и мч. Александра (1937).
-   - Сщмч. архим. Григория (Перадзе) пострадавшего в Освенциме (1942) (Груз.).
-   - Мчч. Сисиния, еп. Кизического (III), и Феодора Антиохийского (IV).
-   - Прп. Исхириона, еп. в Египте и пустынника Скитского.
-   - Свт. Амфилохия, Киево-Печерского, еп. Волынского.
-   - Св. Антония из Иезеру-Вилсеа (Рум.).
-   - Прп. Трудо, игумена (Нидерл.).
-   - Свт. Елена Тарсийского, епископа (Греч.).
-   - Св. Дионисия I, патр. Константинопольского (XV).
-   **Dienos skaitiniai**
-   - Луки 24:12-35 (на утрене. Евангелие 5-e)
-   - Ефесянам 6:10-17
-   - Луки 12:16-21
-   - Галатам 5:22-6:2 (благоверному князю)
-   - Матфея 11:27-30 (благоверному князю)
-   [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=6&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-2. gruodžio 13 d., sekmadienis
+1. gruodžio 13 d., sekmadienis
    **08:00 Dieviškoji liturgija**
    28-asis sekmadienis po Sekminių
    Bažnytinis kalendorius
@@ -78,7 +48,7 @@ Pamaldos
    - 1 Коринфянам 4:9-16 (апостолу)
    - Иоанна 1:35-51 (апостолу)
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=13&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-3. gruodžio 19 d., šeštadienis
+2. gruodžio 19 d., šeštadienis
    **08:00 Dieviškoji liturgija**
    Bažnytinis kalendorius
    Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
@@ -96,7 +66,7 @@ Pamaldos
    - Евреям 13:17-21
    - Луки 6:17-23
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=19&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-4. gruodžio 20 d., sekmadienis
+3. gruodžio 20 d., sekmadienis
    **08:00 Dieviškoji liturgija**
    29-asis sekmadienis po Sekminių
    Bažnytinis kalendorius
@@ -129,10 +99,34 @@ Pamaldos
    - Колоссянам 3:12-16
    - Луки 17:12-19
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=20&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
+4. gruodžio 27 d., sekmadienis
+   **08:00 Dieviškoji liturgija**
+   30-asis sekmadienis po Sekminių
+   Bažnytinis kalendorius
+   Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
+   Pagal senąjį kalendorių: gruodžio 14 d.
+   Неделя 30-я по Пятидесятнице. Неделя святых праотец. Глас пятый.
+   **Šventųjų minėjimas**
+   - Мчч. Фирса, Левкия и Каллиника (249-251).
+   - Мчч. Филимона, Аполлония, Ариана и Феотиха Александрийских (286-287).
+   - Сщмч. Николая пресвитера (1937).
+   - Св. Вассиана исп., архиеп. Тамбовского (1940).
+   - Свт. Илариона, митрополита Суздальского (1707).
+   - Свт. Венатия Фортуната, еп. Пуатье (VII) (Кельт. и Брит.).
+   - Прп. Хибальда, игумена Линкольнширского (VII) (Кельт. и Брит.).
+   - Свв. Фингара и Филы, брата и сестры в Корневиле пострадавших.
+   - Прп. Даниила, безмолвника Воронецкого (Рум.).
+   - 4 мчч.-стражей, обращенных св. Арианом (Греч.).
+   - Св. Фолсинуса, еп. Тервасского 855) (Нидерл.).
+   **Dienos skaitiniai**
+   - Иоанна 20:11-18 (на утрене. Евангелие 8-e)
+   - Колоссянам 3:4-11 (недели 29-й)
+   - Луки 14:16-24 (недели 28-й)
+   [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=27&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pamaldų laiką ir tvarkaraščio pakeitimus tikrinkite kalendoriuje.
 
-Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-06 05:25 (Vilniaus laiku).
+Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-06 11:22 (Vilniaus laiku).
 
 Bažnytinis kalendorius
 
