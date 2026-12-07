@@ -11,7 +11,35 @@ Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąt
 
 ## Grudzień 2026
 
-1. niedziela, 13 grudnia
+1. sobota, 12 grudnia
+   **08:00 Nabożeństwo**
+   Kalendarz cerkiewny
+   Podano po rosyjsku, tak jak w kalendarzu parafialnym.
+   Według starego stylu: 29 listopada
+   Седмица 28-я по Пятидесятнице. Глас вторый.
+   **Wspomnienie świętych**
+   - Мч. Парамона и с ним 370-ти мучеников (250).
+   - Мч. Филумена Анкирского (ок. 274).
+   - Прп. Акакия Синайского (VI).
+   - Сщмч. Сергия пресвитера (1941).
+   - Прп. Нектария Печерского, в Ближних пещерах (XII).
+   - Сщмч. Сатурнина, еп. Тулузского (Галл.).
+   - Сщмч. Авива, еп. Некресского (VI) (Груз.).
+   - Свт. Мардария (1935) (Серб.).
+   - Прп. Питирима, ученика прп. Антония Великого, настоятеля Фиваидской обители.
+   - Свт. Дионисия, еп. Коринфского.
+   - Св. Тиридата, царя Армянского.
+   - Свт. Николая, архиеп. Солунского (Греч.).
+   - Сщмч. Иоанна Персидского (Греч.).
+   - Свт. Урбана Македонского (Греч.).
+   - Св. Панкосмия монаха (Греч.).
+   - Св. Радбунда, еп. Уртехтского (917) (Нидерл.).
+   - Св. Брендана Бирского (571) (Кельт. и Брит.).
+   **Czytania dnia**
+   - Ефесянам 1:16-23
+   - Луки 10:19-21
+   [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=12&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
+2. niedziela, 13 grudnia
    **08:00 Boska Liturgia**
    28. niedziela po Pięćdziesiątnicy
    Kalendarz cerkiewny
@@ -34,7 +62,7 @@ Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąt
    - 1 Коринфянам 4:9-16 (апостолу)
    - Иоанна 1:35-51 (апостолу)
    [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=13&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-2. sobota, 19 grudnia
+3. sobota, 19 grudnia
    **08:00 Boska Liturgia**
    Kalendarz cerkiewny
    Podano po rosyjsku, tak jak w kalendarzu parafialnym.
@@ -52,7 +80,7 @@ Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąt
    - Евреям 13:17-21
    - Луки 6:17-23
    [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=19&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-3. niedziela, 20 grudnia
+4. niedziela, 20 grudnia
    **08:00 Boska Liturgia**
    29. niedziela po Pięćdziesiątnicy
    Kalendarz cerkiewny
@@ -85,7 +113,7 @@ Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąt
    - Колоссянам 3:12-16
    - Луки 17:12-19
    [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=20&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-4. niedziela, 27 grudnia
+5. niedziela, 27 grudnia
    **08:00 Boska Liturgia**
    30. niedziela po Pięćdziesiątnicy
    Kalendarz cerkiewny
@@ -2148,7 +2176,7 @@ Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąt
 
 [Kalendarz prawosławny 2027Czytania na każdy dzień i święta w książce, którą można kartkować (po rosyjsku).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Według kalendarza parafialnego. Źródło zaktualizowano 6 gru 2026, 17:22 (czas wileński).
+Według kalendarza parafialnego. Źródło zaktualizowano 7 gru 2026, 10:29 (czas wileński).
 
 [Kalendarz parafialny](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=pl) [Pobierz porządek nabożeństw (.ics)](https://bukiski-hram.net/assets/schedule-pl.ics) [Zadzwoń do parafii +370 636 93506](tel:+37063693506)
 

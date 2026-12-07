@@ -25,7 +25,35 @@ Services
 
 [Open the schedule](https://bukiski-hram.net/en/schedule.html)
 
-1. Sunday, December 13
+1. Saturday, December 12
+   **08:00 Church service**
+   Church calendar
+   Given in Russian, as published in the parish calendar.
+   Old style (Julian): November 29
+   Седмица 28-я по Пятидесятнице. Глас вторый.
+   **Saints commemorated**
+   - Мч. Парамона и с ним 370-ти мучеников (250).
+   - Мч. Филумена Анкирского (ок. 274).
+   - Прп. Акакия Синайского (VI).
+   - Сщмч. Сергия пресвитера (1941).
+   - Прп. Нектария Печерского, в Ближних пещерах (XII).
+   - Сщмч. Сатурнина, еп. Тулузского (Галл.).
+   - Сщмч. Авива, еп. Некресского (VI) (Груз.).
+   - Свт. Мардария (1935) (Серб.).
+   - Прп. Питирима, ученика прп. Антония Великого, настоятеля Фиваидской обители.
+   - Свт. Дионисия, еп. Коринфского.
+   - Св. Тиридата, царя Армянского.
+   - Свт. Николая, архиеп. Солунского (Греч.).
+   - Сщмч. Иоанна Персидского (Греч.).
+   - Свт. Урбана Македонского (Греч.).
+   - Св. Панкосмия монаха (Греч.).
+   - Св. Радбунда, еп. Уртехтского (917) (Нидерл.).
+   - Св. Брендана Бирского (571) (Кельт. и Брит.).
+   **Readings of the day**
+   - Ефесянам 1:16-23
+   - Луки 10:19-21
+   [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=12&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
+2. Sunday, December 13
    **08:00 Divine Liturgy**
    28th Sunday after Pentecost
    Church calendar
@@ -48,7 +76,7 @@ Services
    - 1 Коринфянам 4:9-16 (апостолу)
    - Иоанна 1:35-51 (апостолу)
    [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=13&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-2. Saturday, December 19
+3. Saturday, December 19
    **08:00 Divine Liturgy**
    Church calendar
    Given in Russian, as published in the parish calendar.
@@ -66,7 +94,7 @@ Services
    - Евреям 13:17-21
    - Луки 6:17-23
    [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=19&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-3. Sunday, December 20
+4. Sunday, December 20
    **08:00 Divine Liturgy**
    29th Sunday after Pentecost
    Church calendar
@@ -99,34 +127,10 @@ Services
    - Колоссянам 3:12-16
    - Луки 17:12-19
    [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=20&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-4. Sunday, December 27
-   **08:00 Divine Liturgy**
-   30th Sunday after Pentecost
-   Church calendar
-   Given in Russian, as published in the parish calendar.
-   Old style (Julian): December 14
-   Неделя 30-я по Пятидесятнице. Неделя святых праотец. Глас пятый.
-   **Saints commemorated**
-   - Мчч. Фирса, Левкия и Каллиника (249-251).
-   - Мчч. Филимона, Аполлония, Ариана и Феотиха Александрийских (286-287).
-   - Сщмч. Николая пресвитера (1937).
-   - Св. Вассиана исп., архиеп. Тамбовского (1940).
-   - Свт. Илариона, митрополита Суздальского (1707).
-   - Свт. Венатия Фортуната, еп. Пуатье (VII) (Кельт. и Брит.).
-   - Прп. Хибальда, игумена Линкольнширского (VII) (Кельт. и Брит.).
-   - Свв. Фингара и Филы, брата и сестры в Корневиле пострадавших.
-   - Прп. Даниила, безмолвника Воронецкого (Рум.).
-   - 4 мчч.-стражей, обращенных св. Арианом (Греч.).
-   - Св. Фолсинуса, еп. Тервасского 855) (Нидерл.).
-   **Readings of the day**
-   - Иоанна 20:11-18 (на утрене. Евангелие 8-e)
-   - Колоссянам 3:4-11 (недели 29-й)
-   - Луки 14:16-24 (недели 28-й)
-   [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=27&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for feast-day services and changes.
 
-From the parish calendar. Source updated Dec 6, 2026, 5:22 PM (Vilnius time).
+From the parish calendar. Source updated Dec 7, 2026, 10:29 AM (Vilnius time).
 
 Church calendar
 

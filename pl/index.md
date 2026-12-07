@@ -25,7 +25,35 @@ Nabożeństwa
 
 [Otwórz porządek nabożeństw](https://bukiski-hram.net/pl/schedule.html)
 
-1. niedziela, 13 grudnia
+1. sobota, 12 grudnia
+   **08:00 Nabożeństwo**
+   Kalendarz cerkiewny
+   Podano po rosyjsku, tak jak w kalendarzu parafialnym.
+   Według starego stylu: 29 listopada
+   Седмица 28-я по Пятидесятнице. Глас вторый.
+   **Wspomnienie świętych**
+   - Мч. Парамона и с ним 370-ти мучеников (250).
+   - Мч. Филумена Анкирского (ок. 274).
+   - Прп. Акакия Синайского (VI).
+   - Сщмч. Сергия пресвитера (1941).
+   - Прп. Нектария Печерского, в Ближних пещерах (XII).
+   - Сщмч. Сатурнина, еп. Тулузского (Галл.).
+   - Сщмч. Авива, еп. Некресского (VI) (Груз.).
+   - Свт. Мардария (1935) (Серб.).
+   - Прп. Питирима, ученика прп. Антония Великого, настоятеля Фиваидской обители.
+   - Свт. Дионисия, еп. Коринфского.
+   - Св. Тиридата, царя Армянского.
+   - Свт. Николая, архиеп. Солунского (Греч.).
+   - Сщмч. Иоанна Персидского (Греч.).
+   - Свт. Урбана Македонского (Греч.).
+   - Св. Панкосмия монаха (Греч.).
+   - Св. Радбунда, еп. Уртехтского (917) (Нидерл.).
+   - Св. Брендана Бирского (571) (Кельт. и Брит.).
+   **Czytania dnia**
+   - Ефесянам 1:16-23
+   - Луки 10:19-21
+   [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=12&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
+2. niedziela, 13 grudnia
    **08:00 Boska Liturgia**
    28. niedziela po Pięćdziesiątnicy
    Kalendarz cerkiewny
@@ -48,7 +76,7 @@ Nabożeństwa
    - 1 Коринфянам 4:9-16 (апостолу)
    - Иоанна 1:35-51 (апостолу)
    [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=13&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-2. sobota, 19 grudnia
+3. sobota, 19 grudnia
    **08:00 Boska Liturgia**
    Kalendarz cerkiewny
    Podano po rosyjsku, tak jak w kalendarzu parafialnym.
@@ -66,7 +94,7 @@ Nabożeństwa
    - Евреям 13:17-21
    - Луки 6:17-23
    [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=19&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-3. niedziela, 20 grudnia
+4. niedziela, 20 grudnia
    **08:00 Boska Liturgia**
    29. niedziela po Pięćdziesiątnicy
    Kalendarz cerkiewny
@@ -99,34 +127,10 @@ Nabożeństwa
    - Колоссянам 3:12-16
    - Луки 17:12-19
    [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=20&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-4. niedziela, 27 grudnia
-   **08:00 Boska Liturgia**
-   30. niedziela po Pięćdziesiątnicy
-   Kalendarz cerkiewny
-   Podano po rosyjsku, tak jak w kalendarzu parafialnym.
-   Według starego stylu: 14 grudnia
-   Неделя 30-я по Пятидесятнице. Неделя святых праотец. Глас пятый.
-   **Wspomnienie świętych**
-   - Мчч. Фирса, Левкия и Каллиника (249-251).
-   - Мчч. Филимона, Аполлония, Ариана и Феотиха Александрийских (286-287).
-   - Сщмч. Николая пресвитера (1937).
-   - Св. Вассиана исп., архиеп. Тамбовского (1940).
-   - Свт. Илариона, митрополита Суздальского (1707).
-   - Свт. Венатия Фортуната, еп. Пуатье (VII) (Кельт. и Брит.).
-   - Прп. Хибальда, игумена Линкольнширского (VII) (Кельт. и Брит.).
-   - Свв. Фингара и Филы, брата и сестры в Корневиле пострадавших.
-   - Прп. Даниила, безмолвника Воронецкого (Рум.).
-   - 4 мчч.-стражей, обращенных св. Арианом (Греч.).
-   - Св. Фолсинуса, еп. Тервасского 855) (Нидерл.).
-   **Czytania dnia**
-   - Иоанна 20:11-18 (на утрене. Евангелие 8-e)
-   - Колоссянам 3:4-11 (недели 29-й)
-   - Луки 14:16-24 (недели 28-й)
-   [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=27&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąteczne i zmiany sprawdzaj w kalendarzu.
 
-Według kalendarza parafialnego. Źródło zaktualizowano 6 gru 2026, 17:22 (czas wileński).
+Według kalendarza parafialnego. Źródło zaktualizowano 7 gru 2026, 10:29 (czas wileński).
 
 Kalendarz cerkiewny
 
