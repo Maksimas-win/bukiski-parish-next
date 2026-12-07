@@ -5,7 +5,7 @@ import { safeExternalURL } from '../../assets/js/domain.js';
 import { documentPath } from '../../assets/js/document-data.js';
 
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const TAGS = new Set(['p', 'h2', 'h3', 'li', 'blockquote', 'figure']);
+const TAGS = new Set(['p', 'h2', 'h3', 'li', 'blockquote', 'figure', 'table', 'steps', 'journey']);
 const APPEARANCES = new Set(['scripture']);
 // Illustrations of editorial articles live next to the other publication images.
 export const PUBLICATION_IMAGE_DIR = 'assets/img/publications';
@@ -76,6 +76,19 @@ export function validatePublications(publications, languages, documents) {
     if (!Array.isArray(publication.blocks) || !publication.blocks.length) fail('missing article text');
     for (const block of publication.blocks) {
       if (!TAGS.has(block.tag) || !hasText(block.text)) fail('invalid text block');
+      if (block.runs !== undefined && (!Array.isArray(block.runs) || !block.runs.length
+        || !block.runs.every(run => typeof run === 'string' || (hasText(run?.text)
+          && (run.strong === true ? run.lang === undefined : /^[a-z]{2,3}(?:-[A-Za-z]{2,8})?$/.test(run.lang || ''))))
+        || block.runs.map(run => typeof run === 'string' ? run : run.text).join('') !== block.text.replace(/\*\*/g, ''))) fail('invalid inline text');
+      if (block.source !== undefined && !hasText(block.source)) fail('empty quote source');
+      if (block.tag === 'table' && (!Array.isArray(block.headers) || block.headers.length < 2
+        || !block.headers.every(hasText) || !Array.isArray(block.rows) || !block.rows.length
+        || !block.rows.every(row => Array.isArray(row) && row.length === block.headers.length && row.every(hasText)))) fail('invalid table');
+      if (block.tag === 'steps' && (!Array.isArray(block.items) || block.items.length < 2 || !block.items.every(hasText))) fail('invalid steps');
+      if (block.tag === 'journey' && (!hasText(block.note) || !Array.isArray(block.lanes) || !block.lanes.length
+        || !block.lanes.every(lane => hasText(lane.title) && hasText(lane.reference)
+          && Array.isArray(lane.stages) && lane.stages.length >= 2 && lane.stages.length <= 3
+          && lane.stages.every(stage => hasText(stage.title) && hasText(stage.detail))))) fail('invalid journey');
       if (block.refs !== undefined && (!Array.isArray(block.refs) || block.refs.some(id => !references.has(id)))) fail('unknown source reference');
       if (block.tag === 'figure' ? !validFigure(block.image) : block.image !== undefined) fail('invalid figure');
     }
@@ -85,7 +98,10 @@ export function validatePublications(publications, languages, documents) {
 /** A catalog record with the same card/search fields as the archived articles. */
 export function publicationEntry(site, publication) {
   const target = publicationPath(publication);
-  const text = [publication.title, publication.lead, ...publication.blocks.map(block => block.text.replace(/\*\*/g, ''))].join('\n\n');
+  const text = [publication.title, publication.lead, ...publication.blocks.flatMap(block => [
+    block.text.replace(/\*\*/g, ''), ...(block.headers || []), ...(block.rows || []).flat(), ...(block.items || []),
+    ...(block.lanes || []).flatMap(lane => [lane.title, lane.reference, ...lane.stages.flatMap(stage => [stage.title, stage.detail])]), block.note || ''
+  ])].join('\n\n');
   return {
     kind: 'publication',
     publication,

@@ -1,0 +1,148 @@
+/* Persistent publication discovery and readable study aids. */
+.home-reading {
+  padding-block: 3rem;
+}
+
+.home-reading .article-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.home-reading .article-card {
+  display: grid;
+  grid-template-columns: minmax(8rem, 12rem) minmax(0, 1fr);
+}
+
+.home-reading .article-card__image {
+  width: 100%;
+  height: 100%;
+  max-height: 19rem;
+  object-fit: contain;
+}
+
+.publication__table,
+.publication__journey,
+.publication__study-steps {
+  margin-block: 2rem;
+  min-width: 0;
+}
+
+.publication__table > figcaption,
+.publication__journey > figcaption {
+  margin-bottom: 0.8rem;
+  color: var(--feature-ink);
+  font: 650 1.0625rem/1.5 var(--font-sans);
+}
+
+.publication__table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  border-block: 1px solid currentColor;
+  color: var(--feature-ink);
+}
+
+.publication__table-scroll:focus-visible {
+  outline: 3px solid var(--feature-accent);
+  outline-offset: 4px;
+}
+
+.publication__table table {
+  width: 100%;
+  min-width: 26rem;
+  border-collapse: collapse;
+  font: 400 1rem/1.6 var(--font-sans);
+}
+
+.publication__table table:has(th:nth-child(3)) {
+  min-width: 36rem;
+}
+
+.publication__table :is(th, td) {
+  padding: 0.8rem;
+  border-bottom: 1px solid currentColor;
+  text-align: start;
+  vertical-align: top;
+  hyphens: auto;
+}
+
+.publication__table thead,
+.publication__table tbody tr:nth-child(even),
+.publication__journey,
+.publication__study-steps {
+  background: var(--feature-tint);
+}
+
+.publication__journey,
+.publication__study-steps {
+  padding: 1.25rem;
+  border-inline-start: 2px solid var(--feature-accent);
+}
+
+.publication__journey-lane + .publication__journey-lane {
+  margin-top: 1.5rem;
+}
+
+.publication__journey-lane ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+.publication__journey-lane li {
+  min-width: 0;
+  padding-top: 0.75rem;
+  border-top: 2px solid var(--feature-accent);
+}
+
+.publication__journey-lane li > span {
+  display: block;
+  margin-top: 0.4rem;
+}
+
+.publication__journey :is(h3, p, li),
+.publication__study-steps :is(h3, li) {
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
+.publication__quote-source {
+  margin-top: 0.75rem;
+  font: 400 0.9375rem/1.6 var(--font-sans);
+}
+
+@media (width <= 40rem) {
+  .home-reading .article-card,
+  .publication__journey-lane ol {
+    grid-template-columns: 1fr;
+  }
+
+  .home-reading .article-card__image {
+    max-height: 13rem;
+  }
+}
+
+@media print {
+  .publication__table-scroll {
+    overflow: visible;
+  }
+
+  .publication__table table,
+  .publication__table table:has(th:nth-child(3)) {
+    min-width: 0;
+    table-layout: fixed;
+  }
+
+  .publication__table :is(th, td) {
+    overflow-wrap: anywhere;
+  }
+
+  .publication__table thead {
+    display: table-header-group;
+  }
+
+  .publication__table tr,
+  .publication__journey-lane {
+    break-inside: avoid;
+  }
+}

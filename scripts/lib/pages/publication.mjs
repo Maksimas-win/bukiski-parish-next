@@ -36,6 +36,32 @@ function emphasizedText(text) {
     ? html`<strong>${referenceText(piece.slice(2, -2))}</strong>` : referenceText(piece));
 }
 
+/** Preserve marked Greek terms and run-in headings, escaping every run. */
+function inlineRuns(block) {
+  if (!block.runs) return emphasizedText(block.text);
+  return block.runs.map(run => typeof run === 'string' ? run : run.strong
+    ? html`<strong>${run.text}</strong>` : html`<span lang="${run.lang}">${run.text}</span>`);
+}
+
+function studyBlock(block, number) {
+  const caption = `study-${number}`;
+  if (block.tag === 'table') return html`<figure class="publication__table">
+    <figcaption id="${caption}">${inlineRuns(block)}</figcaption>
+    <div class="publication__table-scroll" role="region" tabindex="0" aria-labelledby="${caption}" aria-describedby="${caption}-hint">
+      <table><caption class="visually-hidden">${block.text}</caption>
+        <thead><tr>${block.headers.map(value => html`<th scope="col">${value}</th>`)}</tr></thead>
+        <tbody>${block.rows.map(([heading, ...values]) => html`<tr><th scope="row">${heading}</th>${values.map(value => html`<td>${value}</td>`)}</tr>`)}</tbody>
+      </table>
+    </div>
+    <p class="hint" id="${caption}-hint">Широкую таблицу можно прокручивать вправо; с клавиатуры — стрелками, когда таблица в фокусе.</p>
+  </figure>`;
+  if (block.tag === 'steps') return html`<section class="publication__study-steps" aria-labelledby="${caption}"><h3 id="${caption}">${inlineRuns(block)}</h3><ol>${block.items.map(value => html`<li>${value}</li>`)}</ol></section>`;
+  return html`<figure class="publication__journey"><figcaption>${inlineRuns(block)}</figcaption>
+    ${block.lanes.map(lane => html`<div class="publication__journey-lane"><h3>${lane.title}</h3><p class="hint">${lane.reference}</p>
+      <ol role="list">${lane.stages.map(stage => html`<li><strong>${stage.title}</strong><span>${stage.detail}</span></li>`)}</ol>
+    </div>`)}<p class="hint">${block.note}</p></figure>`;
+}
+
 /** An illustration with its caption and provenance; the smaller copy serves narrow screens. */
 function figureBlock(site, t, block) {
   const image = block.image;
@@ -62,7 +88,7 @@ function articleBlocks(publication, site, t) {
     ...publication.documents.map(item => [item.id, { anchor: `document-${item.id}`, label: item.label }]),
     ...publication.sources.map((source, index) => [source.id, { anchor: `source-${source.id}`, label: `${index + 1}. ${source.label}`, number: index + 1 }])
   ]);
-  const text = block => html`${emphasizedText(block.text)}${(block.refs || []).map(id => {
+  const text = block => html`${inlineRuns(block)}${(block.refs || []).map(id => {
     const ref = references.get(id);
     return html` <a class="publication__citation" href="#${ref.anchor}" aria-label="${ref.label}">[${ref.number || 'PDF'}]</a>`;
   })}`;
@@ -78,9 +104,11 @@ function articleBlocks(publication, site, t) {
       while (publication.blocks[index]?.tag === 'li') items.push(publication.blocks[index++]);
       body.push(html`<ul>${items.map(item => html`<li>${text(item)}</li>`)}</ul>`);
     } else if (block.tag === 'blockquote') {
-      body.push(html`<blockquote><p>${text(block)}</p></blockquote>`);
+      body.push(html`<blockquote><p>${text(block)}</p>${block.source && html`<footer class="publication__quote-source">${block.source}</footer>`}</blockquote>`);
     } else if (block.tag === 'figure') {
       body.push(figureBlock(site, t, block));
+    } else if (['table', 'steps', 'journey'].includes(block.tag)) {
+      body.push(studyBlock(block, index));
     } else {
       body.push(html`<${block.tag}>${text(block)}</${block.tag}>`);
     }
