@@ -3,7 +3,7 @@
 // and a before/after photo comparison. Without this module everything is
 // visible and readable as plain HTML.
 
-import { $, $$, show, prefersReducedMotion } from '../ui/dom.js?v=4a3d2407d0';
+import { $, $$, show, prefersReducedMotion } from '../ui/dom.js?v=d949ea4cf5';
 
 function initChapterNav(story) {
   const nav = $('[data-story-nav]', story);

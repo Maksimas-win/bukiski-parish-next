@@ -9,6 +9,10 @@ Parapijos archyvas
 
 Tekstai ir pranešimai iš parapijos archyvo. Aktualius pamaldų pakeitimus rasite tvarkaraštyje.
 
+- Русский 2026 m. gruodžio 7 d.
+  **[«Простри крыло твое на рабу твою»: что произошло на гумне Вооза](https://bukiski-hram.net/ru/library/prostri-krylo-tvoe-ruf-3.html)**
+  Почему Вооз назвал Руфь добродетельной после ночи на гумне: разбор Руфь 3 по еврейскому тексту, закону о выкупе и толкованиям святых отцов.
+  ≈ 18 min. skaitymo
 - Русский 2026 m. lapkričio 19 d.
   **[Зачем мы зажигаем свечи в храме](https://bukiski-hram.net/ru/library/zachem-nuzhny-svechi-v-hrame.html)**
   Зачем ставят свечи в православном храме: библейские и исторические свидетельства, смысл молитвы и пожертвования, ответы на вопросы без суеверий.
@@ -53,10 +57,6 @@ Tekstai ir pranešimai iš parapijos archyvo. Aktualius pamaldų pakeitimus rasi
   **[Преддверие Вечности: Богословие и смысл Вселенской мясопустной родительской субботы](https://bukiski-hram.net/ru/library/preddverie-vechnosti-bogoslovie-i-smysl-vselenskoi-myasopustnoi-roditelskoi-subboty.html)**
   В богослужебном круге Православной Церкви время нелинейно. Оно способно сжиматься, соединяя историю и эсхатологию (учение о конце света) в единый момент молитвенного предстояния.…
   ≈ 5 min. skaitymo
-- Русский 2026 m. vasario 6 d.
-  **[О чинопоследовании Елеосвящения](https://bukiski-hram.net/ru/library/o-chinoposledovanii-eleosvyasheniya.html)**
-  Елеосвящение есть таинство, в котором при помазании тела елеем призывается на больного благодать Божия, исцеляющая немощи душевные и телесные.
-  ≈ 25 min. skaitymo
 
 [Išsaugotas originalus tekstas](https://bukiski-hram.net/archive/0d5669bb8acc635b.html)
 

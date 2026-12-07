@@ -9,7 +9,7 @@ Skaitiniai
 
 Išsaugoti straipsniai apie tikėjimą, pamaldas ir krikščionišką gyvenimą.
 
-Rasta tekstų: 91
+Rasta tekstų: 92
 
 - Lietuvių 2025 m. gruodžio 4 d.
   **[Švenčiausiosios Dievo Motinos Įvedimas į šventyklą](https://bukiski-hram.net/lt/library/svenciausiosios-dievo-motinos-ivedimas-i-sventykla.html)**
@@ -27,6 +27,10 @@ Rasta tekstų: 91
   **[Artosas — Velykų džiaugsmo duona](https://bukiski-hram.net/lt/artos.html)**
   Teologinis esė apie artosą: Senojo Testamento provaizdžiai, apaštalų tradicija, ryšys su Eucharistija ir vieta tikinčiojo gyvenime Šviesiąją savaitę.
   ≈ 10 min. skaitymo
+- Русский 2026 m. gruodžio 7 d.
+  **[«Простри крыло твое на рабу твою»: что произошло на гумне Вооза](https://bukiski-hram.net/ru/library/prostri-krylo-tvoe-ruf-3.html)**
+  Почему Вооз назвал Руфь добродетельной после ночи на гумне: разбор Руфь 3 по еврейскому тексту, закону о выкупе и толкованиям святых отцов.
+  ≈ 18 min. skaitymo
 - Русский 2026 m. lapkričio 19 d.
   **[Зачем мы зажигаем свечи в храме](https://bukiski-hram.net/ru/library/zachem-nuzhny-svechi-v-hrame.html)**
   Зачем ставят свечи в православном храме: библейские и исторические свидетельства, смысл молитвы и пожертвования, ответы на вопросы без суеверий.

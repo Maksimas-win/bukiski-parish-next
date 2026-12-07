@@ -1,4 +1,4 @@
-import { WEB_UI } from './web-i18n.js?v=4a3d2407d0';
+import { WEB_UI } from './web-i18n.js?v=d949ea4cf5';
 
 export const CLAUDE_POLICY = {
   ru: 'Для Anthropic (Claude) данные API обычно удаляются в течение 30 дней. Исключения возможны для безопасности и исполнения закона. Очистка диалога на сайте не удаляет копии у провайдера.',

@@ -1,7 +1,7 @@
 // Reading aids for long articles: progress, contents highlight, share, back to top.
 
-import { $, $$, show, prefersReducedMotion } from '../ui/dom.js?v=4a3d2407d0';
-import { toast } from '../ui/toast.js?v=4a3d2407d0';
+import { $, $$, show, prefersReducedMotion } from '../ui/dom.js?v=d949ea4cf5';
+import { toast } from '../ui/toast.js?v=d949ea4cf5';
 
 const TO_TOP_AFTER_PX = 1200;
 

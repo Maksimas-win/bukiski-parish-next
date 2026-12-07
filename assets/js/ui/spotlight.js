@@ -1,4 +1,4 @@
-import { $, show } from './dom.js?v=4a3d2407d0';
+import { $, show } from './dom.js?v=d949ea4cf5';
 
 // The only thing stored: a session flag that the home spotlight of one
 // publication has already been shown, so it does not come back on the next

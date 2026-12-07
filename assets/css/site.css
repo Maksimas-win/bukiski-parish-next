@@ -4607,6 +4607,115 @@ html.high-contrast .publication__document-preview {
   }
 }
 
+/* Illustrations in editorial articles. Historical works keep their own
+   colours; a quiet frame separates them from the page, and the caption is
+   followed by the provenance line. */
+.publication__figure {
+  margin: 2.25rem 0;
+}
+
+.publication__figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line-strong);
+  border-radius: 0.25rem;
+  background: var(--surface);
+  box-shadow: 0 1rem 2.25rem -1.75rem rgb(31 38 43 / 55%);
+}
+
+.publication__figure--portrait {
+  max-width: 28rem;
+  margin-inline: auto;
+}
+
+.publication__figure figcaption {
+  margin-top: 0.8rem;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  text-align: start;
+  text-wrap: pretty;
+}
+
+.publication__figure-caption {
+  color: var(--ink);
+}
+
+.publication__figure figcaption .link {
+  color: var(--accent);
+}
+
+/* «Читаем Писание»: a warm paper surface for long Scripture readings. The
+   colours are the theme's own tokens, so both themes keep their contrast. */
+.publication--scripture {
+  padding-bottom: 3rem;
+  background: var(--surface-tint);
+  border-block-end: 1px solid var(--line);
+}
+
+.publication--scripture .publication__body > p:not(.publication__signature) {
+  text-wrap: pretty;
+}
+
+.publication--scripture .publication__body > blockquote {
+  margin-inline: 0;
+  border-inline-start-color: var(--accent);
+}
+
+.publication--scripture .publication__body > blockquote > p {
+  text-align: start;
+  text-indent: 0;
+  -webkit-hyphens: manual;
+  hyphens: manual;
+}
+
+.publication--scripture .publication__body > ul {
+  padding-inline-start: 1.25rem;
+}
+
+.publication--scripture .publication__body > ul > li + li {
+  margin-top: 0.6em;
+}
+
+.publication--scripture .publication__body > ul > li::marker {
+  color: var(--accent);
+}
+
+/* Narrow screens: a ragged right edge keeps word spacing even; the first-line
+   indent stays, so paragraphs still read as in a printed book. */
+@media (max-width: 47.999rem) {
+  .publication--scripture .publication__body > p:not(.publication__signature) {
+    text-align: start;
+  }
+
+  .publication__figure {
+    margin-block: 1.75rem;
+  }
+}
+
+@media print {
+  .publication--scripture {
+    background: none;
+  }
+
+  .publication__figure {
+    break-inside: avoid;
+  }
+
+  .publication__figure img {
+    box-shadow: none;
+  }
+
+  .publication__figure figcaption {
+    font-size: 10pt;
+  }
+}
+
+.publication--scripture .publication__body > p.publication__lead {
+  text-indent: 0;
+}
+
 /* 42-home.css */
 /* Home: structure and section accents --------------------------------------
    Every home section opens with the same title block (a short gold label over

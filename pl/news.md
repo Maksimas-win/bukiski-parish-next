@@ -9,6 +9,10 @@ Archiwum parafii
 
 Materiały i ogłoszenia z archiwum parafii. Bieżące zmiany w nabożeństwach sprawdzaj w porządku nabożeństw.
 
+- Русский 7 grudnia 2026
+  **[«Простри крыло твое на рабу твою»: что произошло на гумне Вооза](https://bukiski-hram.net/ru/library/prostri-krylo-tvoe-ruf-3.html)**
+  Почему Вооз назвал Руфь добродетельной после ночи на гумне: разбор Руфь 3 по еврейскому тексту, закону о выкупе и толкованиям святых отцов.
+  ≈ 18 min czytania
 - Русский 19 listopada 2026
   **[Зачем мы зажигаем свечи в храме](https://bukiski-hram.net/ru/library/zachem-nuzhny-svechi-v-hrame.html)**
   Зачем ставят свечи в православном храме: библейские и исторические свидетельства, смысл молитвы и пожертвования, ответы на вопросы без суеверий.
@@ -53,10 +57,6 @@ Materiały i ogłoszenia z archiwum parafii. Bieżące zmiany w nabożeństwach 
   **[Преддверие Вечности: Богословие и смысл Вселенской мясопустной родительской субботы](https://bukiski-hram.net/ru/library/preddverie-vechnosti-bogoslovie-i-smysl-vselenskoi-myasopustnoi-roditelskoi-subboty.html)**
   В богослужебном круге Православной Церкви время нелинейно. Оно способно сжиматься, соединяя историю и эсхатологию (учение о конце света) в единый момент молитвенного предстояния.…
   ≈ 5 min czytania
-- Русский 6 lutego 2026
-  **[О чинопоследовании Елеосвящения](https://bukiski-hram.net/ru/library/o-chinoposledovanii-eleosvyasheniya.html)**
-  Елеосвящение есть таинство, в котором при помазании тела елеем призывается на больного благодать Божия, исцеляющая немощи душевные и телесные.
-  ≈ 25 min czytania
 
 [Zachowana wersja tekstu źródłowego](https://bukiski-hram.net/archive/9cb93e56d464fa20.html)
 

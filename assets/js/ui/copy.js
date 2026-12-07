@@ -1,5 +1,5 @@
-import { $$, show } from './dom.js?v=4a3d2407d0';
-import { toast } from './toast.js?v=4a3d2407d0';
+import { $$, show } from './dom.js?v=d949ea4cf5';
+import { toast } from './toast.js?v=d949ea4cf5';
 
 /** Enables every [data-copy] button when the browser can write to the clipboard. */
 export function initCopyButtons() {

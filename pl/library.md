@@ -9,12 +9,16 @@ Lektura
 
 Zachowane artykuły o wierze, nabożeństwach i życiu chrześcijańskim.
 
-Znaleziono materiałów: 91
+Znaleziono materiałów: 92
 
 - Polski
   **[Artos — Chleb Paschalnej Radości](https://bukiski-hram.net/pl/artos.html)**
   Esej teologiczny o artosie: starotestamentowe prefiguracje, tradycja apostolska, związek z Eucharystią i miejsce poświęconego chleba w życiu prawosławnego chrześcijanina w dni…
   ≈ 11 min czytania
+- Русский 7 grudnia 2026
+  **[«Простри крыло твое на рабу твою»: что произошло на гумне Вооза](https://bukiski-hram.net/ru/library/prostri-krylo-tvoe-ruf-3.html)**
+  Почему Вооз назвал Руфь добродетельной после ночи на гумне: разбор Руфь 3 по еврейскому тексту, закону о выкупе и толкованиям святых отцов.
+  ≈ 18 min czytania
 - Русский 19 listopada 2026
   **[Зачем мы зажигаем свечи в храме](https://bukiski-hram.net/ru/library/zachem-nuzhny-svechi-v-hrame.html)**
   Зачем ставят свечи в православном храме: библейские и исторические свидетельства, смысл молитвы и пожертвования, ответы на вопросы без суеверий.

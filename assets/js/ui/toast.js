@@ -1,4 +1,4 @@
-import { $, create } from './dom.js?v=4a3d2407d0';
+import { $, create } from './dom.js?v=d949ea4cf5';
 
 const VISIBLE_MS = 3500;
 

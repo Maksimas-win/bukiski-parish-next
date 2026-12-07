@@ -2,11 +2,11 @@
  "version": 1,
  "pages": {
   "/ru/": {
-   "fingerprint": "bae3548928b624b12cf9",
+   "fingerprint": "48cdc5ca23a6f10bafd3",
    "lastmod": "2026-12-07"
   },
   "/ru/schedule.html": {
-   "fingerprint": "3b9aa0ae88501f601fe1",
+   "fingerprint": "dd9f0f8780db104c427b",
    "lastmod": "2026-12-07"
   },
   "/ru/history.html": {
@@ -22,16 +22,16 @@
    "lastmod": "2026-11-26"
   },
   "/ru/news.html": {
-   "fingerprint": "4695662c0200ce4ce720",
-   "lastmod": "2026-11-26"
+   "fingerprint": "ff43dcce4827835e810e",
+   "lastmod": "2026-12-07"
   },
   "/ru/contacts.html": {
    "fingerprint": "98c256a4f57f4b3c8eab",
    "lastmod": "2026-11-29"
   },
   "/ru/library.html": {
-   "fingerprint": "3741271b24ad4d76dba7",
-   "lastmod": "2026-11-26"
+   "fingerprint": "03104ced92d16992008b",
+   "lastmod": "2026-12-07"
   },
   "/ru/notes.html": {
    "fingerprint": "a14fca0c512a0e5febfa",
@@ -54,11 +54,11 @@
    "lastmod": "2026-12-04"
   },
   "/lt/": {
-   "fingerprint": "be52cf5dc7bb331d4ee4",
+   "fingerprint": "f9f396526cd18d891ba0",
    "lastmod": "2026-12-07"
   },
   "/lt/schedule.html": {
-   "fingerprint": "6f885a576e702a0ba080",
+   "fingerprint": "78fe650eb8f65eb6d335",
    "lastmod": "2026-12-07"
   },
   "/lt/history.html": {
@@ -74,16 +74,16 @@
    "lastmod": "2026-11-26"
   },
   "/lt/news.html": {
-   "fingerprint": "af30359ee8c837076a53",
-   "lastmod": "2026-11-26"
+   "fingerprint": "daf9551fb992c8a78f9f",
+   "lastmod": "2026-12-07"
   },
   "/lt/contacts.html": {
    "fingerprint": "3a4885f93d01c7ac48da",
    "lastmod": "2026-11-29"
   },
   "/lt/library.html": {
-   "fingerprint": "c93dbdd95f1172a3624c",
-   "lastmod": "2026-11-26"
+   "fingerprint": "3e1b6db6da34f331d84e",
+   "lastmod": "2026-12-07"
   },
   "/lt/notes.html": {
    "fingerprint": "63afd3ac903afc168944",
@@ -106,11 +106,11 @@
    "lastmod": "2026-12-04"
   },
   "/en/": {
-   "fingerprint": "7e9cb59a00c971ba056a",
+   "fingerprint": "4abd6d0816823a384db1",
    "lastmod": "2026-12-07"
   },
   "/en/schedule.html": {
-   "fingerprint": "ca28a39b2e7d1eaa5779",
+   "fingerprint": "a144bdd62b1139002070",
    "lastmod": "2026-12-07"
   },
   "/en/history.html": {
@@ -126,16 +126,16 @@
    "lastmod": "2026-11-26"
   },
   "/en/news.html": {
-   "fingerprint": "f80c55449e2d944fb06e",
-   "lastmod": "2026-11-26"
+   "fingerprint": "01bdf08e4f480044fb6e",
+   "lastmod": "2026-12-07"
   },
   "/en/contacts.html": {
    "fingerprint": "2ddfc5e6521201db5f43",
    "lastmod": "2026-11-29"
   },
   "/en/library.html": {
-   "fingerprint": "ce857d1a67fa653a1b67",
-   "lastmod": "2026-11-26"
+   "fingerprint": "5550c11ff2c4ec63d7eb",
+   "lastmod": "2026-12-07"
   },
   "/en/notes.html": {
    "fingerprint": "b9ef05864a7d522dd1a2",
@@ -158,11 +158,11 @@
    "lastmod": "2026-12-04"
   },
   "/pl/": {
-   "fingerprint": "e47456e738ebc6c24ca3",
+   "fingerprint": "502b0accf12c76b6522a",
    "lastmod": "2026-12-07"
   },
   "/pl/schedule.html": {
-   "fingerprint": "d6f2ff602f81a16fec4b",
+   "fingerprint": "553674c174fb3d7073e3",
    "lastmod": "2026-12-07"
   },
   "/pl/history.html": {
@@ -178,16 +178,16 @@
    "lastmod": "2026-11-26"
   },
   "/pl/news.html": {
-   "fingerprint": "2b2e8d346e2c913e7af7",
-   "lastmod": "2026-11-26"
+   "fingerprint": "639a99ec5c7372d115a8",
+   "lastmod": "2026-12-07"
   },
   "/pl/contacts.html": {
    "fingerprint": "b8e17fbe964d54c1f91a",
    "lastmod": "2026-11-29"
   },
   "/pl/library.html": {
-   "fingerprint": "97ba5671fbb50025123f",
-   "lastmod": "2026-11-26"
+   "fingerprint": "64d647d5ea204a94de57",
+   "lastmod": "2026-12-07"
   },
   "/pl/notes.html": {
    "fingerprint": "9f33e6a97f30763e8bb8",
@@ -210,11 +210,11 @@
    "lastmod": "2026-12-04"
   },
   "/de/": {
-   "fingerprint": "e8c4c28ffa5fe1a1f350",
+   "fingerprint": "7493d65e7cda91087e7f",
    "lastmod": "2026-12-07"
   },
   "/de/schedule.html": {
-   "fingerprint": "2d1dda866e167f26bb70",
+   "fingerprint": "2f987888230aa13c1fde",
    "lastmod": "2026-12-07"
   },
   "/de/history.html": {
@@ -230,16 +230,16 @@
    "lastmod": "2026-11-26"
   },
   "/de/news.html": {
-   "fingerprint": "f9f839dffed7545099a0",
-   "lastmod": "2026-11-26"
+   "fingerprint": "1f9a4ee36be10e5a8d2e",
+   "lastmod": "2026-12-07"
   },
   "/de/contacts.html": {
    "fingerprint": "f3284bb0b1ae5a408d47",
    "lastmod": "2026-11-29"
   },
   "/de/library.html": {
-   "fingerprint": "44700f0681763b427a05",
-   "lastmod": "2026-11-26"
+   "fingerprint": "0687c7159e06dd8824fd",
+   "lastmod": "2026-12-07"
   },
   "/de/notes.html": {
    "fingerprint": "7492263a7e692332b5d4",
@@ -262,11 +262,11 @@
    "lastmod": "2026-12-04"
   },
   "/uk/": {
-   "fingerprint": "e7e3b78259d6f42f5c8c",
+   "fingerprint": "a2cdaa968d9922a320ee",
    "lastmod": "2026-12-07"
   },
   "/uk/schedule.html": {
-   "fingerprint": "1818e9d0c209fd3308f1",
+   "fingerprint": "f48a79f373e79c7addec",
    "lastmod": "2026-12-07"
   },
   "/uk/history.html": {
@@ -282,16 +282,16 @@
    "lastmod": "2026-11-26"
   },
   "/uk/news.html": {
-   "fingerprint": "757684ea6578c4373524",
-   "lastmod": "2026-11-26"
+   "fingerprint": "258065dfa07650b5dac2",
+   "lastmod": "2026-12-07"
   },
   "/uk/contacts.html": {
    "fingerprint": "cfe53d40ef969dd0c075",
    "lastmod": "2026-11-29"
   },
   "/uk/library.html": {
-   "fingerprint": "e429482d2f2f931abbbe",
-   "lastmod": "2026-11-26"
+   "fingerprint": "6d921bfc895b7f3f846c",
+   "lastmod": "2026-12-07"
   },
   "/uk/notes.html": {
    "fingerprint": "b220ac53d447a2e1a8ac",
@@ -664,6 +664,10 @@
   "/ru/artos.html": {
    "fingerprint": "6e486d65f6fd7b38f1da",
    "lastmod": "2026-11-26"
+  },
+  "/ru/library/prostri-krylo-tvoe-ruf-3.html": {
+   "fingerprint": "09f18b86a44c193e2ef7",
+   "lastmod": "2026-12-07"
   },
   "/ru/library/zachem-nuzhny-svechi-v-hrame.html": {
    "fingerprint": "348fc93cbf7ffa2a44fd",
