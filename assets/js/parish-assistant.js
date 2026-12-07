@@ -1,4 +1,4 @@
-import { mountAssistant } from './assistant/widget.js?v=d949ea4cf5';
+import { mountAssistant } from './assistant/widget.js?v=6971a28115';
 
 const script = document.querySelector('script[data-parish-assistant-entry]');
 if (script && typeof HTMLDialogElement !== 'undefined') {

@@ -10,6 +10,10 @@ Gemeindearchiv
 Beiträge und Ankündigungen aus dem Gemeindearchiv. Aktuelle Änderungen der Gottesdienste finden Sie im Gottesdienstplan.
 
 - Русский 7. Dezember 2026
+  **[Особенности Евангелия от Луки](https://bukiski-hram.net/ru/library/osobennosti-evangeliya-ot-luki.html)**
+  Научно-просветительское издание по расшифровке лекции архимандрита Ианнуария (Ивлиева): язык Луки, родословия, имена Христа, Царство Божие и притчи.
+  ≈ 31 Min. Lesezeit
+- Русский 7. Dezember 2026
   **[«Простри крыло твое на рабу твою»: что произошло на гумне Вооза](https://bukiski-hram.net/ru/library/prostri-krylo-tvoe-ruf-3.html)**
   Почему Вооз назвал Руфь добродетельной после ночи на гумне: разбор Руфь 3 по еврейскому тексту, закону о выкупе и толкованиям святых отцов.
   ≈ 18 Min. Lesezeit
@@ -53,10 +57,6 @@ Beiträge und Ankündigungen aus dem Gemeindearchiv. Aktuelle Änderungen der Go
   **[Преддверии Вечности](https://bukiski-hram.net/ru/library/preddverii-vechnosti.html)**
   В богослужебном ритме Церкви есть моменты, когда время перестает быть линейным. Оно сжимается, соединяя историю и эсхатологию в единый момент молитвенного предстояния. Такова…
   ≈ 19 Min. Lesezeit
-- Русский 13. Februar 2026
-  **[Преддверие Вечности: Богословие и смысл Вселенской мясопустной родительской субботы](https://bukiski-hram.net/ru/library/preddverie-vechnosti-bogoslovie-i-smysl-vselenskoi-myasopustnoi-roditelskoi-subboty.html)**
-  В богослужебном круге Православной Церкви время нелинейно. Оно способно сжиматься, соединяя историю и эсхатологию (учение о конце света) в единый момент молитвенного предстояния.…
-  ≈ 5 Min. Lesezeit
 
 ---
 

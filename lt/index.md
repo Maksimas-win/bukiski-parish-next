@@ -130,7 +130,18 @@ Pamaldos
 
 Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pamaldų laiką ir tvarkaraščio pakeitimus tikrinkite kalendoriuje.
 
-Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-07 17:23 (Vilniaus laiku).
+Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-07 20:26 (Vilniaus laiku).
+
+Svetainės skyriai
+
+## Skaitiniai
+
+[Skaitiniai](https://bukiski-hram.net/lt/library.html)
+
+- Русский 2026 m. gruodžio 7 d.
+  **[Особенности Евангелия от Луки](https://bukiski-hram.net/ru/library/osobennosti-evangeliya-ot-luki.html)**
+  Научно-просветительское издание по расшифровке лекции архимандрита Ианнуария (Ивлиева): язык Луки, родословия, имена Христа, Царство Божие и притчи.
+  ≈ 31 min. skaitymo
 
 Bažnytinis kalendorius
 

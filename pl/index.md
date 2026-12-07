@@ -130,7 +130,18 @@ Nabożeństwa
 
 Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąteczne i zmiany sprawdzaj w kalendarzu.
 
-Według kalendarza parafialnego. Źródło zaktualizowano 7 gru 2026, 17:23 (czas wileński).
+Według kalendarza parafialnego. Źródło zaktualizowano 7 gru 2026, 20:26 (czas wileński).
+
+Działy strony
+
+## Biblioteka
+
+[Biblioteka](https://bukiski-hram.net/pl/library.html)
+
+- Русский 7 grudnia 2026
+  **[Особенности Евангелия от Луки](https://bukiski-hram.net/ru/library/osobennosti-evangeliya-ot-luki.html)**
+  Научно-просветительское издание по расшифровке лекции архимандрита Ианнуария (Ивлиева): язык Луки, родословия, имена Христа, Царство Божие и притчи.
+  ≈ 31 min czytania
 
 Kalendarz cerkiewny
 

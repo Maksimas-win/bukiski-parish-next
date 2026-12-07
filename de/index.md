@@ -130,7 +130,18 @@ Gottesdienste
 
 Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgottesdienste und Änderungen finden Sie im Kalender.
 
-Nach dem Gemeindekalender. Quelle aktualisiert 07.12.2026, 17:23 (Vilniuser Zeit).
+Nach dem Gemeindekalender. Quelle aktualisiert 07.12.2026, 20:26 (Vilniuser Zeit).
+
+Auf dieser Website
+
+## Bibliothek
+
+[Bibliothek](https://bukiski-hram.net/de/library.html)
+
+- Русский 7. Dezember 2026
+  **[Особенности Евангелия от Луки](https://bukiski-hram.net/ru/library/osobennosti-evangeliya-ot-luki.html)**
+  Научно-просветительское издание по расшифровке лекции архимандрита Ианнуария (Ивлиева): язык Луки, родословия, имена Христа, Царство Божие и притчи.
+  ≈ 31 Min. Lesezeit
 
 Kirchenkalender
 

@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-07T15:44:56.912Z",
+  "generatedAt": "2026-12-07T18:48:22.249Z",
   "production": true,
   "basePath": "",
   "documentDelivery": "envelope",
-  "assetVersion": "d949ea4cf5",
+  "assetVersion": "6971a28115",
   "sourcePages": 127,
-  "generatedPages": 347,
+  "generatedPages": 348,
   "documents": 6,
-  "markdownPages": 177,
+  "markdownPages": 178,
   "pageDates": "previous publication",
   "confirmedServices": 80,
-  "sourceUpdatedAt": "2026-12-07T15:23:00.702Z"
+  "sourceUpdatedAt": "2026-12-07T18:26:01.301Z"
 }

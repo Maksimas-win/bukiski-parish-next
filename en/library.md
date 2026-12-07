@@ -9,7 +9,7 @@ Reading
 
 Preserved articles about faith, worship and Christian life.
 
-Results: 92
+Results: 93
 
 - English October 8, 2025
   **[The Seven “I Am” Sayings of Christ: How the Old Testament Symbols Attain Fullness in the Gospel of John](https://bukiski-hram.net/en/library/the-seven-i-am-sayings-of-christ-how-the-old-testament-symbols-attain-fullness-in-the-gospel-of-john.html)**
@@ -23,6 +23,10 @@ Results: 92
   **[«Простри крыло твое на рабу твою»: что произошло на гумне Вооза](https://bukiski-hram.net/ru/library/prostri-krylo-tvoe-ruf-3.html)**
   Почему Вооз назвал Руфь добродетельной после ночи на гумне: разбор Руфь 3 по еврейскому тексту, закону о выкупе и толкованиям святых отцов.
   ≈ 18 min read
+- Русский December 7, 2026
+  **[Особенности Евангелия от Луки](https://bukiski-hram.net/ru/library/osobennosti-evangeliya-ot-luki.html)**
+  Научно-просветительское издание по расшифровке лекции архимандрита Ианнуария (Ивлиева): язык Луки, родословия, имена Христа, Царство Божие и притчи.
+  ≈ 31 min read
 - Русский November 19, 2026
   **[Зачем мы зажигаем свечи в храме](https://bukiski-hram.net/ru/library/zachem-nuzhny-svechi-v-hrame.html)**
   Зачем ставят свечи в православном храме: библейские и исторические свидетельства, смысл молитвы и пожертвования, ответы на вопросы без суеверий.

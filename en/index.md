@@ -130,7 +130,18 @@ Services
 
 Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for feast-day services and changes.
 
-From the parish calendar. Source updated Dec 7, 2026, 5:23 PM (Vilnius time).
+From the parish calendar. Source updated Dec 7, 2026, 8:26 PM (Vilnius time).
+
+On this site
+
+## Reading
+
+[Reading](https://bukiski-hram.net/en/library.html)
+
+- Русский December 7, 2026
+  **[Особенности Евангелия от Луки](https://bukiski-hram.net/ru/library/osobennosti-evangeliya-ot-luki.html)**
+  Научно-просветительское издание по расшифровке лекции архимандрита Ианнуария (Ивлиева): язык Луки, родословия, имена Христа, Царство Божие и притчи.
+  ≈ 31 min read
 
 Church calendar
 
