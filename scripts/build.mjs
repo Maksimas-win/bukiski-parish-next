@@ -247,6 +247,7 @@ function addPublicationPages() {
       article: true,
       publishedAt: entry.publishedAt,
       path: entry.target,
+      ogImage: entry.cover ? { url: site.canonical(`/${entry.cover.web}`), width: entry.cover.width, height: entry.cover.height, alt: entry.title } : undefined,
       body: publicationPage(site, entry, t),
       trail: [{ name: t.news, path: site.route(entry.language, 'news') }, { name: entry.title, path: entry.target }]
     });
