@@ -19,12 +19,18 @@ const info = await readJSON('dist/build-info.json');
 const page = path => readFile(resolve(root, 'dist', `.${path}`), 'utf8');
 const site = await loadSite();
 
+// The spotlight can be switched off (enabled: false, 2026-12-07: the Cain announcement was no
+// longer current). Its texts stay in content/spotlight.json; the checks below run on an enabled copy,
+// so the card is ready to come back by setting enabled to true.
+const active = { ...spotlight, enabled: true };
+const activeSite = { ...site, spotlight: active };
+
 test('The spotlight names an existing publication, a short delay and complete texts', () => {
-  assert.doesNotThrow(() => validateSpotlight(spotlight, publications, settings.locales));
-  assert.ok(spotlight.delayMilliseconds >= 1000 && spotlight.delayMilliseconds <= 1500, 'appears about a second after the page');
-  const unknown = { ...spotlight, publication: 'no-such-article' };
+  assert.doesNotThrow(() => validateSpotlight(active, publications, settings.locales));
+  assert.ok(active.delayMilliseconds >= 1000 && active.delayMilliseconds <= 1500, 'appears about a second after the page');
+  const unknown = { ...active, publication: 'no-such-article' };
   assert.throws(() => validateSpotlight(unknown, publications, settings.locales), /does not exist/);
-  const untranslated = structuredClone(spotlight);
+  const untranslated = structuredClone(active);
   delete untranslated.texts.ru.read;
   assert.throws(() => validateSpotlight(untranslated, publications, settings.locales), /ru\.read/);
   assert.doesNotThrow(() => validateSpotlight({ ...spotlight, enabled: false }, [], settings.locales));
@@ -32,29 +38,37 @@ test('The spotlight names an existing publication, a short delay and complete te
 });
 
 test('The card is rendered hidden on the home page of its language only, outside <main>, and links to the article', async () => {
-  const publication = spotlightPublication(site);
+  const enabled = spotlight.enabled !== false;
+  if (!enabled) {
+    assert.equal(spotlightPublication(site), null);
+    for (const lang of settings.locales) assert.ok(!(await page(`/${lang}/index.html`)).includes('data-spotlight='), `${lang}: no card while switched off`);
+  }
+  const publication = spotlightPublication(activeSite);
   assert.ok(publication);
   const target = `${info.basePath}${publicationPath(publication)}`;
   for (const lang of settings.locales) {
-    const home = await page(`/${lang}/index.html`);
-    const expected = Boolean(spotlight.texts[lang]);
-    assert.equal(home.includes(`data-spotlight="${publication.slug}"`), expected, `${lang}: home card`);
+    const expected = Boolean(active.texts[lang]);
+    const card = String(spotlightCard(activeSite, lang, 'home'));
+    assert.equal(card.includes(`data-spotlight="${publication.slug}"`), expected, `${lang}: card`);
     if (!expected) continue;
-    const t = spotlight.texts[lang];
-    const card = home.match(/<aside class="spotlight"[\s\S]*?<\/aside>/)[0];
+    const t = active.texts[lang];
     assert.match(card, /\bhidden>/, 'starts hidden until the browser shows it');
     assert.ok(card.includes(`aria-label="${escapeHTML(t.label)}"`));
-    assert.ok(card.includes(`data-delay="${spotlight.delayMilliseconds}"`));
+    assert.ok(card.includes(`data-delay="${active.delayMilliseconds}"`));
     assert.ok(card.includes(`>${escapeHTML(t.title)}</h2>`));
     assert.ok(card.includes(`href="${target}" data-spotlight-read>`));
     assert.ok(card.includes(`data-spotlight-close aria-label="${escapeHTML(t.close)}"`));
-    assert.ok(home.indexOf('<aside class="spotlight"') > home.indexOf('</main>'), 'sits after the main content');
+    if (enabled) {
+      const home = await page(`/${lang}/index.html`);
+      assert.ok(home.includes(`data-spotlight="${publication.slug}"`), `${lang}: home card`);
+      assert.ok(home.indexOf('<aside class="spotlight"') > home.indexOf('</main>'), 'sits after the main content');
+    }
     for (const id of ['schedule', 'library', 'news']) assert.ok(!(await page(`/${lang}/${id}.html`)).includes('data-spotlight='), `${lang}/${id}: no card`);
   }
   const article = await page(publicationPath(publication));
   assert.ok(!article.includes('data-spotlight='), 'the article does not announce itself');
   assert.ok(article.includes(`<p class="eyebrow publication__rubric">${escapeHTML(publication.rubric)}</p>`), 'rubric above the title');
-  assert.equal(String(spotlightCard(site, 'ru', 'library')), '', 'no card outside the home page');
+  assert.equal(String(spotlightCard(activeSite, 'ru', 'library')), '', 'no card outside the home page');
 });
 
 test('The browser shows the card once per session, below dialogs, and leaves focus and scrolling alone', async () => {
