@@ -1,13 +1,46 @@
 // New parish publications live separately from the preserved source-site archive.
 
+import { existsSync } from 'node:fs';
 import { safeExternalURL } from '../../assets/js/domain.js';
 import { documentPath } from '../../assets/js/document-data.js';
 
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const TAGS = new Set(['p', 'h2', 'h3', 'li', 'blockquote']);
+const TAGS = new Set(['p', 'h2', 'h3', 'li', 'blockquote', 'figure']);
+const APPEARANCES = new Set(['scripture']);
+// Illustrations of editorial articles live next to the other publication images.
+export const PUBLICATION_IMAGE_DIR = 'assets/img/publications';
+const IMAGE_FILE = /^[a-z0-9]+(?:-[a-z0-9]+)*\.(?:webp|jpg)$/;
 const hasText = value => typeof value === 'string' && value.trim().length > 0;
+const positive = value => Number.isInteger(value) && value > 0;
 
 export const publicationPath = publication => `/${publication.language}/library/${publication.slug}.html`;
+
+/** A figure block: its text is the caption; the image carries size, description and provenance. */
+function validFigure(image) {
+  if (!image || typeof image !== 'object') return false;
+  const files = [image.file, image.small];
+  if (!files.every(file => IMAGE_FILE.test(file || ''))) return false;
+  if (!files.every(file => existsSync(new URL(`../../${PUBLICATION_IMAGE_DIR}/${file}`, import.meta.url)))) return false;
+  if (![image.width, image.height, image.smallWidth, image.smallHeight].every(positive) || image.smallWidth >= image.width) return false;
+  if (image.share !== undefined && !(IMAGE_FILE.test(image.share?.file || '') && positive(image.share.width) && positive(image.share.height)
+    && existsSync(new URL(`../../${PUBLICATION_IMAGE_DIR}/${image.share.file}`, import.meta.url)))) return false;
+  return ['alt', 'credit', 'sourceLabel'].every(key => hasText(image[key])) && Boolean(safeExternalURL(image.sourceUrl));
+}
+
+/** The first illustration of a publication serves as its library card and sharing image. */
+export function publicationCover(publication) {
+  const image = publication.blocks.find(block => block.tag === 'figure')?.image;
+  if (!image) return null;
+  const share = image.share && existsSync(new URL(`../../${PUBLICATION_IMAGE_DIR}/${image.share.file}`, import.meta.url)) ? image.share : null;
+  return {
+    thumb: `${PUBLICATION_IMAGE_DIR}/${image.small}`,
+    thumbWidth: image.smallWidth,
+    thumbHeight: image.smallHeight,
+    web: `${PUBLICATION_IMAGE_DIR}/${share ? share.file : image.file}`,
+    width: share ? share.width : image.width,
+    height: share ? share.height : image.height
+  };
+}
 
 /** Refuse incomplete publications, broken document references and unsafe links. */
 export function validatePublications(publications, languages, documents) {
@@ -22,6 +55,7 @@ export function validatePublications(publications, languages, documents) {
     for (const key of ['title', 'description', 'lead', 'author']) if (!hasText(publication[key])) fail(`missing ${key}`);
     if (publication.rubric !== undefined && !hasText(publication.rubric)) fail('empty rubric');
     if (publication.layout !== undefined && publication.layout !== 'essay') fail('invalid layout');
+    if (publication.appearance !== undefined && !APPEARANCES.has(publication.appearance)) fail('invalid appearance');
     const date = publication.publishedAt;
     if (!/^\d{4}-\d{2}-\d{2}$/.test(date || '') || !Number.isFinite(Date.parse(date)) || new Date(date).toISOString().slice(0, 10) !== date) fail('invalid publication date');
     if (!Array.isArray(publication.sources) || !Array.isArray(publication.documents)) fail('sources and documents must be arrays');
@@ -43,6 +77,7 @@ export function validatePublications(publications, languages, documents) {
     for (const block of publication.blocks) {
       if (!TAGS.has(block.tag) || !hasText(block.text)) fail('invalid text block');
       if (block.refs !== undefined && (!Array.isArray(block.refs) || block.refs.some(id => !references.has(id)))) fail('unknown source reference');
+      if (block.tag === 'figure' ? !validFigure(block.image) : block.image !== undefined) fail('invalid figure');
     }
   }
 }
@@ -62,7 +97,7 @@ export function publicationEntry(site, publication) {
     publishedAt: publication.publishedAt,
     target,
     ownsTarget: true,
-    cover: null,
+    cover: publicationCover(publication),
     gallery: [],
     minutes: Math.max(1, Math.round(text.split(/\s+/).filter(Boolean).length / 170))
   };

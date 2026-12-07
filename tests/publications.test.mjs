@@ -88,3 +88,34 @@ test('Publication validation rejects unsafe destinations, invalid dates and brok
   assert.ok(html.includes('&lt;script&gt;unsafe&lt;/script&gt;'));
   assert.ok(!html.includes('<script>unsafe</script>'));
 });
+
+test('Illustrated publications show framed figures with provenance and refuse unknown image data', async () => {
+  const illustrated = site.publications.filter(publication => publication.blocks.some(block => block.tag === 'figure'));
+  assert.ok(illustrated.length > 0, 'an illustrated publication exists');
+  for (const publication of illustrated) {
+    const html = await readPage(publicationPath(publication));
+    for (const block of publication.blocks.filter(item => item.tag === 'figure')) {
+      assert.ok(html.includes(`/assets/img/publications/${block.image.file}`));
+      assert.ok(html.includes(`/assets/img/publications/${block.image.small} ${block.image.smallWidth}w`));
+      assert.ok(html.includes(`alt="${escapeHTML(block.image.alt)}"`));
+      assert.ok(html.includes(`href="${escapeHTML(block.image.sourceUrl)}"`));
+    }
+    if (publication.appearance === 'scripture') assert.match(html, /class="article publication publication--feature publication--scripture" data-article/);
+    assert.match(html, /<meta property="og:image" content="[^"]*\/assets\/img\/publications\//);
+  }
+  const original = illustrated[0];
+  const firstFigure = publication => publication.blocks.find(block => block.tag === 'figure');
+  for (const mutate of [
+    publication => { firstFigure(publication).image.file = 'missing-image.webp'; },
+    publication => { firstFigure(publication).image.small = '../escape.webp'; },
+    publication => { firstFigure(publication).image.sourceUrl = 'javascript:alert(1)'; },
+    publication => { delete firstFigure(publication).image.alt; },
+    publication => { firstFigure(publication).image.smallWidth = firstFigure(publication).image.width; },
+    publication => { publication.blocks.find(block => block.tag === 'p').image = firstFigure(publication).image; },
+    publication => { publication.appearance = 'neon'; }
+  ]) {
+    const changed = structuredClone(original);
+    mutate(changed);
+    assert.throws(() => validatePublications([changed], site.languages, site.documents));
+  }
+});

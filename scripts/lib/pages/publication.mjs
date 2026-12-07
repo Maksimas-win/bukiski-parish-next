@@ -8,6 +8,7 @@ import { formatDate } from '../site.mjs';
 import { icon } from '../icons.mjs';
 import { externalLink, siteLink } from '../components.mjs';
 import { LANGUAGE_NAMES } from './library.mjs';
+import { PUBLICATION_IMAGE_DIR } from '../publications.mjs';
 
 // Previews are rendered from the public first pages; private signature sheets
 // are never part of the website's image or document assets.
@@ -35,7 +36,26 @@ function emphasizedText(text) {
     ? html`<strong>${referenceText(piece.slice(2, -2))}</strong>` : referenceText(piece));
 }
 
-function articleBlocks(publication) {
+/** An illustration with its caption and provenance; the smaller copy serves narrow screens. */
+function figureBlock(site, t, block) {
+  const image = block.image;
+  const src = file => site.url(`/${PUBLICATION_IMAGE_DIR}/${file}`);
+  return html`<figure class="publication__figure${image.height > image.width ? ' publication__figure--portrait' : ''}">
+    <img${attrs({
+      src: src(image.file),
+      srcset: `${src(image.small)} ${image.smallWidth}w, ${src(image.file)} ${image.width}w`,
+      sizes: image.height > image.width ? '(min-width: 48rem) 28rem, 90vw' : '(min-width: 48rem) 44rem, 100vw',
+      width: image.width,
+      height: image.height,
+      loading: 'lazy',
+      decoding: 'async',
+      alt: image.alt
+    })}>
+    <figcaption><span class="publication__figure-caption">${emphasizedText(block.text)}</span> <span class="publication__figure-credit">${image.credit}. ${externalLink(t, image.sourceUrl, image.sourceLabel)}</span></figcaption>
+  </figure>`;
+}
+
+function articleBlocks(publication, site, t) {
   const headings = [];
   const body = [];
   const references = new Map([
@@ -59,6 +79,8 @@ function articleBlocks(publication) {
       body.push(html`<ul>${items.map(item => html`<li>${text(item)}</li>`)}</ul>`);
     } else if (block.tag === 'blockquote') {
       body.push(html`<blockquote><p>${text(block)}</p></blockquote>`);
+    } else if (block.tag === 'figure') {
+      body.push(figureBlock(site, t, block));
     } else {
       body.push(html`<${block.tag}>${text(block)}</${block.tag}>`);
     }
@@ -76,7 +98,7 @@ export function publicationPage(site, entry, t) {
     image: site.url('/assets/img/publications/candles-editorial.jpg'),
     dateLabel: t.published
   }));
-  const { body, headings } = articleBlocks(publication);
+  const { body, headings } = articleBlocks(publication, site, t);
   const downloads = publication.documents.map(item => ({ ...item, document: site.documents.find(document => document.local === item.local), preview: DOCUMENT_PREVIEWS.get(item.local) }));
   const hero = site.photos.hero;
   const largest = hero.at(-1);
@@ -85,7 +107,7 @@ export function publicationPage(site, entry, t) {
     ...headings,
     ...(publication.sources.length ? [{ id: 'sources', text: publication.sourcesTitle || 'Источники' }] : [])
   ];
-  return html`<article class="article publication publication--feature" data-article>
+  return html`<article class="article publication publication--feature${publication.appearance === 'scripture' ? ' publication--scripture' : ''}" data-article>
     <header class="publication__hero">
       <img${attrs({
         class: 'publication__hero-photo',
