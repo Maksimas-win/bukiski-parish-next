@@ -5,6 +5,8 @@ import { copyButton, externalLink, phoneLink, scheduleData, scheduleStatus, serv
 import { gpmSummary, fill } from './gpm.mjs';
 import { CALENDAR_BOOK_PATH } from './calendar-book.mjs';
 import { supportCents, formatCents } from '../../../assets/js/features/gpm/math.js';
+import { articleCard } from './library.mjs';
+import { publicationEntry } from '../publications.mjs';
 
 const UI_LOCALES = { ru: 'ru-RU', lt: 'lt-LT', en: 'en-GB', pl: 'pl-PL', de: 'de-DE', uk: 'uk-UA' };
 const HOME_EXAMPLES = [600, 1500, 3000];
@@ -320,5 +322,17 @@ function support(site, lang, t) {
 }
 
 export function homePage(site, lang, t) {
-  return html`${hero(site, lang, t)}${quickLinks(site, lang, t)}${services(site, lang, t)}${calendarWindow(site, lang, t)}${gpmBand(site, lang, t)}${photos(site, lang, t)}${visit(site, lang, t)}${social(site, lang, t)}${explore(site, lang, t)}${support(site, lang, t)}`;
+  return html`${hero(site, lang, t)}${quickLinks(site, lang, t)}${services(site, lang, t)}${reading(site, lang, t)}${calendarWindow(site, lang, t)}${gpmBand(site, lang, t)}${photos(site, lang, t)}${visit(site, lang, t)}${social(site, lang, t)}${explore(site, lang, t)}${support(site, lang, t)}`;
+}
+
+/** A permanent path to the new study, visible without scripts in every locale. */
+function reading(site, lang, t) {
+  const publication = site.publications.find(item => item.slug === 'osobennosti-evangeliya-ot-luki');
+  if (!publication) return '';
+  return html`<section class="shell home-reading" aria-labelledby="home-reading-title">
+    <div class="section-head"><div>${sectionTitle('home-reading-title', t.eyebrowExplore, t.library)}</div>
+      ${siteLink(site, site.route(lang, 'library'), html`${t.library}${icon('arrow-right')}`, 'link link--arrow')}
+    </div>
+    <ul class="article-grid">${articleCard(site, lang, t, publicationEntry(site, publication), 'h3')}</ul>
+  </section>`;
 }
