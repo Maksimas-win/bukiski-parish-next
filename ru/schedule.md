@@ -2175,7 +2175,7 @@ Language: ru
 
 [Православный календарь 2027Чтения дня и праздники — книга, которую можно листать.](https://bukiski-hram.net/ru/calendar-2027.html)
 
-По приходскому календарю. Источник обновлён 7 дек. 2026 г., 14:29 (время Вильнюса).
+По приходскому календарю. Источник обновлён 7 дек. 2026 г., 17:23 (время Вильнюса).
 
 [Приходской календарь](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=ru) [Скачать расписание (.ics)](https://bukiski-hram.net/assets/schedule-ru.ics) [Позвонить в приход +370 636 93506](tel:+37063693506)
 
