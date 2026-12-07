@@ -130,7 +130,7 @@ Pamaldos
 
 Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pamaldų laiką ir tvarkaraščio pakeitimus tikrinkite kalendoriuje.
 
-Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-07 10:29 (Vilniaus laiku).
+Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-07 11:27 (Vilniaus laiku).
 
 Bažnytinis kalendorius
 
