@@ -8,6 +8,7 @@
     }
   },
   "terms": {
+    "Church service": { "pl": "Nabożeństwo", "de": "Gottesdienst", "uk": "Богослужіння" },
     "Divine Liturgy": { "pl": "Boska Liturgia", "de": "Göttliche Liturgie", "uk": "Божественна літургія" },
     "All-night Vigil": { "pl": "Całonocne czuwanie", "de": "Ganznächtliche Vigil", "uk": "Всенічне бдіння" },
     "Hours and night Liturgy": { "pl": "Godziny i nocna Liturgia", "de": "Horen und nächtliche Liturgie", "uk": "Часи і нічна літургія" },
