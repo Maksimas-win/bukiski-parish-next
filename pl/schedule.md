@@ -2176,7 +2176,7 @@ Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąt
 
 [Kalendarz prawosławny 2027Czytania na każdy dzień i święta w książce, którą można kartkować (po rosyjsku).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Według kalendarza parafialnego. Źródło zaktualizowano 8 gru 2026, 05:25 (czas wileński).
+Według kalendarza parafialnego. Źródło zaktualizowano 8 gru 2026, 11:24 (czas wileński).
 
 [Kalendarz parafialny](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=pl) [Pobierz porządek nabożeństw (.ics)](https://bukiski-hram.net/assets/schedule-pl.ics) [Zadzwoń do parafii +370 636 93506](tel:+37063693506)
 
