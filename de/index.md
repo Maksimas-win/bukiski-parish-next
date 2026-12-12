@@ -25,35 +25,7 @@ Gottesdienste
 
 [Gottesdienstplan öffnen](https://bukiski-hram.net/de/schedule.html)
 
-1. Samstag, 12. Dezember
-   **08:00 Gottesdienst**
-   Kirchenkalender
-   Auf Russisch, wie im Gemeindekalender veröffentlicht.
-   Nach dem alten Stil: 29. November
-   Седмица 28-я по Пятидесятнице. Глас вторый.
-   **Gedächtnis der Heiligen**
-   - Мч. Парамона и с ним 370-ти мучеников (250).
-   - Мч. Филумена Анкирского (ок. 274).
-   - Прп. Акакия Синайского (VI).
-   - Сщмч. Сергия пресвитера (1941).
-   - Прп. Нектария Печерского, в Ближних пещерах (XII).
-   - Сщмч. Сатурнина, еп. Тулузского (Галл.).
-   - Сщмч. Авива, еп. Некресского (VI) (Груз.).
-   - Свт. Мардария (1935) (Серб.).
-   - Прп. Питирима, ученика прп. Антония Великого, настоятеля Фиваидской обители.
-   - Свт. Дионисия, еп. Коринфского.
-   - Св. Тиридата, царя Армянского.
-   - Свт. Николая, архиеп. Солунского (Греч.).
-   - Сщмч. Иоанна Персидского (Греч.).
-   - Свт. Урбана Македонского (Греч.).
-   - Св. Панкосмия монаха (Греч.).
-   - Св. Радбунда, еп. Уртехтского (917) (Нидерл.).
-   - Св. Брендана Бирского (571) (Кельт. и Брит.).
-   **Lesungen des Tages**
-   - Ефесянам 1:16-23
-   - Луки 10:19-21
-   [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=12&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-2. Sonntag, 13. Dezember
+1. Sonntag, 13. Dezember
    **08:00 Göttliche Liturgie**
    28. Sonntag nach Pfingsten
    Kirchenkalender
@@ -76,7 +48,7 @@ Gottesdienste
    - 1 Коринфянам 4:9-16 (апостолу)
    - Иоанна 1:35-51 (апостолу)
    [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=13&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-3. Samstag, 19. Dezember
+2. Samstag, 19. Dezember
    **08:00 Göttliche Liturgie**
    Kirchenkalender
    Auf Russisch, wie im Gemeindekalender veröffentlicht.
@@ -94,7 +66,7 @@ Gottesdienste
    - Евреям 13:17-21
    - Луки 6:17-23
    [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=19&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-4. Sonntag, 20. Dezember
+3. Sonntag, 20. Dezember
    **08:00 Göttliche Liturgie**
    29. Sonntag nach Pfingsten
    Kirchenkalender
@@ -127,10 +99,34 @@ Gottesdienste
    - Колоссянам 3:12-16
    - Луки 17:12-19
    [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=20&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
+4. Sonntag, 27. Dezember
+   **08:00 Göttliche Liturgie**
+   30. Sonntag nach Pfingsten
+   Kirchenkalender
+   Auf Russisch, wie im Gemeindekalender veröffentlicht.
+   Nach dem alten Stil: 14. Dezember
+   Неделя 30-я по Пятидесятнице. Неделя святых праотец. Глас пятый.
+   **Gedächtnis der Heiligen**
+   - Мчч. Фирса, Левкия и Каллиника (249-251).
+   - Мчч. Филимона, Аполлония, Ариана и Феотиха Александрийских (286-287).
+   - Сщмч. Николая пресвитера (1937).
+   - Св. Вассиана исп., архиеп. Тамбовского (1940).
+   - Свт. Илариона, митрополита Суздальского (1707).
+   - Свт. Венатия Фортуната, еп. Пуатье (VII) (Кельт. и Брит.).
+   - Прп. Хибальда, игумена Линкольнширского (VII) (Кельт. и Брит.).
+   - Свв. Фингара и Филы, брата и сестры в Корневиле пострадавших.
+   - Прп. Даниила, безмолвника Воронецкого (Рум.).
+   - 4 мчч.-стражей, обращенных св. Арианом (Греч.).
+   - Св. Фолсинуса, еп. Тервасского 855) (Нидерл.).
+   **Lesungen des Tages**
+   - Иоанна 20:11-18 (на утрене. Евангелие 8-e)
+   - Колоссянам 3:4-11 (недели 29-й)
+   - Луки 14:16-24 (недели 28-й)
+   [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=27&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgottesdienste und Änderungen finden Sie im Kalender.
 
-Nach dem Gemeindekalender. Quelle aktualisiert 12.12.2026, 05:29 (Vilniuser Zeit).
+Nach dem Gemeindekalender. Quelle aktualisiert 12.12.2026, 11:25 (Vilniuser Zeit).
 
 Auf dieser Website
 
