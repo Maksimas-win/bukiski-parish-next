@@ -2173,10 +2173,35 @@ Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgo
    - Галатам 1:11-19 (недели по Рождестве Xристовом)
    - Матфея 2:13-23 (недели по Рождестве Xристовом)
    [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=9&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
+6. Sonntag, 16. Januar
+   **08:00 Göttliche Liturgie**
+   30. Sonntag nach Pfingsten
+   Kirchenkalender
+   Auf Russisch, wie im Gemeindekalender veröffentlicht.
+   Nach dem alten Stil: 3. Januar
+   Неделя 30-я по Пятидесятнице. Глас пятый.
+   **Gedächtnis der Heiligen**
+   - Неделя пред Богоявлением.
+   - Предпразднство Богоявления.
+   - Прор. Малахии (ок. 400 г. до Р. Х.).
+   - Мч. Гордия (IV).
+   - Сщмч. Василия Холмогорова пресвитера (1938).
+   - Св. Геновефы (Женевьевы) Парижской (512).
+   - Прп. Абеляра, игумена.
+   - Обрет. мощей новопрпмч. Ефрема из Неа Макри (Греч.).
+   - Св. Петра Атроанского (837).
+   - Св. Фомаиды Лесбоской (X).
+   - Прп. Евфимия (Такаишвили) человека Божьего Тбилисского (1953) (Груз.).
+   - Св. Финдлугана Ислайского (VII) (Кельт. и Брит.).
+   **Lesungen des Tages**
+   - Иоанна 20:11-18 (на утрене. Евангелие 8-e)
+   - 2 Тимофею 4:5-8 (недели пред Богоявлением)
+   - Марка 1:1-8 (недели пред Богоявлением)
+   [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=16&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 [Orthodoxer Kalender 2027Tageslesungen und Feste als Buch zum Durchblättern (auf Russisch).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Nach dem Gemeindekalender. Quelle aktualisiert 11.12.2026, 23:23 (Vilniuser Zeit).
+Nach dem Gemeindekalender. Quelle aktualisiert 12.12.2026, 05:29 (Vilniuser Zeit).
 
 [Gemeindekalender](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=de) [Gottesdienstplan herunterladen (.ics)](https://bukiski-hram.net/assets/schedule-de.ics) [Gemeinde anrufen +370 636 93506](tel:+37063693506)
 
