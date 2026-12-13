@@ -303,7 +303,11 @@ test('Content from bukiski-hram.net is on the new site: rector, services, social
 
   for (const lang of settings.locales) {
     const gallery = await page(`/${lang}/gallery.html`);
-    assert.equal((gallery.match(/ data-lightbox /g) || []).length, 13, lang);
+    assert.equal((gallery.match(/ data-lightbox /g) || []).length, 16, lang);
+    for (const id of ['winter-path', 'winter-church', 'winter-domes']) {
+      assert.ok(gallery.includes(`href="${base}/assets/img/parish/${id}.webp"`), lang);
+      assert.ok(gallery.includes(`src="${base}/assets/img/parish/${id}-thumb.webp"`), lang);
+    }
     assert.match(gallery, /<dialog class="lightbox"/);
   }
   const home = await page('/ru/');

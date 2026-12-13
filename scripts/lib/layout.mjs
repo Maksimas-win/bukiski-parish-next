@@ -149,8 +149,10 @@ export function renderDocument(site, page) {
   if (alternates.length) alternateLinks.push(html`<link rel="alternate" hreflang="x-default" href="${site.canonical(alternates[0].path)}">`);
   // The home photograph is the first thing seen: fetch it alongside the stylesheet.
   if (pageId === 'home') {
-    const sizes = site.photos.hero;
-    alternateLinks.push(html`<link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesrcset="${sizes.map(size => `${site.url(`/${size.file}`)} ${size.width}w`).join(', ')}" imagesizes="100vw">`);
+    for (const [media, sizes] of [['(max-width: 40rem)', site.photos.heroPortrait], ['(width > 40rem)', site.photos.hero]]) {
+      const srcset = sizes.map(size => `${site.url(`/${size.file}`)} ${size.width}w`).join(', ');
+      alternateLinks.push(html`<link rel="preload" as="image" type="image/webp" media="${media}" fetchpriority="high" imagesrcset="${srcset}" imagesizes="100vw">`);
+    }
   }
 
   if (!noindex) {

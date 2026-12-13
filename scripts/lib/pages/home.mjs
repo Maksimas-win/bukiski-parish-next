@@ -20,20 +20,23 @@ const VISIBLE_SERVICES = 4;
  * No slogan; the two links lead to what visitors look for first.
  */
 function hero(site, lang, t) {
-  const { hero: sizes } = site.photos;
+  const { hero: sizes, heroPortrait } = site.photos;
   const largest = sizes.at(-1);
   return html`<section class="hero" aria-labelledby="hero-title">
-    <img${attrs({
-      class: 'hero__photo',
-      src: site.url(`/${sizes[1].file}`),
-      srcset: sizes.map(size => `${site.url(`/${size.file}`)} ${size.width}w`).join(', '),
-      sizes: '100vw',
-      width: largest.width,
-      height: largest.height,
-      fetchpriority: 'high',
-      decoding: 'async',
-      alt: t.photo
-    })}>
+    <picture class="hero__picture">
+      <source media="(max-width: 40rem)" srcset="${heroPortrait.map(size => `${site.url(`/${size.file}`)} ${size.width}w`).join(', ')}" sizes="100vw">
+      <img${attrs({
+        class: 'hero__photo',
+        src: site.url(`/${sizes[1].file}`),
+        srcset: sizes.map(size => `${site.url(`/${size.file}`)} ${size.width}w`).join(', '),
+        sizes: '100vw',
+        width: largest.width,
+        height: largest.height,
+        fetchpriority: 'high',
+        decoding: 'async',
+        alt: t.photo
+      })}>
+    </picture>
     <div class="hero__shade" aria-hidden="true"></div>
     <div class="shell hero__content">
       <div class="hero__text">

@@ -1,29 +1,95 @@
 {
   "hero": [
     {
-      "file": "assets/img/hero-autumn-960.webp",
+      "file": "assets/img/hero-winter-960.webp",
       "width": 960,
       "height": 540
     },
     {
-      "file": "assets/img/hero-autumn-1600.webp",
+      "file": "assets/img/parish/winter-path.webp",
       "width": 1600,
       "height": 901
     },
     {
-      "file": "assets/img/hero-autumn-2400.webp",
+      "file": "assets/img/hero-winter-2400.webp",
       "width": 2400,
       "height": 1351
     }
   ],
+  "heroPortrait": [
+    {
+      "file": "assets/img/hero-winter-portrait-640.webp",
+      "width": 640,
+      "height": 1137
+    },
+    {
+      "file": "assets/img/parish/winter-domes.webp",
+      "width": 1080,
+      "height": 1918
+    }
+  ],
   "homeMosaic": [
-    "palm-sunday",
+    "winter-church",
     "iconostasis",
     "water-blessing",
     "royal-doors",
     "altar"
   ],
   "gallery": [
+    {
+      "id": "winter-church",
+      "web": "assets/img/parish/winter-church.webp",
+      "width": 1600,
+      "height": 901,
+      "thumb": "assets/img/parish/winter-church-thumb.webp",
+      "thumbWidth": 640,
+      "thumbHeight": 360,
+      "source": "Передано приходом 13.12.2026",
+      "caption": {
+        "ru": "Храм Рождества Христова после снегопада",
+        "lt": "Kristaus Gimimo cerkvė po snygio",
+        "en": "The Church of the Nativity after snowfall",
+        "pl": "Cerkiew Narodzenia Pańskiego po opadach śniegu",
+        "de": "Die Christi-Geburt-Kirche nach dem Schneefall",
+        "uk": "Храм Різдва Христового після снігопаду"
+      }
+    },
+    {
+      "id": "winter-domes",
+      "web": "assets/img/parish/winter-domes.webp",
+      "width": 1080,
+      "height": 1918,
+      "thumb": "assets/img/parish/winter-domes-thumb.webp",
+      "thumbWidth": 450,
+      "thumbHeight": 799,
+      "source": "Передано приходом 13.12.2026",
+      "caption": {
+        "ru": "Синие купола в обрамлении заснеженных ветвей",
+        "lt": "Mėlyni kupolai tarp apsnigtų šakų",
+        "en": "Blue domes framed by snowy branches",
+        "pl": "Błękitne kopuły wśród ośnieżonych gałęzi",
+        "de": "Blaue Kuppeln zwischen verschneiten Zweigen",
+        "uk": "Сині бані в обрамленні засніжених гілок"
+      }
+    },
+    {
+      "id": "winter-path",
+      "web": "assets/img/parish/winter-path.webp",
+      "width": 1600,
+      "height": 901,
+      "thumb": "assets/img/parish/winter-path-thumb.webp",
+      "thumbWidth": 640,
+      "thumbHeight": 360,
+      "source": "Передано приходом 13.12.2026",
+      "caption": {
+        "ru": "Заснеженная дорожка к храму",
+        "lt": "Apsnigtas takas į cerkvę",
+        "en": "The snowy path to the church",
+        "pl": "Ośnieżona droga do cerkwi",
+        "de": "Der verschneite Weg zur Kirche",
+        "uk": "Засніжена доріжка до храму"
+      }
+    },
     {
       "id": "church-autumn",
       "web": "assets/img/parish/church-autumn.webp",
@@ -268,6 +334,6 @@
     "news": "royal-doors",
     "notes": "liturgy-altar",
     "support": "church-autumn",
-    "gallery": "domes"
+    "gallery": "winter-path"
   }
 }

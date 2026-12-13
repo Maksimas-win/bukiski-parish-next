@@ -788,12 +788,12 @@
 
   .hero__content {
     gap: 0.75rem;
-    padding-top: 0.75rem;
+    padding-top: clamp(10rem, 50vw, 20rem);
     padding-bottom: calc(3.25rem + 0.25rem);
   }
 
   .hero__shade {
-    background: linear-gradient(to bottom, rgb(10 14 22 / 0.64), rgb(10 14 22 / 0.8));
+    background: linear-gradient(to bottom, transparent 20vw, rgb(10 14 22 / 0.72) 50vw, #0a0e16 min(132vw, 100%));
   }
 
   .hero__title {
