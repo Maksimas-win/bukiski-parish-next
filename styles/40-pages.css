@@ -13,6 +13,7 @@
   color: #fff;
 }
 
+.hero__picture,
 .hero__photo,
 .hero__shade {
   position: absolute;
@@ -24,7 +25,7 @@
 
 .hero__photo {
   object-fit: cover;
-  object-position: 50% 40%;
+  object-position: 39% 40%;
 }
 
 .hero__shade {
@@ -68,7 +69,9 @@
 /* One arrival moment on the home page; nothing else animates on its own. */
 @media (max-width: 40rem) {
   .hero__photo {
-    object-position: 60% 40%;
+    top: -36vw;
+    height: auto;
+    object-position: center;
   }
 }
 
