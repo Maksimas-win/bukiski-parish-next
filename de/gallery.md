@@ -9,6 +9,12 @@ Gemeindeleben
 
 Die Kirche der Geburt Christi in Bukiškis und das Leben der Gemeinde.
 
+Die Christi-Geburt-Kirche nach dem Schneefall
+
+Blaue Kuppeln zwischen verschneiten Zweigen
+
+Der verschneite Weg zur Kirche
+
 Die Kirche im Herbst
 
 Palmsonntag

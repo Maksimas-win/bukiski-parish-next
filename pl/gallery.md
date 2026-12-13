@@ -9,6 +9,12 @@ Language: pl
 
 Cerkiew Narodzenia Pańskiego w Bukiszkach i życie parafii.
 
+Cerkiew Narodzenia Pańskiego po opadach śniegu
+
+Błękitne kopuły wśród ośnieżonych gałęzi
+
+Ośnieżona droga do cerkwi
+
 Cerkiew jesienią
 
 Niedziela Palmowa

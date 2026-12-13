@@ -130,7 +130,7 @@ Language: ru
 
 Обычно по воскресеньям — Божественная литургия в 08:00. Праздничные службы и изменения уточняйте по календарю.
 
-По приходскому календарю. Источник обновлён 13 дек. 2026 г., 11:25 (время Вильнюса).
+По приходскому календарю. Источник обновлён 13 дек. 2026 г., 15:23 (время Вильнюса).
 
 Разделы сайта
 
@@ -179,7 +179,7 @@ Language: ru
 
 [Все фотографии](https://bukiski-hram.net/ru/gallery.html)
 
-- [Вербное воскресенье](https://bukiski-hram.net/ru/gallery.html)
+- [Храм Рождества Христова после снегопада](https://bukiski-hram.net/ru/gallery.html)
 - [Иконостас](https://bukiski-hram.net/ru/gallery.html)
 - [Водосвятный молебен](https://bukiski-hram.net/ru/gallery.html)
 - [У царских врат](https://bukiski-hram.net/ru/gallery.html)

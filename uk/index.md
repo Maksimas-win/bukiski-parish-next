@@ -130,7 +130,7 @@ Language: uk
 
 Зазвичай у неділю — Божественна літургія о 08:00. Святкові служби та зміни уточнюйте за календарем.
 
-За парафіяльним календарем. Джерело оновлено 13 груд. 2026 р., 11:25 (час Вільнюса).
+За парафіяльним календарем. Джерело оновлено 13 груд. 2026 р., 15:23 (час Вільнюса).
 
 Розділи сайту
 
@@ -179,7 +179,7 @@ Language: uk
 
 [Усі фотографії](https://bukiski-hram.net/uk/gallery.html)
 
-- [Вербна неділя](https://bukiski-hram.net/uk/gallery.html)
+- [Храм Різдва Христового після снігопаду](https://bukiski-hram.net/uk/gallery.html)
 - [Іконостас](https://bukiski-hram.net/uk/gallery.html)
 - [Водосвятний молебень](https://bukiski-hram.net/uk/gallery.html)
 - [Біля царських врат](https://bukiski-hram.net/uk/gallery.html)

@@ -130,7 +130,7 @@ Nabożeństwa
 
 Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąteczne i zmiany sprawdzaj w kalendarzu.
 
-Według kalendarza parafialnego. Źródło zaktualizowano 13 gru 2026, 11:25 (czas wileński).
+Według kalendarza parafialnego. Źródło zaktualizowano 13 gru 2026, 15:23 (czas wileński).
 
 Działy strony
 
@@ -179,7 +179,7 @@ Obliczenie od kwoty podatku dochodowego. Ostateczną kwotę ustala VMI.
 
 [Wszystkie zdjęcia](https://bukiski-hram.net/pl/gallery.html)
 
-- [Niedziela Palmowa](https://bukiski-hram.net/pl/gallery.html)
+- [Cerkiew Narodzenia Pańskiego po opadach śniegu](https://bukiski-hram.net/pl/gallery.html)
 - [Ikonostas](https://bukiski-hram.net/pl/gallery.html)
 - [Molebien z poświęceniem wody](https://bukiski-hram.net/pl/gallery.html)
 - [Przy Carskich Wrotach](https://bukiski-hram.net/pl/gallery.html)

@@ -9,6 +9,12 @@ Parish life
 
 The Church of the Nativity of Christ in Bukiškis and the life of the parish.
 
+The Church of the Nativity after snowfall
+
+Blue domes framed by snowy branches
+
+The snowy path to the church
+
 The church in autumn
 
 Palm Sunday

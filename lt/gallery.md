@@ -9,6 +9,12 @@ Parapijos gyvenimas
 
 Kristaus Gimimo cerkvė Bukiškyje ir parapijos gyvenimas.
 
+Kristaus Gimimo cerkvė po snygio
+
+Mėlyni kupolai tarp apsnigtų šakų
+
+Apsnigtas takas į cerkvę
+
 Cerkvė rudenį
 
 Verbų sekmadienis

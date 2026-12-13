@@ -130,7 +130,7 @@ Gottesdienste
 
 Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgottesdienste und Änderungen finden Sie im Kalender.
 
-Nach dem Gemeindekalender. Quelle aktualisiert 13.12.2026, 11:25 (Vilniuser Zeit).
+Nach dem Gemeindekalender. Quelle aktualisiert 13.12.2026, 15:23 (Vilniuser Zeit).
 
 Auf dieser Website
 
@@ -179,7 +179,7 @@ Gemeindeleben
 
 [Alle Fotos](https://bukiski-hram.net/de/gallery.html)
 
-- [Palmsonntag](https://bukiski-hram.net/de/gallery.html)
+- [Die Christi-Geburt-Kirche nach dem Schneefall](https://bukiski-hram.net/de/gallery.html)
 - [Ikonostase](https://bukiski-hram.net/de/gallery.html)
 - [Wasserweihe](https://bukiski-hram.net/de/gallery.html)
 - [An der Königlichen Pforte](https://bukiski-hram.net/de/gallery.html)

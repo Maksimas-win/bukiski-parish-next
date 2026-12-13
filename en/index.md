@@ -130,7 +130,7 @@ Services
 
 Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for feast-day services and changes.
 
-From the parish calendar. Source updated Dec 13, 2026, 11:25 AM (Vilnius time).
+From the parish calendar. Source updated Dec 13, 2026, 3:23 PM (Vilnius time).
 
 On this site
 
@@ -179,7 +179,7 @@ Parish life
 
 [All photos](https://bukiski-hram.net/en/gallery.html)
 
-- [Palm Sunday](https://bukiski-hram.net/en/gallery.html)
+- [The Church of the Nativity after snowfall](https://bukiski-hram.net/en/gallery.html)
 - [The iconostasis](https://bukiski-hram.net/en/gallery.html)
 - [Service of the blessing of water](https://bukiski-hram.net/en/gallery.html)
 - [At the royal doors](https://bukiski-hram.net/en/gallery.html)

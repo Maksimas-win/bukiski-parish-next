@@ -2315,6 +2315,7 @@ html.high-contrast .spotlight__card {
   color: #fff;
 }
 
+.hero__picture,
 .hero__photo,
 .hero__shade {
   position: absolute;
@@ -2326,7 +2327,7 @@ html.high-contrast .spotlight__card {
 
 .hero__photo {
   object-fit: cover;
-  object-position: 50% 40%;
+  object-position: 39% 40%;
 }
 
 .hero__shade {
@@ -2370,7 +2371,9 @@ html.high-contrast .spotlight__card {
 /* One arrival moment on the home page; nothing else animates on its own. */
 @media (max-width: 40rem) {
   .hero__photo {
-    object-position: 60% 40%;
+    top: -36vw;
+    height: auto;
+    object-position: center;
   }
 }
 
@@ -5507,12 +5510,12 @@ html.high-contrast .publication__document-preview {
 
   .hero__content {
     gap: 0.75rem;
-    padding-top: 0.75rem;
+    padding-top: clamp(10rem, 50vw, 20rem);
     padding-bottom: calc(3.25rem + 0.25rem);
   }
 
   .hero__shade {
-    background: linear-gradient(to bottom, rgb(10 14 22 / 0.64), rgb(10 14 22 / 0.8));
+    background: linear-gradient(to bottom, transparent 20vw, rgb(10 14 22 / 0.72) 50vw, #0a0e16 min(132vw, 100%));
   }
 
   .hero__title {
