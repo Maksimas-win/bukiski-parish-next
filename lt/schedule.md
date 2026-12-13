@@ -11,30 +11,7 @@ Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pam
 
 ## 2026 m. gruodis
 
-1. gruodžio 13 d., sekmadienis
-   **08:00 Dieviškoji liturgija**
-   28-asis sekmadienis po Sekminių
-   Bažnytinis kalendorius
-   Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
-   Pagal senąjį kalendorių: lapkričio 30 d.
-   Неделя 28-я по Пятидесятнице. Глас третий.
-   **Šventųjų minėjimas**
-   - Апостола Андрея Первозванного (62).
-   - Св. Илии схимонаха Валаамского и Верхотурского (1900).
-   - Сщмч. Иоанна пресвитера (1937).
-   - Свт. Фрументия, архиеп. Абиссинского (Индийского, Ефиопского) (ок. 380).
-   - Свт. Тудвала, еп. в Уэльсе и Британии (VI) (Кельт. и Брит.).
-   - Свт. еп. Александра Мифимнийского (Греч.).
-   - Св. Петра I (V) в св. Самуила (V-VI) католикосов Грузии.
-   - Св. царя Вахтанга Горгасали (502) (Груз.).
-   **Dienos skaitiniai**
-   - Луки 24:36-53 (на утрене. Евангелие 6-e)
-   - Колоссянам 1:12-18
-   - Луки 13:10-17
-   - 1 Коринфянам 4:9-16 (апостолу)
-   - Иоанна 1:35-51 (апостолу)
-   [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=13&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-2. gruodžio 19 d., šeštadienis
+1. gruodžio 19 d., šeštadienis
    **08:00 Dieviškoji liturgija**
    Bažnytinis kalendorius
    Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
@@ -52,7 +29,7 @@ Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pam
    - Евреям 13:17-21
    - Луки 6:17-23
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=19&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-3. gruodžio 20 d., sekmadienis
+2. gruodžio 20 d., sekmadienis
    **08:00 Dieviškoji liturgija**
    29-asis sekmadienis po Sekminių
    Bažnytinis kalendorius
@@ -85,7 +62,7 @@ Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pam
    - Колоссянам 3:12-16
    - Луки 17:12-19
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=20&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-4. gruodžio 27 d., sekmadienis
+3. gruodžio 27 d., sekmadienis
    **08:00 Dieviškoji liturgija**
    30-asis sekmadienis po Sekminių
    Bažnytinis kalendorius
@@ -2173,7 +2150,7 @@ Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pam
 
 [Stačiatikių kalendorius 2027Dienos skaitiniai ir šventės – knyga, kurią galima vartyti (rusų kalba).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-13 05:31 (Vilniaus laiku).
+Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-13 11:25 (Vilniaus laiku).
 
 [Parapijos kalendorius](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=lt) [Atsisiųsti tvarkaraštį (.ics)](https://bukiski-hram.net/assets/schedule-lt.ics) [Skambinti parapijai +370 636 93506](tel:+37063693506)
 

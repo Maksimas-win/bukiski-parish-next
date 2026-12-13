@@ -11,30 +11,7 @@ Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgo
 
 ## Dezember 2026
 
-1. Sonntag, 13. Dezember
-   **08:00 Göttliche Liturgie**
-   28. Sonntag nach Pfingsten
-   Kirchenkalender
-   Auf Russisch, wie im Gemeindekalender veröffentlicht.
-   Nach dem alten Stil: 30. November
-   Неделя 28-я по Пятидесятнице. Глас третий.
-   **Gedächtnis der Heiligen**
-   - Апостола Андрея Первозванного (62).
-   - Св. Илии схимонаха Валаамского и Верхотурского (1900).
-   - Сщмч. Иоанна пресвитера (1937).
-   - Свт. Фрументия, архиеп. Абиссинского (Индийского, Ефиопского) (ок. 380).
-   - Свт. Тудвала, еп. в Уэльсе и Британии (VI) (Кельт. и Брит.).
-   - Свт. еп. Александра Мифимнийского (Греч.).
-   - Св. Петра I (V) в св. Самуила (V-VI) католикосов Грузии.
-   - Св. царя Вахтанга Горгасали (502) (Груз.).
-   **Lesungen des Tages**
-   - Луки 24:36-53 (на утрене. Евангелие 6-e)
-   - Колоссянам 1:12-18
-   - Луки 13:10-17
-   - 1 Коринфянам 4:9-16 (апостолу)
-   - Иоанна 1:35-51 (апостолу)
-   [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=13&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-2. Samstag, 19. Dezember
+1. Samstag, 19. Dezember
    **08:00 Göttliche Liturgie**
    Kirchenkalender
    Auf Russisch, wie im Gemeindekalender veröffentlicht.
@@ -52,7 +29,7 @@ Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgo
    - Евреям 13:17-21
    - Луки 6:17-23
    [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=19&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-3. Sonntag, 20. Dezember
+2. Sonntag, 20. Dezember
    **08:00 Göttliche Liturgie**
    29. Sonntag nach Pfingsten
    Kirchenkalender
@@ -85,7 +62,7 @@ Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgo
    - Колоссянам 3:12-16
    - Луки 17:12-19
    [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=20&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-4. Sonntag, 27. Dezember
+3. Sonntag, 27. Dezember
    **08:00 Göttliche Liturgie**
    30. Sonntag nach Pfingsten
    Kirchenkalender
@@ -2173,7 +2150,7 @@ Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgo
 
 [Orthodoxer Kalender 2027Tageslesungen und Feste als Buch zum Durchblättern (auf Russisch).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Nach dem Gemeindekalender. Quelle aktualisiert 13.12.2026, 05:31 (Vilniuser Zeit).
+Nach dem Gemeindekalender. Quelle aktualisiert 13.12.2026, 11:25 (Vilniuser Zeit).
 
 [Gemeindekalender](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=de) [Gottesdienstplan herunterladen (.ics)](https://bukiski-hram.net/assets/schedule-de.ics) [Gemeinde anrufen +370 636 93506](tel:+37063693506)
 

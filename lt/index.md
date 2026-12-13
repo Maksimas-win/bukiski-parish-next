@@ -25,30 +25,7 @@ Pamaldos
 
 [Atidaryti tvarkaraštį](https://bukiski-hram.net/lt/schedule.html)
 
-1. gruodžio 13 d., sekmadienis
-   **08:00 Dieviškoji liturgija**
-   28-asis sekmadienis po Sekminių
-   Bažnytinis kalendorius
-   Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
-   Pagal senąjį kalendorių: lapkričio 30 d.
-   Неделя 28-я по Пятидесятнице. Глас третий.
-   **Šventųjų minėjimas**
-   - Апостола Андрея Первозванного (62).
-   - Св. Илии схимонаха Валаамского и Верхотурского (1900).
-   - Сщмч. Иоанна пресвитера (1937).
-   - Свт. Фрументия, архиеп. Абиссинского (Индийского, Ефиопского) (ок. 380).
-   - Свт. Тудвала, еп. в Уэльсе и Британии (VI) (Кельт. и Брит.).
-   - Свт. еп. Александра Мифимнийского (Греч.).
-   - Св. Петра I (V) в св. Самуила (V-VI) католикосов Грузии.
-   - Св. царя Вахтанга Горгасали (502) (Груз.).
-   **Dienos skaitiniai**
-   - Луки 24:36-53 (на утрене. Евангелие 6-e)
-   - Колоссянам 1:12-18
-   - Луки 13:10-17
-   - 1 Коринфянам 4:9-16 (апостолу)
-   - Иоанна 1:35-51 (апостолу)
-   [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=13&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-2. gruodžio 19 d., šeštadienis
+1. gruodžio 19 d., šeštadienis
    **08:00 Dieviškoji liturgija**
    Bažnytinis kalendorius
    Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
@@ -66,7 +43,7 @@ Pamaldos
    - Евреям 13:17-21
    - Луки 6:17-23
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=19&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-3. gruodžio 20 d., sekmadienis
+2. gruodžio 20 d., sekmadienis
    **08:00 Dieviškoji liturgija**
    29-asis sekmadienis po Sekminių
    Bažnytinis kalendorius
@@ -99,7 +76,7 @@ Pamaldos
    - Колоссянам 3:12-16
    - Луки 17:12-19
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=20&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-4. gruodžio 27 d., sekmadienis
+3. gruodžio 27 d., sekmadienis
    **08:00 Dieviškoji liturgija**
    30-asis sekmadienis po Sekminių
    Bažnytinis kalendorius
@@ -123,10 +100,37 @@ Pamaldos
    - Колоссянам 3:4-11 (недели 29-й)
    - Луки 14:16-24 (недели 28-й)
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=27&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
+4. sausio 3 d., sekmadienis
+   **08:00 Dieviškoji liturgija**
+   31-asis sekmadienis po Sekminių
+   Bažnytinis kalendorius
+   Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
+   Pagal senąjį kalendorių: gruodžio 21 d.
+   Неделя 31-я по Пятидесятнице, пред Рождеством Христовым, святых отец. Глас шестый.
+   **Šventųjų minėjimas**
+   - Предпразднство Рождества Христова.
+   - Мч. Иулиании и с нею 500 мужей и 130-ти жен, в Никомидии пострадавших (304).
+   - Преставление свт. Петра, митр. Московского и всея России, чудотворца (1326).
+   - Сщмч. Михаила пресвитера (1918).
+   - Сщмч. Сергия диакона (1937).
+   - Сщмч. Никиты, еп. Белевского (1938).
+   - Сщмч. Леонтия диакона (1940).
+   - Блгв. кн. Иулиании Вяземской (1406).
+   - Преставление блж. Прокопия, Христа ради юродивого, Вятского (1627).
+   - Св. Филарета (в схиме Феодосия), митр. Киевского (1857).
+   - Мч. Фемистоклея Мир Ликийского (251).
+   - Преп. Макария постника, настоятеля Хахульского монастыря (XI) (Груз.).
+   - Св. Антония II, католикоса Грузии (1827) (Груз.).
+   - Обретение мощей (1950) новомч. Ефраима монаха (1426).
+   **Dienos skaitiniai**
+   - Иоанна 20:19-31 (на утрене. Евангелие 9-e)
+   - Евреям 11:9-10, 17-23, 32-40 (недели пред Рождеством Xристовым)
+   - Матфея 1:1-25 (недели пред Рождеством Xристовым)
+   [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=3&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pamaldų laiką ir tvarkaraščio pakeitimus tikrinkite kalendoriuje.
 
-Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-13 05:31 (Vilniaus laiku).
+Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-13 11:25 (Vilniaus laiku).
 
 Svetainės skyriai
 

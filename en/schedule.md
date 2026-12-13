@@ -11,30 +11,7 @@ Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for
 
 ## December 2026
 
-1. Sunday, December 13
-   **08:00 Divine Liturgy**
-   28th Sunday after Pentecost
-   Church calendar
-   Given in Russian, as published in the parish calendar.
-   Old style (Julian): November 30
-   Неделя 28-я по Пятидесятнице. Глас третий.
-   **Saints commemorated**
-   - Апостола Андрея Первозванного (62).
-   - Св. Илии схимонаха Валаамского и Верхотурского (1900).
-   - Сщмч. Иоанна пресвитера (1937).
-   - Свт. Фрументия, архиеп. Абиссинского (Индийского, Ефиопского) (ок. 380).
-   - Свт. Тудвала, еп. в Уэльсе и Британии (VI) (Кельт. и Брит.).
-   - Свт. еп. Александра Мифимнийского (Греч.).
-   - Св. Петра I (V) в св. Самуила (V-VI) католикосов Грузии.
-   - Св. царя Вахтанга Горгасали (502) (Груз.).
-   **Readings of the day**
-   - Луки 24:36-53 (на утрене. Евангелие 6-e)
-   - Колоссянам 1:12-18
-   - Луки 13:10-17
-   - 1 Коринфянам 4:9-16 (апостолу)
-   - Иоанна 1:35-51 (апостолу)
-   [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=13&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-2. Saturday, December 19
+1. Saturday, December 19
    **08:00 Divine Liturgy**
    Church calendar
    Given in Russian, as published in the parish calendar.
@@ -52,7 +29,7 @@ Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for
    - Евреям 13:17-21
    - Луки 6:17-23
    [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=19&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-3. Sunday, December 20
+2. Sunday, December 20
    **08:00 Divine Liturgy**
    29th Sunday after Pentecost
    Church calendar
@@ -85,7 +62,7 @@ Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for
    - Колоссянам 3:12-16
    - Луки 17:12-19
    [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=20&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-4. Sunday, December 27
+3. Sunday, December 27
    **08:00 Divine Liturgy**
    30th Sunday after Pentecost
    Church calendar
@@ -2173,7 +2150,7 @@ Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for
 
 [Orthodox calendar 2027Daily readings and feasts in a book you can leaf through (in Russian).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-From the parish calendar. Source updated Dec 13, 2026, 5:31 AM (Vilnius time).
+From the parish calendar. Source updated Dec 13, 2026, 11:25 AM (Vilnius time).
 
 [Parish calendar](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=en) [Download schedule (.ics)](https://bukiski-hram.net/assets/schedule-en.ics) [Call the parish +370 636 93506](tel:+37063693506)
 

@@ -78,39 +78,10 @@
     }
   },
   "schedule": {
-    "sourceUpdatedAt": "2026-12-13T03:31:01.583Z",
+    "sourceUpdatedAt": "2026-12-13T09:25:42.273Z",
     "maxAgeHours": 48,
     "stale": false,
     "items": [
-      {
-        "id": "svc-1822e6872f250c6e280c",
-        "start": "2026-12-13T06:00:00.000Z",
-        "type": "service",
-        "title": {
-          "ru": "Божественная литургия",
-          "lt": "Dieviškoji liturgija",
-          "en": "Divine Liturgy",
-          "pl": "Boska Liturgia",
-          "de": "Göttliche Liturgie",
-          "uk": "Божественна літургія"
-        },
-        "detailsUrl": {
-          "ru": "https://bukiski-hram.net/ru/schedule.html",
-          "lt": "https://bukiski-hram.net/lt/schedule.html",
-          "en": "https://bukiski-hram.net/en/schedule.html",
-          "pl": "https://bukiski-hram.net/pl/schedule.html",
-          "de": "https://bukiski-hram.net/de/schedule.html",
-          "uk": "https://bukiski-hram.net/uk/schedule.html"
-        },
-        "summary": {
-          "ru": "Неделя 28-я по Пятидесятнице",
-          "lt": "28-asis sekmadienis po Sekminių",
-          "en": "28th Sunday after Pentecost",
-          "pl": "28. niedziela po Pięćdziesiątnicy",
-          "de": "28. Sonntag nach Pfingsten",
-          "uk": "Неділя 28-ма по П’ятидесятниці"
-        }
-      },
       {
         "id": "svc-cbe317db75849e6c1bc1",
         "start": "2026-12-19T06:00:00.000Z",
@@ -412,6 +383,35 @@
           "pl": "34. niedziela po Pięćdziesiątnicy",
           "de": "34. Sonntag nach Pfingsten",
           "uk": "Неділя 34-та по П’ятидесятниці"
+        }
+      },
+      {
+        "id": "svc-653f48a1c9b9c77fe600",
+        "start": "2027-01-31T06:00:00.000Z",
+        "type": "service",
+        "title": {
+          "ru": "Божественная литургия",
+          "lt": "Dieviškoji liturgija",
+          "en": "Divine Liturgy",
+          "pl": "Boska Liturgia",
+          "de": "Göttliche Liturgie",
+          "uk": "Божественна літургія"
+        },
+        "detailsUrl": {
+          "ru": "https://bukiski-hram.net/ru/schedule.html",
+          "lt": "https://bukiski-hram.net/lt/schedule.html",
+          "en": "https://bukiski-hram.net/en/schedule.html",
+          "pl": "https://bukiski-hram.net/pl/schedule.html",
+          "de": "https://bukiski-hram.net/de/schedule.html",
+          "uk": "https://bukiski-hram.net/uk/schedule.html"
+        },
+        "summary": {
+          "ru": "Неделя 35-я по Пятидесятнице",
+          "lt": "35-asis sekmadienis po Sekminių",
+          "en": "35th Sunday after Pentecost",
+          "pl": "35. niedziela po Pięćdziesiątnicy",
+          "de": "35. Sonntag nach Pfingsten",
+          "uk": "Неділя 35-та по П’ятидесятниці"
         }
       }
     ]

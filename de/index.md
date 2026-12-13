@@ -25,30 +25,7 @@ Gottesdienste
 
 [Gottesdienstplan öffnen](https://bukiski-hram.net/de/schedule.html)
 
-1. Sonntag, 13. Dezember
-   **08:00 Göttliche Liturgie**
-   28. Sonntag nach Pfingsten
-   Kirchenkalender
-   Auf Russisch, wie im Gemeindekalender veröffentlicht.
-   Nach dem alten Stil: 30. November
-   Неделя 28-я по Пятидесятнице. Глас третий.
-   **Gedächtnis der Heiligen**
-   - Апостола Андрея Первозванного (62).
-   - Св. Илии схимонаха Валаамского и Верхотурского (1900).
-   - Сщмч. Иоанна пресвитера (1937).
-   - Свт. Фрументия, архиеп. Абиссинского (Индийского, Ефиопского) (ок. 380).
-   - Свт. Тудвала, еп. в Уэльсе и Британии (VI) (Кельт. и Брит.).
-   - Свт. еп. Александра Мифимнийского (Греч.).
-   - Св. Петра I (V) в св. Самуила (V-VI) католикосов Грузии.
-   - Св. царя Вахтанга Горгасали (502) (Груз.).
-   **Lesungen des Tages**
-   - Луки 24:36-53 (на утрене. Евангелие 6-e)
-   - Колоссянам 1:12-18
-   - Луки 13:10-17
-   - 1 Коринфянам 4:9-16 (апостолу)
-   - Иоанна 1:35-51 (апостолу)
-   [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=13&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-2. Samstag, 19. Dezember
+1. Samstag, 19. Dezember
    **08:00 Göttliche Liturgie**
    Kirchenkalender
    Auf Russisch, wie im Gemeindekalender veröffentlicht.
@@ -66,7 +43,7 @@ Gottesdienste
    - Евреям 13:17-21
    - Луки 6:17-23
    [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=19&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-3. Sonntag, 20. Dezember
+2. Sonntag, 20. Dezember
    **08:00 Göttliche Liturgie**
    29. Sonntag nach Pfingsten
    Kirchenkalender
@@ -99,7 +76,7 @@ Gottesdienste
    - Колоссянам 3:12-16
    - Луки 17:12-19
    [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=20&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-4. Sonntag, 27. Dezember
+3. Sonntag, 27. Dezember
    **08:00 Göttliche Liturgie**
    30. Sonntag nach Pfingsten
    Kirchenkalender
@@ -123,10 +100,37 @@ Gottesdienste
    - Колоссянам 3:4-11 (недели 29-й)
    - Луки 14:16-24 (недели 28-й)
    [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=27&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
+4. Sonntag, 3. Januar
+   **08:00 Göttliche Liturgie**
+   31. Sonntag nach Pfingsten
+   Kirchenkalender
+   Auf Russisch, wie im Gemeindekalender veröffentlicht.
+   Nach dem alten Stil: 21. Dezember
+   Неделя 31-я по Пятидесятнице, пред Рождеством Христовым, святых отец. Глас шестый.
+   **Gedächtnis der Heiligen**
+   - Предпразднство Рождества Христова.
+   - Мч. Иулиании и с нею 500 мужей и 130-ти жен, в Никомидии пострадавших (304).
+   - Преставление свт. Петра, митр. Московского и всея России, чудотворца (1326).
+   - Сщмч. Михаила пресвитера (1918).
+   - Сщмч. Сергия диакона (1937).
+   - Сщмч. Никиты, еп. Белевского (1938).
+   - Сщмч. Леонтия диакона (1940).
+   - Блгв. кн. Иулиании Вяземской (1406).
+   - Преставление блж. Прокопия, Христа ради юродивого, Вятского (1627).
+   - Св. Филарета (в схиме Феодосия), митр. Киевского (1857).
+   - Мч. Фемистоклея Мир Ликийского (251).
+   - Преп. Макария постника, настоятеля Хахульского монастыря (XI) (Груз.).
+   - Св. Антония II, католикоса Грузии (1827) (Груз.).
+   - Обретение мощей (1950) новомч. Ефраима монаха (1426).
+   **Lesungen des Tages**
+   - Иоанна 20:19-31 (на утрене. Евангелие 9-e)
+   - Евреям 11:9-10, 17-23, 32-40 (недели пред Рождеством Xристовым)
+   - Матфея 1:1-25 (недели пред Рождеством Xристовым)
+   [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=3&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgottesdienste und Änderungen finden Sie im Kalender.
 
-Nach dem Gemeindekalender. Quelle aktualisiert 13.12.2026, 05:31 (Vilniuser Zeit).
+Nach dem Gemeindekalender. Quelle aktualisiert 13.12.2026, 11:25 (Vilniuser Zeit).
 
 Auf dieser Website
 
