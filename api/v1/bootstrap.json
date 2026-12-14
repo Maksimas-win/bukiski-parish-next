@@ -78,7 +78,7 @@
     }
   },
   "schedule": {
-    "sourceUpdatedAt": "2026-12-14T09:31:55.799Z",
+    "sourceUpdatedAt": "2026-12-14T15:27:11.986Z",
     "maxAgeHours": 48,
     "stale": false,
     "items": [
@@ -213,7 +213,7 @@
       },
       {
         "id": "svc-5f8b381166ab426f7b39",
-        "start": "2027-01-06T21:45:00.000Z",
+        "start": "2027-01-06T21:30:00.000Z",
         "type": "service",
         "title": {
           "ru": "Часы и ночная литургия",

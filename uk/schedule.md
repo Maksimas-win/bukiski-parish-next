@@ -144,7 +144,7 @@ Language: uk
    - Луки 2:1-20 (на Божественной Литургии)
    [Джерело календаря](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=6&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
 3. середа, 6 січняСвято
-   **23:45 Часи і нічна літургія**
+   **23:30 Часи і нічна літургія**
    Різдво Христове
    Церковний календар
    Подано російською, як у парафіяльному календарі.
@@ -2150,7 +2150,7 @@ Language: uk
 
 [Православний календар 2027Читання дня і свята — книга, яку можна гортати (російською мовою).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-За парафіяльним календарем. Джерело оновлено 14 груд. 2026 р., 11:31 (час Вільнюса).
+За парафіяльним календарем. Джерело оновлено 14 груд. 2026 р., 17:27 (час Вільнюса).
 
 [Парафіяльний календар](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=uk) [Завантажити розклад (.ics)](https://bukiski-hram.net/assets/schedule-uk.ics) [Зателефонувати до парафії +370 636 93506](tel:+37063693506)
 

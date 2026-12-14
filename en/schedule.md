@@ -144,7 +144,7 @@ Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for
    - Луки 2:1-20 (на Божественной Литургии)
    [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=6&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
 3. Wednesday, January 6Feast day
-   **23:45 Hours and night Liturgy**
+   **23:30 Hours and night Liturgy**
    Nativity of Christ
    Church calendar
    Given in Russian, as published in the parish calendar.
@@ -2150,7 +2150,7 @@ Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for
 
 [Orthodox calendar 2027Daily readings and feasts in a book you can leaf through (in Russian).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-From the parish calendar. Source updated Dec 14, 2026, 11:31 AM (Vilnius time).
+From the parish calendar. Source updated Dec 14, 2026, 5:27 PM (Vilnius time).
 
 [Parish calendar](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=en) [Download schedule (.ics)](https://bukiski-hram.net/assets/schedule-en.ics) [Call the parish +370 636 93506](tel:+37063693506)
 
