@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:45:04.439Z",
+  "generatedAt": "2026-12-14T03:50:44.938Z",
   "production": true,
   "basePath": "",
   "documentDelivery": "envelope",
@@ -9,6 +9,6 @@
   "documents": 6,
   "markdownPages": 178,
   "pageDates": "previous publication",
-  "confirmedServices": 80,
-  "sourceUpdatedAt": "2026-12-13T21:23:41.713Z"
+  "confirmedServices": 79,
+  "sourceUpdatedAt": "2026-12-14T03:33:59.957Z"
 }
