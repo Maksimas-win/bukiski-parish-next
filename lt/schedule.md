@@ -2147,10 +2147,31 @@ Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pam
    - 2 Тимофею 4:5-8 (недели пред Богоявлением)
    - Марка 1:1-8 (недели пред Богоявлением)
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=16&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
+7. sausio 19 d., trečiadienisŠventė
+   **08:00 Dieviškoji liturgija**
+   Viešpaties Krikštas. Dievo Apsireiškimas
+   Bažnytinis kalendorius
+   Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
+   Pagal senąjį kalendorių: sausio 6 d.
+   Седмица 31-я по Пятидесятнице. Глас пятый.
+   **Šventųjų minėjimas**
+   - Богоявление. Крещение Господа Иисуса Христа.
+   - Преставление свт. Феофана, Затворника Вышенского (1894).
+   - Сщмч. Романа, турками обезглавленного (Греч.).
+   - Российских новомчч.: пресв. Андрея и с ним Лидии, Домники, Марии и двух других дочерей (1919).
+   - Мч. Иоанна (1942).
+   - Прп. Лаврентия Черниговского (1950).
+   **Dienos skaitiniai**
+   - Марка 1:9-11 (на утрене)
+   - Титу 2:11-14; 3:4-7
+   - Матфея 3:13-17
+   - 1 Коринфянам 10:1-4 (на освящении воды)
+   - Марка 1:9-11 (на освящении воды)
+   [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=19&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 [Stačiatikių kalendorius 2027Dienos skaitiniai ir šventės – knyga, kurią galima vartyti (rusų kalba).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-14 23:23 (Vilniaus laiku).
+Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-15 11:28 (Vilniaus laiku).
 
 [Parapijos kalendorius](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=lt) [Atsisiųsti tvarkaraštį (.ics)](https://bukiski-hram.net/assets/schedule-lt.ics) [Skambinti parapijai +370 636 93506](tel:+37063693506)
 

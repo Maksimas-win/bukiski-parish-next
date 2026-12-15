@@ -2147,10 +2147,31 @@ Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgo
    - 2 Тимофею 4:5-8 (недели пред Богоявлением)
    - Марка 1:1-8 (недели пред Богоявлением)
    [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=16&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
+7. Mittwoch, 19. JanuarFesttag
+   **08:00 Göttliche Liturgie**
+   Theophanie. Taufe des Herrn
+   Kirchenkalender
+   Auf Russisch, wie im Gemeindekalender veröffentlicht.
+   Nach dem alten Stil: 6. Januar
+   Седмица 31-я по Пятидесятнице. Глас пятый.
+   **Gedächtnis der Heiligen**
+   - Богоявление. Крещение Господа Иисуса Христа.
+   - Преставление свт. Феофана, Затворника Вышенского (1894).
+   - Сщмч. Романа, турками обезглавленного (Греч.).
+   - Российских новомчч.: пресв. Андрея и с ним Лидии, Домники, Марии и двух других дочерей (1919).
+   - Мч. Иоанна (1942).
+   - Прп. Лаврентия Черниговского (1950).
+   **Lesungen des Tages**
+   - Марка 1:9-11 (на утрене)
+   - Титу 2:11-14; 3:4-7
+   - Матфея 3:13-17
+   - 1 Коринфянам 10:1-4 (на освящении воды)
+   - Марка 1:9-11 (на освящении воды)
+   [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=19&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 [Orthodoxer Kalender 2027Tageslesungen und Feste als Buch zum Durchblättern (auf Russisch).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Nach dem Gemeindekalender. Quelle aktualisiert 14.12.2026, 23:23 (Vilniuser Zeit).
+Nach dem Gemeindekalender. Quelle aktualisiert 15.12.2026, 11:28 (Vilniuser Zeit).
 
 [Gemeindekalender](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=de) [Gottesdienstplan herunterladen (.ics)](https://bukiski-hram.net/assets/schedule-de.ics) [Gemeinde anrufen +370 636 93506](tel:+37063693506)
 
