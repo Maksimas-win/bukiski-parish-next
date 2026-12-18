@@ -1,4 +1,5 @@
 // Core sections with editorial text: contacts, history, sacraments, gallery, support, privacy.
+import { wedding, weddingPath } from './wedding.mjs';
 import { WEB_UI } from '../../../assets/js/assistant/web-i18n.js';
 
 import { html, attrs } from '../html.mjs';
@@ -96,7 +97,7 @@ const SACRAMENT_ICONS = ['font', 'chalice', 'rings', 'candle'];
 export function sacramentsPage(site, lang, t) {
   return html`${pageHead({ title: t.sacraments, intro: t.sacramentsIntro, site, page: 'sacraments', t })}
   <section class="shell card-grid card-grid--two">
-    ${t.sacramentItems.map(([heading, text], index) => html`<article class="card card--icon" data-tilt><span class="card__badge">${emblem(SACRAMENT_ICONS[index] || 'church')}</span><h2>${heading}</h2><p>${text}</p></article>`)}
+    ${t.sacramentItems.map(([heading, text], index) => html`<article class="card card--icon" data-tilt><span class="card__badge">${emblem(SACRAMENT_ICONS[index] || 'church')}</span><h2>${heading}</h2><p>${text}</p>${SACRAMENT_ICONS[index] === 'rings' ? html`<p>${siteLink(site, weddingPath(lang), wedding[lang][0])}</p>` : ''}</article>`)}
   </section>
   <section class="shell services-grid">
     <article class="card">
