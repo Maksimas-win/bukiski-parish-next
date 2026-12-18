@@ -21,6 +21,8 @@ Pasirengimą ir išpažinties laiką aptarkite su kunigu.
 
 Iš anksto suderinkite galimybę tuoktis cerkvėje, pasirengimą ir datą.
 
+[Pasirengimas Santuokos sakramentui](https://bukiski-hram.net/lt/venchanie.html)
+
 ## Malda ir pastoracinė pagalba
 
 Dėl pamaldų už mirusiuosius, kitų maldos poreikių ar ligonio aplankymo susisiekite su parapija.

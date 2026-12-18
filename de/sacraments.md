@@ -21,6 +21,8 @@ Die Vorbereitung und die Zeit der Beichte erfragen Sie bitte beim Priester.
 
 Vereinbaren Sie die Möglichkeit der Trauung, die Vorbereitung und den Termin rechtzeitig.
 
+[Vorbereitung auf die orthodoxe Trauung](https://bukiski-hram.net/de/venchanie.html)
+
 ## Gedächtnis und Seelsorge
 
 Wegen einer Panichida, eines Moleben oder eines Krankenbesuchs wenden Sie sich bitte an die Gemeinde.

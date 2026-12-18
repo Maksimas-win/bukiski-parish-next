@@ -21,6 +21,8 @@ Ask the priest about preparation and the time for Confession.
 
 Speak to the priest in advance about marrying in the church, how to prepare and a suitable date.
 
+[Preparing for an Orthodox wedding](https://bukiski-hram.net/en/venchanie.html)
+
 ## Commemoration and pastoral care
 
 Contact the parish about memorial services, other prayer needs or a visit to someone who is ill.

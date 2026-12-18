@@ -21,6 +21,8 @@ Sposób przygotowania i godzinę spowiedzi uzgodnij z kapłanem.
 
 Możliwość zawarcia ślubu, przygotowanie i datę uzgodnij z wyprzedzeniem.
 
+[Przygotowanie do ślubu cerkiewnego](https://bukiski-hram.net/pl/venchanie.html)
+
 ## Wspomnienie i opieka duszpasterska
 
 W sprawie panichidy, molebnu lub odwiedzin chorego skontaktuj się z parafią.

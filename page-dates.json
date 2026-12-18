@@ -1,12 +1,16 @@
 {
  "version": 1,
  "pages": {
+  "/ru/venchanie.html": {
+   "fingerprint": "4eef15c774a55b78ee8b",
+   "lastmod": "2026-12-18"
+  },
   "/ru/": {
-   "fingerprint": "7f535df9e4adc515c64f",
+   "fingerprint": "30872c5113a49112e864",
    "lastmod": "2026-12-18"
   },
   "/ru/schedule.html": {
-   "fingerprint": "807c226a3ef5ba07cd58",
+   "fingerprint": "982b6eddee52dd61abdc",
    "lastmod": "2026-12-18"
   },
   "/ru/history.html": {
@@ -14,8 +18,8 @@
    "lastmod": "2026-11-26"
   },
   "/ru/sacraments.html": {
-   "fingerprint": "87ba3b3bdf67c56b057e",
-   "lastmod": "2026-11-26"
+   "fingerprint": "c90db754bd8d679208c0",
+   "lastmod": "2026-12-18"
   },
   "/ru/gallery.html": {
    "fingerprint": "528f6608575f12fa0e86",
@@ -53,12 +57,16 @@
    "fingerprint": "91adf70ae5f1ccd77084",
    "lastmod": "2026-12-04"
   },
+  "/lt/venchanie.html": {
+   "fingerprint": "2f646e9a20e4a4b77b60",
+   "lastmod": "2026-12-18"
+  },
   "/lt/": {
-   "fingerprint": "9bd8b02fbe48530d938e",
+   "fingerprint": "4602a4c681c765b6b5d7",
    "lastmod": "2026-12-18"
   },
   "/lt/schedule.html": {
-   "fingerprint": "d5f9771d86ab73402bcc",
+   "fingerprint": "6f7e8d6a25f10b667901",
    "lastmod": "2026-12-18"
   },
   "/lt/history.html": {
@@ -66,8 +74,8 @@
    "lastmod": "2026-11-26"
   },
   "/lt/sacraments.html": {
-   "fingerprint": "3aaf6c7605dbaaf85b2a",
-   "lastmod": "2026-11-26"
+   "fingerprint": "ab2e2bf80a929dbe623f",
+   "lastmod": "2026-12-18"
   },
   "/lt/gallery.html": {
    "fingerprint": "820c4978b83c789fbdb3",
@@ -105,12 +113,16 @@
    "fingerprint": "1cd977e00e29ea012f99",
    "lastmod": "2026-12-04"
   },
+  "/en/venchanie.html": {
+   "fingerprint": "5a9a9ad6f9803a05e95f",
+   "lastmod": "2026-12-18"
+  },
   "/en/": {
-   "fingerprint": "7dc0bcb3bdcc7a99644c",
+   "fingerprint": "801c2841711d11d555b5",
    "lastmod": "2026-12-18"
   },
   "/en/schedule.html": {
-   "fingerprint": "0251fd2dcdea40da504b",
+   "fingerprint": "3f3d08c37a08ce4f6052",
    "lastmod": "2026-12-18"
   },
   "/en/history.html": {
@@ -118,8 +130,8 @@
    "lastmod": "2026-11-26"
   },
   "/en/sacraments.html": {
-   "fingerprint": "958a242235f6401868e3",
-   "lastmod": "2026-11-26"
+   "fingerprint": "1b15bbd8bda5d03af7bd",
+   "lastmod": "2026-12-18"
   },
   "/en/gallery.html": {
    "fingerprint": "cb372cdca826c35fa606",
@@ -157,12 +169,16 @@
    "fingerprint": "d5c867285a8d95cd85b6",
    "lastmod": "2026-12-04"
   },
+  "/pl/venchanie.html": {
+   "fingerprint": "72a0053bcf04e99c6636",
+   "lastmod": "2026-12-18"
+  },
   "/pl/": {
-   "fingerprint": "e9c633e1ee18f47904eb",
+   "fingerprint": "0d75c2cfc7ddaceac431",
    "lastmod": "2026-12-18"
   },
   "/pl/schedule.html": {
-   "fingerprint": "e18ce52abc71ef445dde",
+   "fingerprint": "9a5f979e9f9a1c03871c",
    "lastmod": "2026-12-18"
   },
   "/pl/history.html": {
@@ -170,8 +186,8 @@
    "lastmod": "2026-11-26"
   },
   "/pl/sacraments.html": {
-   "fingerprint": "5a22521eacb9de4f8048",
-   "lastmod": "2026-11-26"
+   "fingerprint": "a0e04e0ac0cb0e76379d",
+   "lastmod": "2026-12-18"
   },
   "/pl/gallery.html": {
    "fingerprint": "7728f2163458a2ff7e16",
@@ -209,12 +225,16 @@
    "fingerprint": "39a0661ef6c1a476bb70",
    "lastmod": "2026-12-04"
   },
+  "/de/venchanie.html": {
+   "fingerprint": "8831116476b61fbde99a",
+   "lastmod": "2026-12-18"
+  },
   "/de/": {
-   "fingerprint": "3f8b444910b545c322c4",
+   "fingerprint": "e400fe2664f4a9db39e8",
    "lastmod": "2026-12-18"
   },
   "/de/schedule.html": {
-   "fingerprint": "f9f71ca5d60d3c144276",
+   "fingerprint": "104adadee172b0650d72",
    "lastmod": "2026-12-18"
   },
   "/de/history.html": {
@@ -222,8 +242,8 @@
    "lastmod": "2026-11-26"
   },
   "/de/sacraments.html": {
-   "fingerprint": "102de2d1daab5f70f6f2",
-   "lastmod": "2026-11-26"
+   "fingerprint": "c1627b43c22d90a3861c",
+   "lastmod": "2026-12-18"
   },
   "/de/gallery.html": {
    "fingerprint": "a3b8843f358829a39c7a",
@@ -261,12 +281,16 @@
    "fingerprint": "a08c852f2e06674fc9b8",
    "lastmod": "2026-12-04"
   },
+  "/uk/venchanie.html": {
+   "fingerprint": "8e84c982b7e522a80346",
+   "lastmod": "2026-12-18"
+  },
   "/uk/": {
-   "fingerprint": "f4a88c09a42ff7873933",
+   "fingerprint": "5ab8cac2bd1cd8edbd13",
    "lastmod": "2026-12-18"
   },
   "/uk/schedule.html": {
-   "fingerprint": "2bdc7c26b8ae5566c5a1",
+   "fingerprint": "8bbbbd418a1ec9278631",
    "lastmod": "2026-12-18"
   },
   "/uk/history.html": {
@@ -274,8 +298,8 @@
    "lastmod": "2026-11-26"
   },
   "/uk/sacraments.html": {
-   "fingerprint": "6e13c7a08675abefb60f",
-   "lastmod": "2026-11-26"
+   "fingerprint": "2b0026b2dcf42707dbec",
+   "lastmod": "2026-12-18"
   },
   "/uk/gallery.html": {
    "fingerprint": "33fbfc57a7472fa7a07f",
