@@ -13,6 +13,7 @@ import { loadSite, ROOT, DIST, CORE_PAGES } from './lib/site.mjs';
 import { createCatalog, RETIRED_PATHS } from './lib/catalog.mjs';
 import { PAGE_DATES_FILE, contentFingerprint, lastmodOf, loadPageDates, pageDatesFile } from './lib/page-dates.mjs';
 import { renderDocument } from './lib/layout.mjs';
+import { wedding, weddingPath, weddingPage } from './lib/pages/wedding.mjs';
 import { homePage } from './lib/pages/home.mjs';
 import { schedulePage } from './lib/pages/schedule.mjs';
 import { contactsPage, historyPage, sacramentsPage, galleryPage, supportPage, privacyPage, aboutPage, notFoundPage } from './lib/pages/parish.mjs';
@@ -131,6 +132,13 @@ function addCorePages() {
       privacy: () => privacyPage(site, lang, t),
       about: () => aboutPage(site, lang, t)
     };
+    addRoute({
+      lang, pageId: 'wedding', title: wedding[lang][0], description: wedding[lang][1],
+      body: weddingPage(site, lang, t), path: weddingPath(lang),
+      trail: [{ name: t.sacraments, path: site.route(lang, 'sacraments') },
+        { name: wedding[lang][0], path: weddingPath(lang) }],
+      alternates: site.languages.map(code => ({ lang: code, path: weddingPath(code) }))
+    });
     const gpm = gpmMeta(site, lang);
     for (const pageId of CORE_PAGES) {
       addRoute({
