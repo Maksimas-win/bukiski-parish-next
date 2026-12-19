@@ -25,25 +25,7 @@ Gottesdienste
 
 [Gottesdienstplan öffnen](https://bukiski-hram.net/de/schedule.html)
 
-1. Samstag, 19. Dezember
-   **08:00 Göttliche Liturgie**
-   Kirchenkalender
-   Auf Russisch, wie im Gemeindekalender veröffentlicht.
-   Nach dem alten Stil: 6. Dezember
-   Седмица 29-я по Пятидесятнице. Глас третий.
-   **Gedächtnis der Heiligen**
-   - Святителя Николая, архиепископа Мир Ликийских чудотворца (ок. 345).
-   - Блж. Максима, митр. Киевского.
-   - Новомч. Николая Караманийского, в Малой Азии (1657) (Греч.).
-   - Свт. Николая, еп. Патарского.
-   - Св. Феофила, еп. Антиохского (181).
-   - Св. Аврамия еп. Битинского в Кратии (VI).
-   **Lesungen des Tages**
-   - Иоанна 10:9-16 (на утрене)
-   - Евреям 13:17-21
-   - Луки 6:17-23
-   [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=19&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-2. Sonntag, 20. Dezember
+1. Sonntag, 20. Dezember
    **08:00 Göttliche Liturgie**
    29. Sonntag nach Pfingsten
    Kirchenkalender
@@ -76,7 +58,7 @@ Gottesdienste
    - Колоссянам 3:12-16
    - Луки 17:12-19
    [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=20&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-3. Sonntag, 27. Dezember
+2. Sonntag, 27. Dezember
    **08:00 Göttliche Liturgie**
    30. Sonntag nach Pfingsten
    Kirchenkalender
@@ -100,7 +82,7 @@ Gottesdienste
    - Колоссянам 3:4-11 (недели 29-й)
    - Луки 14:16-24 (недели 28-й)
    [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=27&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-4. Sonntag, 3. Januar
+3. Sonntag, 3. Januar
    **08:00 Göttliche Liturgie**
    31. Sonntag nach Pfingsten
    Kirchenkalender
@@ -127,10 +109,37 @@ Gottesdienste
    - Евреям 11:9-10, 17-23, 32-40 (недели пред Рождеством Xристовым)
    - Матфея 1:1-25 (недели пред Рождеством Xристовым)
    [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=3&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
+4. Mittwoch, 6. Januar
+   **17:00 Ganznächtliche Vigil**
+   Kirchenkalender
+   Auf Russisch, wie im Gemeindekalender veröffentlicht.
+   Nach dem alten Stil: 24. Dezember
+   Седмица 32-я по Пятидесятнице. Глас шестый.
+   **Gedächtnis der Heiligen**
+   - Навечерие Рождества Христова (Рождественский сочельник).
+   - Прмц. Евгении Римской и с нею мчч. Прота, Иакинфа и Клавдии (ок. 262).
+   - Прмч. Иннокентия (1928).
+   - Сщмч. Сергия пресвитера (1942).
+   - Прп. Николая монаха Болгарского (IX).
+   - Прп. Антиоха, монаха Палестинского и прп. Витимона Скитского.
+   - Новомч. Ахмета (Ахмеда) Краснописца Константинопольского (1582) (Греч. ).
+   - Прп. Афродисия, монаха Палестинского.
+   **Lesungen des Tages**
+   - Евреям 1:1-12 (на 1-м часе)
+   - Матфея 1:18-25 (на 1-м часе)
+   - Галатам 3:23-29 (на 3-м часе)
+   - Луки 2:1-20 (на 3-м часе)
+   - Евреям 1:10-2:3 (на 6-м часе)
+   - Матфея 2:1-12 (на 6-м часе)
+   - Евреям 2:11-18 (на 9-м часе)
+   - Матфея 2:13-23 (на 9-м часе)
+   - Евреям 1:1-12 (на Божественной Литургии)
+   - Луки 2:1-20 (на Божественной Литургии)
+   [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=6&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgottesdienste und Änderungen finden Sie im Kalender.
 
-Nach dem Gemeindekalender. Quelle aktualisiert 18.12.2026, 23:21 (Vilniuser Zeit).
+Nach dem Gemeindekalender. Quelle aktualisiert 19.12.2026, 17:21 (Vilniuser Zeit).
 
 Auf dieser Website
 

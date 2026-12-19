@@ -11,25 +11,7 @@ Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgo
 
 ## Dezember 2026
 
-1. Samstag, 19. Dezember
-   **08:00 Göttliche Liturgie**
-   Kirchenkalender
-   Auf Russisch, wie im Gemeindekalender veröffentlicht.
-   Nach dem alten Stil: 6. Dezember
-   Седмица 29-я по Пятидесятнице. Глас третий.
-   **Gedächtnis der Heiligen**
-   - Святителя Николая, архиепископа Мир Ликийских чудотворца (ок. 345).
-   - Блж. Максима, митр. Киевского.
-   - Новомч. Николая Караманийского, в Малой Азии (1657) (Греч.).
-   - Свт. Николая, еп. Патарского.
-   - Св. Феофила, еп. Антиохского (181).
-   - Св. Аврамия еп. Битинского в Кратии (VI).
-   **Lesungen des Tages**
-   - Иоанна 10:9-16 (на утрене)
-   - Евреям 13:17-21
-   - Луки 6:17-23
-   [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=19&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-2. Sonntag, 20. Dezember
+1. Sonntag, 20. Dezember
    **08:00 Göttliche Liturgie**
    29. Sonntag nach Pfingsten
    Kirchenkalender
@@ -62,7 +44,7 @@ Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgo
    - Колоссянам 3:12-16
    - Луки 17:12-19
    [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=20&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-3. Sonntag, 27. Dezember
+2. Sonntag, 27. Dezember
    **08:00 Göttliche Liturgie**
    30. Sonntag nach Pfingsten
    Kirchenkalender
@@ -2168,10 +2150,40 @@ Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgo
    - 1 Коринфянам 10:1-4 (на освящении воды)
    - Марка 1:9-11 (на освящении воды)
    [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=19&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
+8. Sonntag, 23. Januar
+   **08:00 Göttliche Liturgie**
+   31. Sonntag nach Pfingsten
+   Kirchenkalender
+   Auf Russisch, wie im Gemeindekalender veröffentlicht.
+   Nach dem alten Stil: 10. Januar
+   Неделя 31-я по Пятидесятнице, по Богоявлении. Глас шестый.
+   **Gedächtnis der Heiligen**
+   - Свт. Григория, еп. Нисского (395).
+   - Прп. Дометиана, еп. Мелитинского (601).
+   - Свт. Феофана, Затворника Вышенского (1894).
+   - Прп. Маркиана пресвитера (V).
+   - Прп. Павла Комельского (Обнорского) (1429).
+   - Прп. Антипы Валаамского (Афонского) (1882).
+   - Сщмч. Зиновия пресвитера (1920).
+   - Сщмч. Петра пресвитера (1930).
+   - Сщмч. Анатолия, митр. Одесского (1938).
+   - Прмц. Арсении игумении (1939).
+   - Прп. Макария Писемского (XIV).
+   - Блж. Феозвы диакониссы, сестры свт. Григория Нисского (385).
+   - Прп. Аммония, монаха.
+   - Прп. Антипы из Калапоести (1882) (Рум.).
+   - Страрца Ефраима и шести монахов Обнорских (1538).
+   **Lesungen des Tages**
+   - Иоанна 20:19-31 (на утрене. Евангелие 9-e)
+   - Евреям 7:26-8:2 (святителю)
+   - Иоанна 10:9-16 (святителю)
+   - Ефесянам 4:7-13 (недели по Богоявлении)
+   - Матфея 4:12-17 (недели по Богоявлении)
+   [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=23&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 [Orthodoxer Kalender 2027Tageslesungen und Feste als Buch zum Durchblättern (auf Russisch).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Nach dem Gemeindekalender. Quelle aktualisiert 18.12.2026, 23:21 (Vilniuser Zeit).
+Nach dem Gemeindekalender. Quelle aktualisiert 19.12.2026, 17:21 (Vilniuser Zeit).
 
 [Gemeindekalender](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=de) [Gottesdienstplan herunterladen (.ics)](https://bukiski-hram.net/assets/schedule-de.ics) [Gemeinde anrufen +370 636 93506](tel:+37063693506)
 

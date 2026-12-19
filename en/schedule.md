@@ -11,25 +11,7 @@ Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for
 
 ## December 2026
 
-1. Saturday, December 19
-   **08:00 Divine Liturgy**
-   Church calendar
-   Given in Russian, as published in the parish calendar.
-   Old style (Julian): December 6
-   Седмица 29-я по Пятидесятнице. Глас третий.
-   **Saints commemorated**
-   - Святителя Николая, архиепископа Мир Ликийских чудотворца (ок. 345).
-   - Блж. Максима, митр. Киевского.
-   - Новомч. Николая Караманийского, в Малой Азии (1657) (Греч.).
-   - Свт. Николая, еп. Патарского.
-   - Св. Феофила, еп. Антиохского (181).
-   - Св. Аврамия еп. Битинского в Кратии (VI).
-   **Readings of the day**
-   - Иоанна 10:9-16 (на утрене)
-   - Евреям 13:17-21
-   - Луки 6:17-23
-   [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=19&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-2. Sunday, December 20
+1. Sunday, December 20
    **08:00 Divine Liturgy**
    29th Sunday after Pentecost
    Church calendar
@@ -62,7 +44,7 @@ Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for
    - Колоссянам 3:12-16
    - Луки 17:12-19
    [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=20&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-3. Sunday, December 27
+2. Sunday, December 27
    **08:00 Divine Liturgy**
    30th Sunday after Pentecost
    Church calendar
@@ -2168,10 +2150,40 @@ Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for
    - 1 Коринфянам 10:1-4 (на освящении воды)
    - Марка 1:9-11 (на освящении воды)
    [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=19&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
+8. Sunday, January 23
+   **08:00 Divine Liturgy**
+   31st Sunday after Pentecost
+   Church calendar
+   Given in Russian, as published in the parish calendar.
+   Old style (Julian): January 10
+   Неделя 31-я по Пятидесятнице, по Богоявлении. Глас шестый.
+   **Saints commemorated**
+   - Свт. Григория, еп. Нисского (395).
+   - Прп. Дометиана, еп. Мелитинского (601).
+   - Свт. Феофана, Затворника Вышенского (1894).
+   - Прп. Маркиана пресвитера (V).
+   - Прп. Павла Комельского (Обнорского) (1429).
+   - Прп. Антипы Валаамского (Афонского) (1882).
+   - Сщмч. Зиновия пресвитера (1920).
+   - Сщмч. Петра пресвитера (1930).
+   - Сщмч. Анатолия, митр. Одесского (1938).
+   - Прмц. Арсении игумении (1939).
+   - Прп. Макария Писемского (XIV).
+   - Блж. Феозвы диакониссы, сестры свт. Григория Нисского (385).
+   - Прп. Аммония, монаха.
+   - Прп. Антипы из Калапоести (1882) (Рум.).
+   - Страрца Ефраима и шести монахов Обнорских (1538).
+   **Readings of the day**
+   - Иоанна 20:19-31 (на утрене. Евангелие 9-e)
+   - Евреям 7:26-8:2 (святителю)
+   - Иоанна 10:9-16 (святителю)
+   - Ефесянам 4:7-13 (недели по Богоявлении)
+   - Матфея 4:12-17 (недели по Богоявлении)
+   [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=23&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 [Orthodox calendar 2027Daily readings and feasts in a book you can leaf through (in Russian).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-From the parish calendar. Source updated Dec 18, 2026, 11:21 PM (Vilnius time).
+From the parish calendar. Source updated Dec 19, 2026, 5:21 PM (Vilnius time).
 
 [Parish calendar](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=en) [Download schedule (.ics)](https://bukiski-hram.net/assets/schedule-en.ics) [Call the parish +370 636 93506](tel:+37063693506)
 

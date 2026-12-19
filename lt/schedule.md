@@ -11,25 +11,7 @@ Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pam
 
 ## 2026 m. gruodis
 
-1. gruodžio 19 d., šeštadienis
-   **08:00 Dieviškoji liturgija**
-   Bažnytinis kalendorius
-   Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
-   Pagal senąjį kalendorių: gruodžio 6 d.
-   Седмица 29-я по Пятидесятнице. Глас третий.
-   **Šventųjų minėjimas**
-   - Святителя Николая, архиепископа Мир Ликийских чудотворца (ок. 345).
-   - Блж. Максима, митр. Киевского.
-   - Новомч. Николая Караманийского, в Малой Азии (1657) (Греч.).
-   - Свт. Николая, еп. Патарского.
-   - Св. Феофила, еп. Антиохского (181).
-   - Св. Аврамия еп. Битинского в Кратии (VI).
-   **Dienos skaitiniai**
-   - Иоанна 10:9-16 (на утрене)
-   - Евреям 13:17-21
-   - Луки 6:17-23
-   [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=19&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-2. gruodžio 20 d., sekmadienis
+1. gruodžio 20 d., sekmadienis
    **08:00 Dieviškoji liturgija**
    29-asis sekmadienis po Sekminių
    Bažnytinis kalendorius
@@ -62,7 +44,7 @@ Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pam
    - Колоссянам 3:12-16
    - Луки 17:12-19
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=20&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-3. gruodžio 27 d., sekmadienis
+2. gruodžio 27 d., sekmadienis
    **08:00 Dieviškoji liturgija**
    30-asis sekmadienis po Sekminių
    Bažnytinis kalendorius
@@ -2168,10 +2150,40 @@ Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pam
    - 1 Коринфянам 10:1-4 (на освящении воды)
    - Марка 1:9-11 (на освящении воды)
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=19&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
+8. sausio 23 d., sekmadienis
+   **08:00 Dieviškoji liturgija**
+   31-asis sekmadienis po Sekminių
+   Bažnytinis kalendorius
+   Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
+   Pagal senąjį kalendorių: sausio 10 d.
+   Неделя 31-я по Пятидесятнице, по Богоявлении. Глас шестый.
+   **Šventųjų minėjimas**
+   - Свт. Григория, еп. Нисского (395).
+   - Прп. Дометиана, еп. Мелитинского (601).
+   - Свт. Феофана, Затворника Вышенского (1894).
+   - Прп. Маркиана пресвитера (V).
+   - Прп. Павла Комельского (Обнорского) (1429).
+   - Прп. Антипы Валаамского (Афонского) (1882).
+   - Сщмч. Зиновия пресвитера (1920).
+   - Сщмч. Петра пресвитера (1930).
+   - Сщмч. Анатолия, митр. Одесского (1938).
+   - Прмц. Арсении игумении (1939).
+   - Прп. Макария Писемского (XIV).
+   - Блж. Феозвы диакониссы, сестры свт. Григория Нисского (385).
+   - Прп. Аммония, монаха.
+   - Прп. Антипы из Калапоести (1882) (Рум.).
+   - Страрца Ефраима и шести монахов Обнорских (1538).
+   **Dienos skaitiniai**
+   - Иоанна 20:19-31 (на утрене. Евангелие 9-e)
+   - Евреям 7:26-8:2 (святителю)
+   - Иоанна 10:9-16 (святителю)
+   - Ефесянам 4:7-13 (недели по Богоявлении)
+   - Матфея 4:12-17 (недели по Богоявлении)
+   [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=23&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 [Stačiatikių kalendorius 2027Dienos skaitiniai ir šventės – knyga, kurią galima vartyti (rusų kalba).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-18 23:21 (Vilniaus laiku).
+Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-19 17:21 (Vilniaus laiku).
 
 [Parapijos kalendorius](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=lt) [Atsisiųsti tvarkaraštį (.ics)](https://bukiski-hram.net/assets/schedule-lt.ics) [Skambinti parapijai +370 636 93506](tel:+37063693506)
 
