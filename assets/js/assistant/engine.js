@@ -1,6 +1,6 @@
-import { UI } from './i18n.js?v=1ae3ab5461';
-import { FAQ, PARISH } from './knowledge.js?v=1ae3ab5461';
-import { namedCalendarDate, isCalendarFollowUp } from './calendar-requests.js?v=1ae3ab5461';
+import { UI } from './i18n.js?v=a3c360fcef';
+import { FAQ, PARISH } from './knowledge.js?v=a3c360fcef';
+import { namedCalendarDate, isCalendarFollowUp } from './calendar-requests.js?v=a3c360fcef';
 
 export const TIMEZONE = 'Europe/Vilnius';
 export const MAX_QUESTION = 500;

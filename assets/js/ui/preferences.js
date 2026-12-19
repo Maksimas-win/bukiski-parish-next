@@ -1,4 +1,4 @@
-import { $, $$, show } from './dom.js?v=1ae3ab5461';
+import { $, $$, show } from './dom.js?v=a3c360fcef';
 
 // The same key is read by theme-init.js before first paint.
 // Only reading preferences are stored; prayer names never enter browser storage.

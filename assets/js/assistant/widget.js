@@ -1,9 +1,9 @@
-import { UI, LANGUAGES } from './i18n.js?v=1ae3ab5461';
-import { answerQuestion, intentOf, localeOf, normalizeSchedule, safeLink, MAX_QUESTION } from './engine.js?v=1ae3ab5461';
-import { WEB_UI } from './web-i18n.js?v=1ae3ab5461';
-import { providerCopy, allProviderPolicy } from './provider-copy.js?v=1ae3ab5461';
-import { createWebApi } from './web-api.js?v=1ae3ab5461';
-import { mountRequestForm } from './request-form.js?v=1ae3ab5461';
+import { UI, LANGUAGES } from './i18n.js?v=a3c360fcef';
+import { answerQuestion, intentOf, localeOf, normalizeSchedule, safeLink, MAX_QUESTION } from './engine.js?v=a3c360fcef';
+import { WEB_UI } from './web-i18n.js?v=a3c360fcef';
+import { providerCopy, allProviderPolicy } from './provider-copy.js?v=a3c360fcef';
+import { createWebApi } from './web-api.js?v=a3c360fcef';
+import { mountRequestForm } from './request-form.js?v=a3c360fcef';
 
 /** Static-hosting compatible UI; online actions are opt-in, with no browser persistence. */
 export function mountAssistant({ site = 'net', base = '', scheduleURL, locale = 'ru', parent = document.body } = {}) {

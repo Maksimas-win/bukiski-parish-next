@@ -4,10 +4,10 @@
 //
 // Every service is already in the HTML. Nothing is fetched.
 
-import { calendarDaysBetween, icsCalendar, isStale, localDate } from '../domain.js?v=1ae3ab5461';
-import { $, $$, show, downloadText } from '../ui/dom.js?v=1ae3ab5461';
-import { toast } from '../ui/toast.js?v=1ae3ab5461';
-import { track } from '../analytics.js?v=1ae3ab5461';
+import { calendarDaysBetween, icsCalendar, isServiceUpcoming, isStale, localDate } from '../domain.js?v=a3c360fcef';
+import { $, $$, show, downloadText } from '../ui/dom.js?v=a3c360fcef';
+import { toast } from '../ui/toast.js?v=a3c360fcef';
+import { track } from '../analytics.js?v=a3c360fcef';
 
 const REFRESH_MS = 60000;
 /** How far ahead the featured service is labelled with «через N дней». */
@@ -25,6 +25,9 @@ function setup(container) {
   const services = $$('[data-service]', container).map(element => ({
     element,
     start: Date.parse(element.dataset.start),
+    startISO: element.dataset.start,
+    kind: element.dataset.kind,
+    feastDate: element.dataset.feastDate,
     feast: element.dataset.feast === 'true',
     badge: $('[data-relative]', element)
   }));
@@ -41,8 +44,13 @@ function setup(container) {
     let shown = 0;
     let next = null;
 
-    for (const service of services) {
-      const upcoming = service.start >= now;
+    for (const [index, service] of services.entries()) {
+      const nextService = services[index + 1];
+      const upcoming = isServiceUpcoming(
+        { start: service.startISO, kind: service.kind, feastDate: service.feastDate },
+        now,
+        nextService ? nextService.start : Infinity
+      );
       const matches = state.filter === 'all' || service.feast;
       const visible = upcoming && matches && shown < limit;
       if (visible) shown += 1;
@@ -50,7 +58,7 @@ function setup(container) {
       show(service.element, visible);
 
       const days = calendarDaysBetween(now, service.start);
-      const labelled = upcoming && (days <= 1 || (featured && service === next && days <= RELATIVE_DAYS_FEATURED));
+      const labelled = upcoming && days >= 0 && (days <= 1 || (featured && service === next && days <= RELATIVE_DAYS_FEATURED));
       if (labelled) service.badge.textContent = relativeLabel(locale, days);
       show(service.badge, labelled);
     }
