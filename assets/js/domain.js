@@ -163,8 +163,34 @@ export function normalizeSchedule(source) {
   };
 }
 
+const NIGHT_SERVICE_KINDS = new Set(['paschal-night', 'hours-liturgy']);
+
+/**
+ * A night service is marked in the feed itself: its kind names the night
+ * office and feastDate is the feast day that follows the eve start.
+ */
+export function isNightService(event) {
+  return NIGHT_SERVICE_KINDS.has(event?.kind) && isCalendarDate(event?.feastDate);
+}
+
+/**
+ * Whether a service still belongs in the upcoming list at an instant.
+ * An ordinary service leaves the list the moment it starts, so the nearest
+ * service is always the first one beginning strictly after now. A night
+ * service stays through its feast day until the next service begins,
+ * whichever comes first; no duration is invented for it.
+ */
+export function isServiceUpcoming(event, now, nextStart = Infinity) {
+  const start = Date.parse(event.start);
+  if (start > now) return true;
+  return isNightService(event) && localDate(now) <= event.feastDate && nextStart > now;
+}
+
 export function upcomingEvents(schedule, now = Date.now()) {
-  return schedule.events.filter(event => Date.parse(event.start) >= now);
+  return schedule.events.filter((event, index) => {
+    const next = schedule.events[index + 1];
+    return isServiceUpcoming(event, now, next ? Date.parse(next.start) : Infinity);
+  });
 }
 
 /** A snapshot is stale when it is older than the limit or claims to come from the future. */

@@ -118,6 +118,8 @@ export function serviceRow(site, lang, t, event, { heading = 'h3', hidden = fals
     'data-service': true,
     'data-id': event.id,
     'data-start': event.start,
+    'data-kind': event.kind || null,
+    'data-feast-date': event.feastDate || null,
     'data-feast': String(event.feast),
     'data-title': event.title[lang],
     'data-subtitle': subtitle,

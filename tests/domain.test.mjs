@@ -77,6 +77,37 @@ test('Past services are excluded using instants, not date strings', () => {
   assert.equal(upcomingEvents(schedule, Date.parse('2026-10-11T05:00:01Z')).length, 0);
 });
 
+test('The nearest ordinary service is the first one beginning strictly after now', () => {
+  const schedule = normalizeSchedule(feed([
+    event({ id: 'dec19', date: '2026-12-19', start: '2026-12-19T06:00:00Z' }),
+    event({ id: 'dec20', date: '2026-12-20', start: '2026-12-20T06:00:00Z' }),
+    event({ id: 'dec27', date: '2026-12-27', start: '2026-12-27T06:00:00Z' })
+  ]));
+  const nearest = instant => upcomingEvents(schedule, Date.parse(instant))[0]?.id;
+  // Europe/Vilnius is UTC+2 in December: 08:00 local is 06:00Z.
+  assert.equal(nearest('2026-12-19T05:59:00Z'), 'dec19');
+  assert.equal(nearest('2026-12-19T06:00:00Z'), 'dec20');
+  assert.equal(nearest('2026-12-19T07:56:00Z'), 'dec20');
+  assert.equal(nearest('2026-12-20T06:00:00Z'), 'dec27');
+});
+
+test('A Christmas night service stays nearest through the feast day until the next service begins', () => {
+  const schedule = normalizeSchedule(feed([
+    event({
+      id: 'christmas-night', date: '2027-01-06', startTime: '23:30', start: '2027-01-06T21:30:00Z',
+      feastDate: '2027-01-07', kind: 'hours-liturgy'
+    }),
+    event({ id: 'typica', date: '2027-01-07', startTime: '09:00', start: '2027-01-07T07:00:00Z', kind: 'typica' }),
+    event({ id: 'jan10', date: '2027-01-10', start: '2027-01-10T06:00:00Z' })
+  ]));
+  const nearest = instant => upcomingEvents(schedule, Date.parse(instant))[0]?.id;
+  assert.equal(nearest('2027-01-06T21:29:00Z'), 'christmas-night');
+  assert.equal(nearest('2027-01-06T21:30:00Z'), 'christmas-night');
+  assert.equal(nearest('2027-01-07T01:00:00Z'), 'christmas-night');
+  assert.equal(nearest('2027-01-07T06:59:00Z'), 'christmas-night');
+  assert.equal(nearest('2027-01-07T07:00:00Z'), 'jan10');
+});
+
 test('Old and future-dated snapshots are visibly stale', () => {
   const schedule = normalizeSchedule(feed([event()]));
   assert.equal(isStale(schedule, Date.parse('2026-10-11T06:00:00Z')), false);
