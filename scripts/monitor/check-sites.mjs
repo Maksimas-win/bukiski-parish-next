@@ -4,18 +4,24 @@
 //   MODE=release node scripts/monitor/check-sites.mjs   # after a .net release: wait until the host serves it
 //   MODE=links node scripts/monitor/check-sites.mjs     # weekly: every sitemap page, its links and assets
 //   SIMULATE=failure node scripts/monitor/check-sites.mjs   # adds one failing check to test the alerting
+//   SIMULATE=access node scripts/monitor/check-sites.mjs    # adds one refused request to test the fresh-runner re-check
 //
 // Every request has a 15-second timeout. A network error, timeout, 5xx or 404
 // is retried once after 20 seconds, so a single hiccup (or a file being
 // replaced during a deployment) is not an incident. A site
 // whose pages disagree with its version marker is re-checked once after 90 s,
 // so a publication in progress is not an incident either.
+// Each failure is marked "access" when the site refused or never answered this
+// runner (no response, 403, 307, 429). When every failure is of that kind the
+// workflow re-checks from fresh runners before anything is reported
+// (scripts/monitor/access.mjs).
 // The result is written to $GITHUB_OUTPUT (failures, summary) and to
 // monitor-result.json for scripts/monitor/report.mjs; nothing is sent anywhere.
 
 import { writeFile, appendFile } from 'node:fs/promises';
 import { setTimeout as delay } from 'node:timers/promises';
 import { isPermanentRedirect } from './redirect.mjs';
+import { describeNetworkError, describeResponse, isAccessFailure } from './access.mjs';
 
 const MODE = process.env.MODE || 'health';
 const TIMEOUT_MS = 15000;
@@ -37,7 +43,8 @@ const SITES = {
 
 const failures = [];
 const notes = [];
-const fail = (id, detail) => failures.push({ id, detail });
+/** response: the request behind the failure, when the failure is the lack of a proper HTTP answer. */
+const fail = (id, detail, response) => failures.push({ id, detail, access: response !== undefined && isAccessFailure(response) });
 
 async function request(url, { retry = true } = {}) {
   for (let attempt = 1; ; attempt += 1) {
@@ -53,7 +60,7 @@ async function request(url, { retry = true } = {}) {
       return { status: response.status, headers: response.headers, body };
     } catch (error) {
       if (retry && attempt === 1) { await delay(RETRY_AFTER_MS); continue; }
-      return { status: 0, headers: new Headers(), body: '', error: error.name === 'TimeoutError' ? 'timeout' : String(error.message || error) };
+      return { status: 0, headers: new Headers(), body: '', error: describeNetworkError(error) };
     }
   }
 }
@@ -66,7 +73,7 @@ function ageHours(value) {
 async function checkPage(site, path, { version, marker }) {
   const url = SITES[site].origin + path;
   const page = await request(url);
-  if (page.status !== 200) return fail(`${site}:${path}`, `HTTP ${page.status || page.error}`);
+  if (page.status !== 200) return fail(`${site}:${path}`, `HTTP ${describeResponse(page)}`, page);
   if (!page.headers.get('content-type')?.includes('text/html')) return fail(`${site}:${path}`, 'not HTML');
   if (!page.body.includes(marker)) return fail(`${site}:${path}`, 'main content marker missing');
   if (!page.body.includes('data-parish-assistant-entry')) return fail(`${site}:${path}`, 'assistant script missing');
@@ -76,14 +83,16 @@ async function checkPage(site, path, { version, marker }) {
 
 async function checkAsset(site, path, type) {
   const asset = await request(SITES[site].origin + path);
-  if (asset.status !== 200 || !asset.headers.get('content-type')?.includes(type)) fail(`${site}:${path}`, `HTTP ${asset.status || asset.error}, ${asset.headers.get('content-type') || 'no type'}`);
+  if (asset.status !== 200) fail(`${site}:${path}`, `HTTP ${describeResponse(asset)}`, asset);
+  else if (!asset.headers.get('content-type')?.includes(type)) fail(`${site}:${path}`, `HTTP 200, ${asset.headers.get('content-type') || 'no type'}`);
 }
 
 async function checkNet(expectedVersion) {
   const info = await request(`${SITES.net.origin}/build-info.json`);
   let build = null;
   try { build = JSON.parse(info.body); } catch { /* reported below */ }
-  if (info.status !== 200 || !build) { fail('net:build-info', `HTTP ${info.status || info.error}`); return; }
+  if (info.status !== 200) { fail('net:build-info', `HTTP ${describeResponse(info)}`, info); return; }
+  if (!build) { fail('net:build-info', 'HTTP 200, invalid JSON'); return; }
   if (build.production !== true) fail('net:build-info', 'production flag is not true (preview build published?)');
   if (expectedVersion && build.assetVersion !== expectedVersion) { fail('net:release', `live asset version ${build.assetVersion}, expected ${expectedVersion}`); return; }
   notes.push(`net: build ${build.generatedAt}, assets ${build.assetVersion}, calendar data from ${build.sourceUpdatedAt}`);
@@ -94,22 +103,26 @@ async function checkNet(expectedVersion) {
   await checkAsset('net', `/assets/js/app.js?v=${build.assetVersion}`, 'javascript');
   await checkAsset('net', '/assets/js/parish-assistant.js', 'javascript');
   const feed = await request(`${SITES.net.origin}/data/services.json`);
-  try { if (!Array.isArray(JSON.parse(feed.body).events)) throw new Error(); } catch { fail('net:services-json', `HTTP ${feed.status || feed.error} or invalid JSON`); }
+  if (feed.status !== 200) fail('net:services-json', `HTTP ${describeResponse(feed)}`, feed);
+  else try { if (!Array.isArray(JSON.parse(feed.body).events)) throw new Error(); } catch { fail('net:services-json', 'HTTP 200, invalid JSON'); }
   const sitemap = await request(`${SITES.net.origin}/sitemap.xml`);
-  if (sitemap.status !== 200 || !sitemap.body.includes('<loc>https://bukiski-hram.net/ru/</loc>')) fail('net:sitemap', `HTTP ${sitemap.status || sitemap.error}`);
+  if (sitemap.status !== 200) fail('net:sitemap', `HTTP ${describeResponse(sitemap)}`, sitemap);
+  else if (!sitemap.body.includes('<loc>https://bukiski-hram.net/ru/</loc>')) fail('net:sitemap', 'HTTP 200, home page missing');
   const www = await request('https://www.bukiski-hram.net/ru/', { retry: false });
-  if (www.status !== 301 || www.headers.get('location') !== 'https://bukiski-hram.net/ru/') fail('net:www-redirect', `HTTP ${www.status || www.error} → ${www.headers.get('location')}`);
+  if (www.status !== 301 || www.headers.get('location') !== 'https://bukiski-hram.net/ru/') fail('net:www-redirect', `HTTP ${describeResponse(www)} → ${www.headers.get('location')}`, www.status === 301 ? undefined : www);
 }
 
 async function checkOrg() {
   const versionFile = await request(`${SITES.org.origin}/version.json`);
   let version = null;
   try { version = JSON.parse(versionFile.body).version; } catch { /* reported below */ }
-  if (versionFile.status !== 200 || !version) { fail('org:version', `HTTP ${versionFile.status || versionFile.error}`); return; }
+  if (versionFile.status !== 200) { fail('org:version', `HTTP ${describeResponse(versionFile)}`, versionFile); return; }
+  if (!version) { fail('org:version', 'HTTP 200, invalid JSON'); return; }
   const feedResponse = await request(`${SITES.org.origin}/data/services.json`);
   let feed = null;
   try { feed = JSON.parse(feedResponse.body); } catch { /* reported below */ }
-  if (!feed || !Array.isArray(feed.events)) fail('org:services-json', `HTTP ${feedResponse.status || feedResponse.error} or invalid JSON`);
+  if (feedResponse.status !== 200) fail('org:services-json', `HTTP ${describeResponse(feedResponse)}`, feedResponse);
+  else if (!feed || !Array.isArray(feed.events)) fail('org:services-json', 'HTTP 200, invalid JSON');
   else {
     const fetchedAt = feed.source?.lastSuccessAt || feed.generatedAt;
     notes.push(`org: release ${version}, calendar data from ${fetchedAt}`);
@@ -120,15 +133,16 @@ async function checkOrg() {
   }
   const home = await request(SITES.org.origin + '/');
   if (!isPermanentRedirect(home, new URL('/ru/', SITES.org.origin))) {
-    fail('org:/', `HTTP ${home.status || home.error} → ${home.headers.get('location')}`);
+    fail('org:/', `HTTP ${describeResponse(home)} → ${home.headers.get('location')}`, home.status === 301 ? undefined : home);
   }
   for (const path of SITES.org.pages) await checkPage('org', path, { version: `content="${version}"`, marker: SITES.org.marker });
   await checkAsset('org', `/assets/css/base.css?v=${version}`, 'text/css');
   await checkAsset('org', `/assets/js/parish-assistant.js?v=${version}`, 'javascript');
   const sitemap = await request(`${SITES.org.origin}/sitemap.xml`);
-  if (sitemap.status !== 200 || !sitemap.body.includes('sitemap-ru.xml')) fail('org:sitemap', `HTTP ${sitemap.status || sitemap.error}`);
+  if (sitemap.status !== 200) fail('org:sitemap', `HTTP ${describeResponse(sitemap)}`, sitemap);
+  else if (!sitemap.body.includes('sitemap-ru.xml')) fail('org:sitemap', 'HTTP 200, sitemap-ru.xml missing');
   const www = await request('https://www.bukiski-hram.org/ru/', { retry: false });
-  if (www.status !== 301 || www.headers.get('location') !== 'https://bukiski-hram.org/ru/') fail('org:www-redirect', `HTTP ${www.status || www.error} → ${www.headers.get('location')}`);
+  if (www.status !== 301 || www.headers.get('location') !== 'https://bukiski-hram.org/ru/') fail('org:www-redirect', `HTTP ${describeResponse(www)} → ${www.headers.get('location')}`, www.status === 301 ? undefined : www);
 }
 
 /** Every sitemap page of both sites, then every internal link and asset found on them. Sequential, gentle. */
@@ -209,8 +223,12 @@ if (MODE === 'links') {
 }
 
 if (process.env.SIMULATE === 'failure') fail('simulation', 'искусственный сбой для проверки уведомлений (SIMULATE=failure)');
+if (process.env.SIMULATE === 'access') fail('simulation:access', 'искусственный отказ в доступе для проверки перепроверки (SIMULATE=access)', { status: 0 });
+
+// The weekly link crawl is long and is not repeated on other runners.
+const accessOnly = MODE !== 'links' && failures.length > 0 && failures.every(item => item.access);
 
 const summary = [...notes, ...failures.map(item => `FAIL ${item.id}: ${item.detail}`)].join('\n');
 console.log(summary || 'all checks passed');
 await writeFile('monitor-result.json', JSON.stringify({ mode: MODE, checkedAt: new Date().toISOString(), failures, notes }, null, 2));
-if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `failed=${failures.length > 0}\n`);
+if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `failed=${failures.length > 0}\naccess_only=${accessOnly}\n`);
