@@ -1,12 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { CONNECT_ATTEMPT_TIMEOUT_MS, describeNetworkError, describeResponse, isAccessFailure, mergeRechecks } from '../scripts/monitor/access.mjs';
-
-test('each IPv4 connection attempt outlasts a resent SYN, and two attempts fit in undici\'s 10-second connect timeout', () => {
-  // Node's default is 250 ms: a slower handshake with the CDN failed although the site was up.
-  assert.ok(CONNECT_ATTEMPT_TIMEOUT_MS >= 1500, 'room for one SYN retransmission (1 s on Linux)');
-  assert.ok(CONNECT_ATTEMPT_TIMEOUT_MS * 2 < 10000, 'both CDN IPv4 addresses are tried before undici gives up');
-});
+import { describeNetworkError, describeResponse, isAccessFailure, mergeRechecks } from '../scripts/monitor/access.mjs';
 
 test('a refused or unanswered request is an access failure, a broken page is not', () => {
   for (const [response, access] of [

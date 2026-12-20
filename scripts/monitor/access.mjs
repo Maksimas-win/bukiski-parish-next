@@ -1,23 +1,14 @@
-// Tells a site that is down apart from a site that only refused or did not
-// reach this GitHub runner.
+// Tells a site that is down apart from a site that only refused this GitHub runner.
 //
 // Since October most alerts were the same: the very first request to BOTH sites
 // failed with "fetch failed" (sometimes HTTP 403 or 307 from the Hostinger CDN),
 // stayed failed for the 20-second retry, and the next run on another runner
-// passed. Such failures are re-checked on fresh runners (see
-// .github/workflows/site-monitor.yml) and become an incident only when every
-// runner sees them.
-
-/**
- * Time for one TCP connection attempt per address. GitHub runners have an IPv6
- * address but no IPv6 route, so Node tries the CDN's IPv4 and IPv6 addresses in
- * turn and by default gives each IPv4 attempt only 250 ms; a slower handshake
- * then ends as "fetch failed (ETIMEDOUT …; ENETUNREACH …)" within half a second
- * although the site is up (seen 2026-12-20 on a runner that DNS sent to the
- * CDN's US edges). 2.5 s leaves room for one lost SYN to be resent and stays
- * well inside undici's 10-second connect timeout.
- */
-export const CONNECT_ATTEMPT_TIMEOUT_MS = 2500;
+// passed. The CDN occasionally refuses individual GitHub runners: on 2026-12-20
+// such a runner resolved the usual CDN edges, but none of them, east or west,
+// answered its TCP connections (ETIMEDOUT, also with 2.5 s per attempt), while
+// other runners passed in the same minute. Such failures are re-checked on
+// fresh runners (see .github/workflows/site-monitor.yml) and become an
+// incident only when every runner sees them.
 
 /** HTTP answers the CDN gives a client it does not trust: forbidden, a challenge redirect, rate limiting. */
 const REFUSAL_STATUSES = new Set([403, 307, 429]);

@@ -19,12 +19,9 @@
 // monitor-result.json for scripts/monitor/report.mjs; nothing is sent anywhere.
 
 import { writeFile, appendFile } from 'node:fs/promises';
-import { setDefaultAutoSelectFamilyAttemptTimeout } from 'node:net';
 import { setTimeout as delay } from 'node:timers/promises';
 import { isPermanentRedirect } from './redirect.mjs';
-import { CONNECT_ATTEMPT_TIMEOUT_MS, describeNetworkError, describeResponse, isAccessFailure } from './access.mjs';
-
-setDefaultAutoSelectFamilyAttemptTimeout(CONNECT_ATTEMPT_TIMEOUT_MS);
+import { describeNetworkError, describeResponse, isAccessFailure } from './access.mjs';
 
 const MODE = process.env.MODE || 'health';
 const TIMEOUT_MS = 15000;
