@@ -11,40 +11,7 @@ Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąt
 
 ## Grudzień 2026
 
-1. niedziela, 20 grudnia
-   **08:00 Boska Liturgia**
-   29. niedziela po Pięćdziesiątnicy
-   Kalendarz cerkiewny
-   Podano po rosyjsku, tak jak w kalendarzu parafialnym.
-   Według starego stylu: 7 grudnia
-   Неделя 29-я по Пятидесятнице. Глас четвертый.
-   **Wspomnienie świętych**
-   - Свт. Амвросия, еп. Медиоланского (397).
-   - Прп. Нила Столобенского (1554).
-   - Прп. Антония Сийского (1556).
-   - Прмчч. Сергия, Андроника (1917).
-   - Сщмч. Антония пресвитера (1918).
-   - Св. Амвросия исп. еп. Каменец-Подольского (1932).
-   - Сщмчч. Сергия, Михаила и Сергия пресвитеров, Никифора диакона и прмч. Галактиона и Гурия, мч. Иоанна (1937).
-   - Сщмчч. Петра и Василия пресвитеров (1941).
-   - Прп. Иоанна, постника Печерского, в Ближних пещерах (XII).
-   - Мч. Афинодора (ок. 304).
-   - Прп. Павла Послушливого.
-   - Св. Филофеи Турновской (1060), чьи мощи находятся в Аргесе, Румыния.
-   - Селигерской-Владимирской иконы Божией Матери.
-   - Прп. Григория молчальника, Сербского (Греч.).
-   - Прп. Игнатия, монаха (Греч.).
-   - Св. Вассы, игум. Иерусалимской (V).
-   - Св. Диума, еп. Меркианского.
-   - Мч. Неофита (Греч.).
-   - Мч. Дометия (Греч.).
-   - Мчч. Исидора, Акепсимы и Льва (Греч.).
-   **Czytania dnia**
-   - Иоанна 20:1-10 (на утрене. Евангелие 7-e)
-   - Колоссянам 3:12-16
-   - Луки 17:12-19
-   [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=20&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-2. niedziela, 27 grudnia
+1. niedziela, 27 grudnia
    **08:00 Boska Liturgia**
    30. niedziela po Pięćdziesiątnicy
    Kalendarz cerkiewny
@@ -2183,7 +2150,7 @@ Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąt
 
 [Kalendarz prawosławny 2027Czytania na każdy dzień i święta w książce, którą można kartkować (po rosyjsku).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Według kalendarza parafialnego. Źródło zaktualizowano 20 gru 2026, 05:23 (czas wileński).
+Według kalendarza parafialnego. Źródło zaktualizowano 20 gru 2026, 11:22 (czas wileński).
 
 [Kalendarz parafialny](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=pl) [Pobierz porządek nabożeństw (.ics)](https://bukiski-hram.net/assets/schedule-pl.ics) [Zadzwoń do parafii +370 636 93506](tel:+37063693506)
 
