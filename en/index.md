@@ -123,7 +123,7 @@ Services
 
 Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for feast-day services and changes.
 
-From the parish calendar. Source updated Dec 20, 2026, 11:22 AM (Vilnius time).
+From the parish calendar. Source updated Dec 20, 2026, 3:24 PM (Vilnius time).
 
 On this site
 
