@@ -2,7 +2,10 @@ name: Site monitor
 
 # Read-only checks of the published sites. Publishes nothing. One GitHub issue
 # per confirmed incident (label "monitoring", assigned to the owner); the
-# issue is closed automatically on recovery. GitHub's schedule runs no more
+# issue is closed automatically on recovery. When every failure is a refused or
+# unanswered request (the Hostinger CDN now and then refuses one GitHub runner),
+# three fresh runners re-check a minute later and the incident is reported only
+# if none of them gets through. GitHub's schedule runs no more
 # often than every 5 minutes, may be delayed under load, and stops after 60
 # days without commits in the repository.
 on:
@@ -20,9 +23,9 @@ on:
         options: [health, links, release]
         default: health
       simulate:
-        description: 'failure = add one artificial failed check to test the alert path'
+        description: 'failure = artificial failed check (alert path); access = artificial refusal on the first runner (fresh-runner re-check)'
         type: choice
-        options: [none, failure]
+        options: [none, failure, access]
         default: none
 
 permissions:
@@ -38,6 +41,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    outputs:
+      mode: ${{ steps.mode.outputs.mode }}
+      expected_version: ${{ steps.expected.outputs.version }}
+      access_only: ${{ steps.check.outputs.access_only }}
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
@@ -58,10 +65,13 @@ jobs:
           if [ "$EVENT_NAME" = "schedule" ] && [ "$EVENT_SCHEDULE" = "23 4 * * 1" ]; then mode=links; fi
           echo "mode=${mode:-health}" >> "$GITHUB_OUTPUT"
       - name: Expected .net version after a release
+        id: expected
         if: steps.mode.outputs.mode == 'release'
         run: |
           git fetch --depth=1 origin hostinger-production
-          echo "EXPECTED_ASSET_VERSION=$(git show origin/hostinger-production:build-info.json | node -p 'JSON.parse(require("fs").readFileSync(0,"utf8")).assetVersion')" >> "$GITHUB_ENV"
+          version="$(git show origin/hostinger-production:build-info.json | node -p 'JSON.parse(require("fs").readFileSync(0,"utf8")).assetVersion')"
+          echo "EXPECTED_ASSET_VERSION=$version" >> "$GITHUB_ENV"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
       - name: Check the published sites
         id: check
         env:
@@ -69,6 +79,7 @@ jobs:
           SIMULATE: ${{ github.event.inputs.simulate }}
         run: node scripts/monitor/check-sites.mjs
       - name: Report (issue on a new incident, close on recovery)
+        if: steps.check.outputs.access_only != 'true'
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: node scripts/monitor/report.mjs
@@ -77,5 +88,70 @@ jobs:
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: monitor-result-${{ github.run_id }}
+          path: monitor-result.json
+          retention-days: 14
+
+  # Only when the first runner was refused everywhere it looked: the same checks
+  # from three fresh runners (each job gets a new virtual machine).
+  recheck:
+    needs: check
+    if: needs.check.outputs.access_only == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [1, 2, 3]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Pause before re-checking
+        run: sleep 60
+      - name: Check the published sites again
+        env:
+          MODE: ${{ needs.check.outputs.mode }}
+          EXPECTED_ASSET_VERSION: ${{ needs.check.outputs.expected_version }}
+        run: node scripts/monitor/check-sites.mjs
+      - name: Keep the result
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: monitor-recheck-${{ github.run_id }}-${{ matrix.runner }}
+          path: monitor-result.json
+          retention-days: 14
+
+  report-after-recheck:
+    needs: [check, recheck]
+    if: always() && needs.check.outputs.access_only == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          pattern: monitor-*-${{ github.run_id }}*
+          path: results
+      - name: Merge the first result with the re-checks
+        run: node scripts/monitor/merge-rechecks.mjs results
+      - name: Report (issue on a new incident, close on recovery)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/monitor/report.mjs
+      - name: Keep the merged result
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: monitor-merged-${{ github.run_id }}
           path: monitor-result.json
           retention-days: 14
