@@ -123,7 +123,7 @@ Nabożeństwa
 
 Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąteczne i zmiany sprawdzaj w kalendarzu.
 
-Według kalendarza parafialnego. Źródło zaktualizowano 21 gru 2026, 05:26 (czas wileński).
+Według kalendarza parafialnego. Źródło zaktualizowano 21 gru 2026, 10:27 (czas wileński).
 
 Działy strony
 

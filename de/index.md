@@ -123,7 +123,7 @@ Gottesdienste
 
 Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgottesdienste und Änderungen finden Sie im Kalender.
 
-Nach dem Gemeindekalender. Quelle aktualisiert 21.12.2026, 05:26 (Vilniuser Zeit).
+Nach dem Gemeindekalender. Quelle aktualisiert 21.12.2026, 10:27 (Vilniuser Zeit).
 
 Auf dieser Website
 
