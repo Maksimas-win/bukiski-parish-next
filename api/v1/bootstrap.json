@@ -78,7 +78,7 @@
     }
   },
   "schedule": {
-    "sourceUpdatedAt": "2026-12-22T13:46:35.769Z",
+    "sourceUpdatedAt": "2026-12-22T15:23:48.892Z",
     "maxAgeHours": 48,
     "stale": false,
     "items": [
