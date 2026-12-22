@@ -78,7 +78,7 @@
     }
   },
   "schedule": {
-    "sourceUpdatedAt": "2026-12-22T09:23:43.009Z",
+    "sourceUpdatedAt": "2026-12-22T13:46:35.769Z",
     "maxAgeHours": 48,
     "stale": false,
     "items": [
@@ -162,7 +162,7 @@
         }
       },
       {
-        "id": "svc-5f8b381166ab426f7b39",
+        "id": "svc-7e776d056ecc0bc509d7",
         "start": "2027-01-06T21:30:00.000Z",
         "type": "service",
         "title": {
@@ -191,7 +191,7 @@
         }
       },
       {
-        "id": "svc-f4d625bf2216d125a124",
+        "id": "svc-c390fe74459e2c08802c",
         "start": "2027-01-07T07:00:00.000Z",
         "type": "service",
         "title": {
