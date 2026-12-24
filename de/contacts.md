@@ -52,7 +52,7 @@ Bleiben Sie über die Nachrichten der Gemeinde auf dem Laufenden.
 
 ## Öffentliche Verkehrsmittel
 
-Die Linien stammen von der früheren Website der Gemeinde. Prüfen Sie vor der Fahrt den Fahrplan beim Verkehrsbetrieb — er kann sich ändern.
+Ab 1. Januar 2027 steigen Sie auf den Linien 110 und 127 aus Vilnius am besten an der Haltestelle Liepų aus, in Richtung Vilnius an der Haltestelle Aušros. Sonntags fahren die Linien 124 und 127 nicht. Prüfen Sie vor der Abfahrt den Fahrplan.
 
 [Mit dem Bus zur Kirche · 27.12.2026 – 10.01.2027](https://hram.lt/bus/guide/de.html)
 
@@ -60,11 +60,11 @@ Die Linien stammen von der früheren Website der Gemeinde. Prüfen Sie vor der F
 
 - 57 [Fabijoniškių žiedas – Bukiškis](https://www.stops.lt/vilnius/#bus/57/a-b)
 - 87 [Ateities g. – Molėtų pl. – Riešė – Bendorėliai – Šeškinė](https://www.stops.lt/vilnius/#bus/87/a-b)
-- 110 [Vilniaus autobusų stotis – Brinkiškės](https://moovitapp.com/index/lt/vie%C5%A1asis_transportas-line-110-Vilnius-2863-3764883-200184546-0)
-- 124 [Šeškinės poliklinika – Karvys](https://moovitapp.com/index/lt/vie%C5%A1asis_transportas-line-124-Vilnius-2863-3764883-200184214-0)
-- 127 [Vilniaus autobusų stotis – Širvintos](https://moovitapp.com/index/lt/vie%C5%A1asis_transportas-line-127-Vilnius-2863-3764883-200184862-0)
+- 110 [Vilniaus autobusų stotis – Sudervė – Brinkiškės – Babrukiškės](https://vt.vrsa.lt/tvarkarasciai/marsrutai/A110-sezoninis/)
+- 124 [Šeškinės poliklinika – Karvys](https://vt.vrsa.lt/tvarkarasciai/marsrutai/A124/)
+- 127 [Vilniaus autobusų stotis – Širvintos](https://vt.vrsa.lt/tvarkarasciai/marsrutai/A127/)
 
-**Haltestelle:** Bukiškių st., 1-iosios Bukiškės
+**Haltestellen:** 57 → Aušros · 87 → Bukiškių · 124 → 1-osios Bukiškės
 
 ### Mit dem Auto
 

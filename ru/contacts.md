@@ -52,7 +52,7 @@ Bukiškio stačiatikių Kristaus Gimimo parapija
 
 ## Общественный транспорт
 
-Маршруты указаны по данным прежнего сайта прихода. Перед поездкой проверьте расписание у перевозчика: оно может меняться.
+С 1 января 2027 года на автобусах № 110 и 127 из Вильнюса удобнее выходить на Liepų, в сторону Вильнюса — на Aušros. По воскресеньям № 124 и 127 не ходят. Перед поездкой проверьте расписание.
 
 [Автобусы к храму · 27.12.2026 – 10.01.2027](https://hram.lt/bus/guide/ru.html)
 
@@ -60,11 +60,11 @@ Bukiškio stačiatikių Kristaus Gimimo parapija
 
 - 57 [Fabijoniškių žiedas – Bukiškis](https://www.stops.lt/vilnius/#bus/57/a-b)
 - 87 [Ateities g. – Molėtų pl. – Riešė – Bendorėliai – Šeškinė](https://www.stops.lt/vilnius/#bus/87/a-b)
-- 110 [Vilniaus autobusų stotis – Brinkiškės](https://moovitapp.com/index/lt/vie%C5%A1asis_transportas-line-110-Vilnius-2863-3764883-200184546-0)
-- 124 [Šeškinės poliklinika – Karvys](https://moovitapp.com/index/lt/vie%C5%A1asis_transportas-line-124-Vilnius-2863-3764883-200184214-0)
-- 127 [Vilniaus autobusų stotis – Širvintos](https://moovitapp.com/index/lt/vie%C5%A1asis_transportas-line-127-Vilnius-2863-3764883-200184862-0)
+- 110 [Vilniaus autobusų stotis – Sudervė – Brinkiškės – Babrukiškės](https://vt.vrsa.lt/tvarkarasciai/marsrutai/A110-sezoninis/)
+- 124 [Šeškinės poliklinika – Karvys](https://vt.vrsa.lt/tvarkarasciai/marsrutai/A124/)
+- 127 [Vilniaus autobusų stotis – Širvintos](https://vt.vrsa.lt/tvarkarasciai/marsrutai/A127/)
 
-**Остановка:** Bukiškių st., 1-iosios Bukiškės
+**Остановки:** 57 → Aušros · 87 → Bukiškių · 124 → 1-osios Bukiškės
 
 ### На автомобиле
 

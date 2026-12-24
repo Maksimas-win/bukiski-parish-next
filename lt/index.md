@@ -123,7 +123,7 @@ Pamaldos
 
 Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pamaldų laiką ir tvarkaraščio pakeitimus tikrinkite kalendoriuje.
 
-Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-24 19:21 (Vilniaus laiku).
+Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-24 19:30 (Vilniaus laiku).
 
 Svetainės skyriai
 
@@ -191,10 +191,16 @@ Pradėkite paprastai. Pasirinkite pamaldas arba susisiekite su parapija — pad�
 
 Sodų g. 8, Bukiškis, LT-14182, Lietuva
 
-- Autobusai: **57, 87, 110, 124, 127** · Stotelė Bukiškių st., 1-iosios Bukiškės
+- Autobusai: **57, 87, 110, 124, 127**
 - Pamaldų dienomis cerkvė atidaryta nuo 07:45.
 
 [Autobusu į bažnyčią · 27.12.2026 – 10.01.2027](https://hram.lt/bus/guide/lt.html)
+
+Stotelės
+
+57 → Aušros · 87 → Bukiškių · 124 → 1-osios Bukiškės
+
+Nuo 2027 m. sausio 1 d. važiuojant 110 ir 127 autobusais iš Vilniaus patogiausia išlipti „Liepų“ stotelėje, o vykstant į Vilnių – „Aušros“ stotelėje. Sekmadieniais 124 ir 127 autobusai nekursuoja. Prieš kelionę patikrinkite tvarkaraštį.
 
 [Planuoti maršrutą](https://www.google.com/maps/dir/?api=1&destination=54.76091%2C25.207621) [Skambinti parapijai +370 636 93506](tel:+37063693506)
 

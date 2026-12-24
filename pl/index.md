@@ -123,7 +123,7 @@ Nabożeństwa
 
 Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąteczne i zmiany sprawdzaj w kalendarzu.
 
-Według kalendarza parafialnego. Źródło zaktualizowano 24 gru 2026, 19:21 (czas wileński).
+Według kalendarza parafialnego. Źródło zaktualizowano 24 gru 2026, 19:30 (czas wileński).
 
 Działy strony
 
@@ -191,10 +191,16 @@ Zacznij od prostych kroków. Wybierz dogodne nabożeństwo lub skontaktuj się z
 
 Sodų g. 8, Bukiškis, LT-14182, Lietuva
 
-- Autobusy: **57, 87, 110, 124, 127** · Przystanek Bukiškių st., 1-iosios Bukiškės
+- Autobusy: **57, 87, 110, 124, 127**
 - W dni nabożeństw cerkiew jest otwarta od 07:45.
 
 [Autobusem do cerkwi · 27.12.2026 – 10.01.2027](https://hram.lt/bus/guide/pl.html)
+
+Przystanki
+
+57 → Aušros · 87 → Bukiškių · 124 → 1-osios Bukiškės
+
+Od 1 stycznia 2027 r. jadąc autobusem 110 lub 127 z Wilna, najlepiej wysiąść na przystanku Liepų, a w kierunku Wilna na przystanku Aušros. W niedziele autobusy 124 i 127 nie kursują. Przed wyjazdem sprawdź rozkład jazdy.
 
 [Wyznacz trasę](https://www.google.com/maps/dir/?api=1&destination=54.76091%2C25.207621) [Zadzwoń do parafii +370 636 93506](tel:+37063693506)
 
