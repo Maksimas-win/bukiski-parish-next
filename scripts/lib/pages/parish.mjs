@@ -1,3 +1,4 @@
+import { busGuide } from '../bus-guide.mjs';
 // Core sections with editorial text: contacts, history, sacraments, gallery, support, privacy.
 import { wedding, weddingPath } from './wedding.mjs';
 import { WEB_UI } from '../../../assets/js/assistant/web-i18n.js';
@@ -76,6 +77,7 @@ export function contactsPage(site, lang, t) {
     <article class="card">
       <h2 id="transport-title" class="card__title">${icon('bus')}${t.transport}</h2>
       <p>${t.transportIntro}</p>
+      <p>${busGuide(lang, t)}</p>
       <h3 class="with-icon-line">${icon('bus')}<span>${t.buses}</span></h3>
       <ul class="bus-list">
         ${settings.transport.buses.map(bus => html`<li><span class="bus-list__number">${bus.number}</span>${externalLink(t, bus.url, bus.route)}</li>`)}
