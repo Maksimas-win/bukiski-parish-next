@@ -54,6 +54,8 @@ Sekite parapijos naujienas.
 
 Maršrutai nurodyti pagal ankstesnę parapijos svetainę. Prieš kelionę patikrinkite tvarkaraštį pas vežėją: jis gali keistis.
 
+[Autobusu į bažnyčią · 27.12.2026 – 10.01.2027](https://hram.lt/bus/guide/lt.html)
+
 ### Autobusai
 
 - 57 [Fabijoniškių žiedas – Bukiškis](https://www.stops.lt/vilnius/#bus/57/a-b)

@@ -54,6 +54,8 @@ Bukiškio stačiatikių Kristaus Gimimo parapija
 
 Маршруты указаны по данным прежнего сайта прихода. Перед поездкой проверьте расписание у перевозчика: оно может меняться.
 
+[Автобусы к храму · 27.12.2026 – 10.01.2027](https://hram.lt/bus/guide/ru.html)
+
 ### Автобусы
 
 - 57 [Fabijoniškių žiedas – Bukiškis](https://www.stops.lt/vilnius/#bus/57/a-b)

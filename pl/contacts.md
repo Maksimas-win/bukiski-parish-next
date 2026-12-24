@@ -54,6 +54,8 @@ Bądź na bieżąco z wiadomościami parafii.
 
 Trasy podano według dawnej strony parafii. Przed podróżą sprawdź rozkład u przewoźnika — może się zmieniać.
 
+[Autobusem do cerkwi · 27.12.2026 – 10.01.2027](https://hram.lt/bus/guide/pl.html)
+
 ### Autobusy
 
 - 57 [Fabijoniškių žiedas – Bukiškis](https://www.stops.lt/vilnius/#bus/57/a-b)

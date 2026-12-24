@@ -123,7 +123,7 @@ Gottesdienste
 
 Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgottesdienste und Änderungen finden Sie im Kalender.
 
-Nach dem Gemeindekalender. Quelle aktualisiert 24.12.2026, 17:22 (Vilniuser Zeit).
+Nach dem Gemeindekalender. Quelle aktualisiert 24.12.2026, 19:21 (Vilniuser Zeit).
 
 Auf dieser Website
 
@@ -193,6 +193,8 @@ Sodų g. 8, Bukiškis, LT-14182, Lietuva
 
 - Busse: **57, 87, 110, 124, 127** · Haltestelle Bukiškių st., 1-iosios Bukiškės
 - An Gottesdiensttagen ist die Kirche ab 07:45 Uhr geöffnet.
+
+[Mit dem Bus zur Kirche · 27.12.2026 – 10.01.2027](https://hram.lt/bus/guide/de.html)
 
 [Route planen](https://www.google.com/maps/dir/?api=1&destination=54.76091%2C25.207621) [Gemeinde anrufen +370 636 93506](tel:+37063693506)
 

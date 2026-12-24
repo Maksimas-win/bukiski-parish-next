@@ -123,7 +123,7 @@ Services
 
 Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for feast-day services and changes.
 
-From the parish calendar. Source updated Dec 24, 2026, 5:22 PM (Vilnius time).
+From the parish calendar. Source updated Dec 24, 2026, 7:21 PM (Vilnius time).
 
 On this site
 
@@ -193,6 +193,8 @@ Sodų g. 8, Bukiškis, LT-14182, Lietuva
 
 - Buses: **57, 87, 110, 124, 127** · Stop Bukiškių st., 1-iosios Bukiškės
 - On days of services the church is open from 07:45.
+
+[Buses to church · 27.12.2026 – 10.01.2027](https://hram.lt/bus/guide/en.html)
 
 [Plan your route](https://www.google.com/maps/dir/?api=1&destination=54.76091%2C25.207621) [Call the parish +370 636 93506](tel:+37063693506)
 

@@ -54,6 +54,8 @@ Bleiben Sie über die Nachrichten der Gemeinde auf dem Laufenden.
 
 Die Linien stammen von der früheren Website der Gemeinde. Prüfen Sie vor der Fahrt den Fahrplan beim Verkehrsbetrieb — er kann sich ändern.
 
+[Mit dem Bus zur Kirche · 27.12.2026 – 10.01.2027](https://hram.lt/bus/guide/de.html)
+
 ### Busse
 
 - 57 [Fabijoniškių žiedas – Bukiškis](https://www.stops.lt/vilnius/#bus/57/a-b)

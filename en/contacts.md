@@ -54,6 +54,8 @@ Follow the news of the parish.
 
 Routes are taken from the previous parish website. Check the timetable with the operator before you travel, as it may change.
 
+[Buses to church · 27.12.2026 – 10.01.2027](https://hram.lt/bus/guide/en.html)
+
 ### Buses
 
 - 57 [Fabijoniškių žiedas – Bukiškis](https://www.stops.lt/vilnius/#bus/57/a-b)
