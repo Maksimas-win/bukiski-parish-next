@@ -271,10 +271,15 @@ function visit(site, lang, t) {
         <h3 id="directions-title">${icon('route')}${t.directions}</h3>
         <p class="visit-card__address">${icon('pin')}<span>${settings.address}</span>${copyButton(t, settings.address, t.addressLabel)}</p>
         <ul class="visit-card__facts">
-          <li>${icon('bus')}<span>${t.buses}: <strong>${buses}</strong> · ${t.busStop} ${settings.transport.stop}</span></li>
+          <li>${icon('bus')}<span>${t.buses}: <strong>${buses}</strong></span></li>
           <li>${icon('clock')}<span>${t.openHours.replace('{time}', settings.openFrom)}</span></li>
         </ul>
         <p>${busGuide(lang, t)}</p>
+        <details>
+          <summary>${t.busStop}</summary>
+          <p>${settings.transport.stop}</p>
+          <p>${t.transportIntro}</p>
+        </details>
         <div class="visit-card__actions">
           ${externalLink(t, routeUrl, t.route, 'button')}
           ${phoneLink(site, t, 'button button--quiet')}
