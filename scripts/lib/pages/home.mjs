@@ -1,3 +1,4 @@
+import { busGuide } from '../bus-guide.mjs';
 import { upcomingEvents } from '../../../assets/js/domain.js';
 import { html, attrs } from '../html.mjs';
 import { icon, emblem } from '../icons.mjs';
@@ -273,6 +274,7 @@ function visit(site, lang, t) {
           <li>${icon('bus')}<span>${t.buses}: <strong>${buses}</strong> · ${t.busStop} ${settings.transport.stop}</span></li>
           <li>${icon('clock')}<span>${t.openHours.replace('{time}', settings.openFrom)}</span></li>
         </ul>
+        <p>${busGuide(lang, t)}</p>
         <div class="visit-card__actions">
           ${externalLink(t, routeUrl, t.route, 'button')}
           ${phoneLink(site, t, 'button button--quiet')}
