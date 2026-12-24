@@ -61,7 +61,7 @@
     }
   ],
   "transport": {
-    "stop": "Bukiškių st., 1-iosios Bukiškės",
+    "stop": "57 → Aušros · 87 → Bukiškių · 124 → 1-osios Bukiškės",
     "buses": [
       {
         "number": "57",
@@ -75,21 +75,21 @@
       },
       {
         "number": "110",
-        "route": "Vilniaus autobusų stotis – Brinkiškės",
-        "url": "https://moovitapp.com/index/lt/vie%C5%A1asis_transportas-line-110-Vilnius-2863-3764883-200184546-0"
+        "route": "Vilniaus autobusų stotis – Sudervė – Brinkiškės – Babrukiškės",
+        "url": "https://vt.vrsa.lt/tvarkarasciai/marsrutai/A110-sezoninis/"
       },
       {
         "number": "124",
         "route": "Šeškinės poliklinika – Karvys",
-        "url": "https://moovitapp.com/index/lt/vie%C5%A1asis_transportas-line-124-Vilnius-2863-3764883-200184214-0"
+        "url": "https://vt.vrsa.lt/tvarkarasciai/marsrutai/A124/"
       },
       {
         "number": "127",
         "route": "Vilniaus autobusų stotis – Širvintos",
-        "url": "https://moovitapp.com/index/lt/vie%C5%A1asis_transportas-line-127-Vilnius-2863-3764883-200184862-0"
+        "url": "https://vt.vrsa.lt/tvarkarasciai/marsrutai/A127/"
       }
     ],
-    "source": "https://bukiski-hram.net/kontaktai-hram-rozhdestva-hristova"
+    "source": "https://bustur.lt/autobusu-eismo-tvarkarasciai/maisiagalos-krypties-tvarkarasciai/"
   },
   "links": {
     "historicalSource": "https://orthodoxy.lt/source/laikrastis/rus_2025-01.pdf",
