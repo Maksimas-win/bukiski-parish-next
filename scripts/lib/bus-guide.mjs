@@ -10,5 +10,5 @@ const labels = {
 };
 
 export function busGuide(lang, t) {
-  return externalLink(t, `https://hram.lt/bus/guide/${lang}.html`, labels[lang]);
+  return externalLink(t, `https://hram.lt/bus/guide/${lang}.html`, labels[lang], 'button button--quiet');
 }
