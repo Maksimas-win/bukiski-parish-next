@@ -1,7 +1,7 @@
 // Reading aids only. The complete history and its fragment links remain usable
 // without this module; no reading position or visitor data is stored.
 
-import { $, $$ } from '../ui/dom.js?v=a3c360fcef';
+import { $, $$ } from '../ui/dom.js?v=57db6e369a';
 
 const initialized = new WeakSet();
 

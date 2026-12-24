@@ -3,7 +3,7 @@
 // Review these facts when the parish changes its details. Questions are never stored.
 export const PARISH = Object.freeze({
   phone: '+37063693506', displayPhone: '+370 636 93506',
-  address: 'Sodų g. 8, Bukiškis, LT-14180, Lietuva',
+  address: 'Sodų g. 8, Bukiškis, LT-14182, Lietuva',
   map: 'https://www.google.com/maps/dir/?api=1&destination=54.76091%2C25.207621',
   reviewed: '2026-10-12',
   sources: ['https://bukiski-hram.net/ru/contacts.html', 'https://bukiski-hram.org/ru/contacts.html', 'https://bukiski-hram.net/ru/sacraments.html']
