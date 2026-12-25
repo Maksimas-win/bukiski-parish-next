@@ -17,6 +17,8 @@ Aptarkite katechezės pokalbius, krikštatėvius ir krikšto datą.
 
 Pasirengimą ir išpažinties laiką aptarkite su kunigu.
 
+[Šv. Jono Auksaburnio Dieviškoji liturgija — Atverti vadovą (rusų kalba)](https://hram.lt/liturgiya/)
+
 ## Santuokos sakramentas
 
 Iš anksto suderinkite galimybę tuoktis cerkvėje, pasirengimą ir datą.

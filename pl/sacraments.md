@@ -17,6 +17,8 @@ Omów z kapłanem rozmowy przygotowawcze, rodziców chrzestnych i datę chrztu.
 
 Sposób przygotowania i godzinę spowiedzi uzgodnij z kapłanem.
 
+[Boska Liturgia św. Jana Chryzostoma — Otwórz przewodnik (po rosyjsku)](https://hram.lt/liturgiya/)
+
 ## Ślub
 
 Możliwość zawarcia ślubu, przygotowanie i datę uzgodnij z wyprzedzeniem.

@@ -9,6 +9,12 @@ Skaitiniai
 
 Išsaugoti straipsniai apie tikėjimą, pamaldas ir krikščionišką gyvenimą.
 
+## Šv. Jono Auksaburnio Dieviškoji liturgija
+
+Interaktyvus parapijos vadovas: 31 skyrius, istorija ir liturginiai ciklai. Leidinys rusų kalba.
+
+[Atverti vadovą (rusų kalba)](https://hram.lt/liturgiya/)
+
 Rasta tekstų: 93
 
 - Lietuvių 2025 m. gruodžio 4 d.

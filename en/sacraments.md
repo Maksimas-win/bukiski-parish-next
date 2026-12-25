@@ -17,6 +17,8 @@ Discuss preparation, godparents and the date of Baptism.
 
 Ask the priest about preparation and the time for Confession.
 
+[The Divine Liturgy of Saint John Chrysostom — Open the guide (in Russian)](https://hram.lt/liturgiya/)
+
 ## Marriage
 
 Speak to the priest in advance about marrying in the church, how to prepare and a suitable date.

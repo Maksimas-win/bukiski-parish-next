@@ -9,6 +9,12 @@ Lektura
 
 Zachowane artykuły o wierze, nabożeństwach i życiu chrześcijańskim.
 
+## Boska Liturgia św. Jana Chryzostoma
+
+Interaktywny przewodnik parafialny: 31 rozdziałów, historia i cykle nabożeństw. Wydanie w języku rosyjskim.
+
+[Otwórz przewodnik (po rosyjsku)](https://hram.lt/liturgiya/)
+
 Znaleziono materiałów: 93
 
 - Polski

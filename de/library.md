@@ -9,6 +9,12 @@ Lektüre
 
 Bewahrte Artikel über Glauben, Gottesdienst und christliches Leben.
 
+## Die Göttliche Liturgie des hl. Johannes Chrysostomos
+
+Ein interaktiver Gemeindeleitfaden: 31 Abschnitte, Geschichte und Gottesdienstzyklen. Ausgabe auf Russisch.
+
+[Leitfaden öffnen (auf Russisch)](https://hram.lt/liturgiya/)
+
 Gefundene Beiträge: 93
 
 - Русский 7. Dezember 2026

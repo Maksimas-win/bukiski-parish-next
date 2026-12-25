@@ -9,6 +9,12 @@ Reading
 
 Preserved articles about faith, worship and Christian life.
 
+## The Divine Liturgy of Saint John Chrysostom
+
+An interactive parish guide: 31 sections, the history and cycles of worship. Available in Russian.
+
+[Open the guide (in Russian)](https://hram.lt/liturgiya/)
+
 Results: 93
 
 - English October 8, 2025

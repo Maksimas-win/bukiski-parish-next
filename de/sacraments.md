@@ -17,6 +17,8 @@ Besprechen Sie die Taufgespräche, die Paten und den Tauftermin.
 
 Die Vorbereitung und die Zeit der Beichte erfragen Sie bitte beim Priester.
 
+[Die Göttliche Liturgie des hl. Johannes Chrysostomos — Leitfaden öffnen (auf Russisch)](https://hram.lt/liturgiya/)
+
 ## Trauung
 
 Vereinbaren Sie die Möglichkeit der Trauung, die Vorbereitung und den Termin rechtzeitig.
