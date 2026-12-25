@@ -2,6 +2,7 @@ import { html, attrs } from '../html.mjs';
 import { icon } from '../icons.mjs';
 import { formatDate } from '../site.mjs';
 import { pageHead, siteLink } from '../components.mjs';
+import { liturgyGuide } from '../liturgy-guide.mjs';
 
 export const LANGUAGE_NAMES = { ru: 'Русский', lt: 'Lietuvių', en: 'English', pl: 'Polski', de: 'Deutsch', uk: 'Українська' };
 
@@ -41,6 +42,7 @@ export function libraryPage(site, catalog, lang, t) {
 
   return html`${pageHead({ title: t.library, intro: t.libraryTeaser, site, page: 'library', t })}
   <section class="shell library"${labels}>
+    ${liturgyGuide(lang, t)}
     <div class="library__tools" data-library-tools hidden>
       <div class="search-field">
         <label for="library-query">${t.search}</label>
