@@ -1,0 +1,3 @@
+nativity.webp: Рождество Христово, XV век, Благовещенский собор Московского Кремля. Wikimedia Commons, Public Domain. Изменены только формат и размер; изображение целиком, без обрезки. Образ из согласованного локального календарного прототипа.
+https://commons.wikimedia.org/wiki/File:Nativity_(15th_c.,_Annunciation_Cathedral_in_Moscow).jpg
+church-640.webp: existing authorized parish photograph, unchanged and reused via /assets/img/church-640.webp.

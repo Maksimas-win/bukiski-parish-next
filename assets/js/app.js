@@ -33,6 +33,7 @@ const features = [
   ['[data-lightbox]', () => import('./features/lightbox.js')],
   ['[data-gpm]', () => import('./features/gpm.js')],
   ['[data-flipbook]', () => import('./features/calendar-book.js')],
+  ['[data-home-calendar]', () => import('./features/home-calendar.js')],
   ['[data-home-gpm]', () => import('./features/home-gpm.js')],
   ['[data-document-download]', () => import('./document-downloads.js')]
 ];

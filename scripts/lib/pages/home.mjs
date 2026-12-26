@@ -5,6 +5,7 @@ import { icon, emblem } from '../icons.mjs';
 import { copyButton, externalLink, phoneLink, scheduleData, scheduleStatus, serviceRow, siteLink, socialCards } from '../components.mjs';
 import { gpmSummary, fill } from './gpm.mjs';
 import { CALENDAR_BOOK_PATH } from './calendar-book.mjs';
+import { dailyCalendar } from './home-calendar.mjs';
 import { supportCents, formatCents } from '../../../assets/js/features/gpm/math.js';
 import { articleCard } from './library.mjs';
 import { publicationEntry } from '../publications.mjs';
@@ -332,7 +333,7 @@ function support(site, lang, t) {
 }
 
 export function homePage(site, lang, t) {
-  return html`${hero(site, lang, t)}${quickLinks(site, lang, t)}${services(site, lang, t)}${reading(site, lang, t)}${calendarWindow(site, lang, t)}${gpmBand(site, lang, t)}${photos(site, lang, t)}${visit(site, lang, t)}${social(site, lang, t)}${explore(site, lang, t)}${support(site, lang, t)}`;
+  return html`${hero(site, lang, t)}${quickLinks(site, lang, t)}${services(site, lang, t)}<div class="shell home-calendar-group">${dailyCalendar(site, lang)}${calendarWindow(site, lang, t)}</div>${reading(site, lang, t)}${gpmBand(site, lang, t)}${photos(site, lang, t)}${visit(site, lang, t)}${social(site, lang, t)}${explore(site, lang, t)}${support(site, lang, t)}`;
 }
 
 /** A permanent path to the new study, visible without scripts in every locale. */

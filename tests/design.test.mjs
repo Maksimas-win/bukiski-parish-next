@@ -54,7 +54,9 @@ test('Fixed colours on the coloured bands keep their contrast', () => {
   for (const [foreground, background] of [
     ['#fdfcfa', light['--wine']], ['#ead9d2', light['--wine']], ['#5b0f19', '#fdfcfa'],
     ['#f0eadc', light['--dome-deep']], ['#c9d6dc', light['--dome-deep']], ['#ecd29b', light['--dome-deep']],
-    ['#1f262b', '#fbf1d6']
+    ['#1f262b', '#fbf1d6'],
+    ...['#102d34', '#163b3b', '#183f3b'].flatMap(bg => ['#f6f1e6', '#ecd29b', '#f4deb2', '#d3ded7', '#fffaf0', '#dbe7db'].map(fg => [fg, bg])),
+    ['#132d33', '#ecd29b']
   ]) {
     assert.ok(contrast(foreground, background) >= 4.5, `${foreground} on ${background} is ${contrast(foreground, background).toFixed(2)}:1`);
   }
