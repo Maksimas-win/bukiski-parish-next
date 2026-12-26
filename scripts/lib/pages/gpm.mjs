@@ -11,6 +11,7 @@ import { html, attrs, raw } from '../html.mjs';
 import { icon, emblem } from '../icons.mjs';
 import { formatDate } from '../site.mjs';
 import { externalLink, phoneLink, siteLink } from '../components.mjs';
+import { parseAmountToCents, supportCents, formatCents } from '../../../assets/js/features/gpm/math.js';
 
 const UI_LOCALES = { ru: 'ru-RU', lt: 'lt-LT', en: 'en-GB', pl: 'pl-PL', de: 'de-DE', uk: 'uk-UA' };
 
@@ -183,7 +184,12 @@ function calculator(site, lang, t, f) {
             ${c.examples.map(example => html`<li><button type="button" class="gpm-chip" data-calc-example="${example.amount}">${example.label}: ${money(lang, Number(example.amount))} GPM</button></li>`)}
           </ul>
           <ul class="gpm-calc__static">
-            ${c.examples.map(example => html`<li>${fill(c.formulaLine, { amount: new Intl.NumberFormat(locale, { minimumFractionDigits: 2 }).format(Number(example.amount)), result: new Intl.NumberFormat(locale, { minimumFractionDigits: 2 }).format(Math.round(Number(example.amount) * 12) / 10) })} <span class="gpm-badge">${c.exampleBadge}</span></li>`)}
+            ${c.examples.map(example => {
+              // Reuse the browser calculator's integer-cent arithmetic for no-script visitors.
+              const cents = parseAmountToCents(example.amount);
+              if (cents === null) throw new Error('Invalid GPM example amount');
+              return html`<li>${fill(c.formulaLine, { amount: formatCents(cents, locale), result: formatCents(supportCents(cents), locale) })} <span class="gpm-badge">${c.exampleBadge}</span></li>`;
+            })}
           </ul>
         </div>
       </div>
