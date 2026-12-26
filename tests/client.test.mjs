@@ -60,7 +60,7 @@ test('Prayer names leave the tab only on «Отправить», after consent, 
 
 test('Network requests are limited to reviewed modules and send no cookies', () => {
   const fetchers = [...sources].filter(([, source]) => /\bfetch\(/.test(source)).map(([name]) => name).sort();
-  assert.deepEqual(fetchers, ['agent-tools.js', 'assistant/widget.js', 'document-downloads.js', 'features/calendar-book.js', 'features/library.js', 'features/notes.js']);
+  assert.deepEqual(fetchers, ['agent-tools.js', 'assistant/widget.js', 'document-downloads.js', 'features/calendar-book.js', 'features/home-calendar.js', 'features/library.js', 'features/notes.js']);
   for (const name of fetchers) assert.match(sources.get(name), /credentials: 'omit'/, name);
   // WebMCP tools read same-origin Markdown only and never follow redirects elsewhere.
   const tools = sources.get('agent-tools.js');
