@@ -15,6 +15,17 @@ export function dayModel(data, date) {
   const detail = compact(runs.filter(run => run[1] !== 1).map(run => run[0]).join(''));
   const full = compact(runs.map(run => run[0]).join(''));
   if (!full) return null;
+  // The book keeps additional local commemorations in separate lit rows.
+  // Leave the main title intact; append only new text to the existing detail.
+  const seen = new Set([full, title, detail, ...runs.map(run => compact(run[0]))]);
+  const local = [];
+  for (const row of day.e) {
+    if (row?.[0] !== 'lit' || !Array.isArray(row[1])) continue;
+    const value = compact(row[1].filter(run => Array.isArray(run) && typeof run[0] === 'string').map(run => run[0]).join(''));
+    if (!value || seen.has(value)) continue;
+    seen.add(value);
+    local.push(value);
+  }
   const readings = day.e.filter(row => row?.[0] === 'rd' && Array.isArray(row[3]));
   const chosen = readings.find(row => String(row[1]).startsWith('Лит.')) || readings[0];
   const parts = chosen?.[3]?.filter(part => Array.isArray(part) && typeof part[0] === 'string') || [];
@@ -23,7 +34,7 @@ export function dayModel(data, date) {
   const group = firstLinked > 0 ? compact(parts.slice(0, firstLinked).map(part => part[0]).join('')) : '';
   return {
     title: title || full,
-    detail: title ? detail : '',
+    detail: [title ? detail : '', ...local].filter(Boolean).join(' '),
     old: compact(day.old),
     fast: ['fast', 'meatless'].includes(day.fast) ? day.fast : '',
     readingContext: compact((chosen?.[1] || '') + (chosen?.[2] || '') + ' ' + group),
