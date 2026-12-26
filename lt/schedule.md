@@ -2147,10 +2147,37 @@ Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pam
    - Ефесянам 4:7-13 (недели по Богоявлении)
    - Матфея 4:12-17 (недели по Богоявлении)
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=23&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
+9. sausio 30 d., sekmadienis
+   **08:00 Dieviškoji liturgija**
+   32-asis sekmadienis po Sekminių
+   Bažnytinis kalendorius
+   Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
+   Pagal senąjį kalendorių: sausio 17 d.
+   Неделя 32-я по Пятидесятнице. Глас седьмый.
+   **Šventųjų minėjimas**
+   - Прп. Антония Великого (356).
+   - Прп. Антония Дымского (ок. 1224).
+   - Сщмч. Виктора пресвитера (1931).
+   - Сщмч. Павла пресвитера (1938).
+   - Прп. Антония Черноезерского (XVI).
+   - Св. царя Феодосия (395).
+   - Прп. Антония Краснохолмского, монаха.
+   - Прп. Антония Римлянина, Новгородского.
+   - Прп. Антония Нового, из Верии Македонской (Греч.).
+   - Прп. Ахилы, исп. отшельника Египетского.
+   - Новомч. Георгия Янинского (Греч.).
+   - Св. Макария Калогераса, иеродиакона в Патмосе (1737).
+   **Dienos skaitiniai**
+   - Иоанна 21:1-14 (на утрене. Евангелие 10-e)
+   - 1 Тимофею 4:9-15
+   - Луки 19:1-10
+   - Евреям 13:17-21 (преподобному)
+   - Луки 6:17-23 (преподобному)
+   [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=30&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 [Stačiatikių kalendorius 2027Dienos skaitiniai ir šventės – knyga, kurią galima vartyti (rusų kalba).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-25 23:22 (Vilniaus laiku).
+Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-26 05:23 (Vilniaus laiku).
 
 [Parapijos kalendorius](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=lt) [Atsisiųsti tvarkaraštį (.ics)](https://bukiski-hram.net/assets/schedule-lt.ics) [Skambinti parapijai +370 636 93506](tel:+37063693506)
 

@@ -2147,10 +2147,37 @@ Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for
    - Ефесянам 4:7-13 (недели по Богоявлении)
    - Матфея 4:12-17 (недели по Богоявлении)
    [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=23&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
+9. Sunday, January 30
+   **08:00 Divine Liturgy**
+   32nd Sunday after Pentecost
+   Church calendar
+   Given in Russian, as published in the parish calendar.
+   Old style (Julian): January 17
+   Неделя 32-я по Пятидесятнице. Глас седьмый.
+   **Saints commemorated**
+   - Прп. Антония Великого (356).
+   - Прп. Антония Дымского (ок. 1224).
+   - Сщмч. Виктора пресвитера (1931).
+   - Сщмч. Павла пресвитера (1938).
+   - Прп. Антония Черноезерского (XVI).
+   - Св. царя Феодосия (395).
+   - Прп. Антония Краснохолмского, монаха.
+   - Прп. Антония Римлянина, Новгородского.
+   - Прп. Антония Нового, из Верии Македонской (Греч.).
+   - Прп. Ахилы, исп. отшельника Египетского.
+   - Новомч. Георгия Янинского (Греч.).
+   - Св. Макария Калогераса, иеродиакона в Патмосе (1737).
+   **Readings of the day**
+   - Иоанна 21:1-14 (на утрене. Евангелие 10-e)
+   - 1 Тимофею 4:9-15
+   - Луки 19:1-10
+   - Евреям 13:17-21 (преподобному)
+   - Луки 6:17-23 (преподобному)
+   [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=30&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 [Orthodox calendar 2027Daily readings and feasts in a book you can leaf through (in Russian).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-From the parish calendar. Source updated Dec 25, 2026, 11:22 PM (Vilnius time).
+From the parish calendar. Source updated Dec 26, 2026, 5:23 AM (Vilnius time).
 
 [Parish calendar](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=en) [Download schedule (.ics)](https://bukiski-hram.net/assets/schedule-en.ics) [Call the parish +370 636 93506](tel:+37063693506)
 

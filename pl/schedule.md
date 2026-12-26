@@ -2147,10 +2147,37 @@ Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąt
    - Ефесянам 4:7-13 (недели по Богоявлении)
    - Матфея 4:12-17 (недели по Богоявлении)
    [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=23&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
+9. niedziela, 30 stycznia
+   **08:00 Boska Liturgia**
+   32. niedziela po Pięćdziesiątnicy
+   Kalendarz cerkiewny
+   Podano po rosyjsku, tak jak w kalendarzu parafialnym.
+   Według starego stylu: 17 stycznia
+   Неделя 32-я по Пятидесятнице. Глас седьмый.
+   **Wspomnienie świętych**
+   - Прп. Антония Великого (356).
+   - Прп. Антония Дымского (ок. 1224).
+   - Сщмч. Виктора пресвитера (1931).
+   - Сщмч. Павла пресвитера (1938).
+   - Прп. Антония Черноезерского (XVI).
+   - Св. царя Феодосия (395).
+   - Прп. Антония Краснохолмского, монаха.
+   - Прп. Антония Римлянина, Новгородского.
+   - Прп. Антония Нового, из Верии Македонской (Греч.).
+   - Прп. Ахилы, исп. отшельника Египетского.
+   - Новомч. Георгия Янинского (Греч.).
+   - Св. Макария Калогераса, иеродиакона в Патмосе (1737).
+   **Czytania dnia**
+   - Иоанна 21:1-14 (на утрене. Евангелие 10-e)
+   - 1 Тимофею 4:9-15
+   - Луки 19:1-10
+   - Евреям 13:17-21 (преподобному)
+   - Луки 6:17-23 (преподобному)
+   [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=30&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 [Kalendarz prawosławny 2027Czytania na każdy dzień i święta w książce, którą można kartkować (po rosyjsku).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Według kalendarza parafialnego. Źródło zaktualizowano 25 gru 2026, 23:22 (czas wileński).
+Według kalendarza parafialnego. Źródło zaktualizowano 26 gru 2026, 05:23 (czas wileński).
 
 [Kalendarz parafialny](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=pl) [Pobierz porządek nabożeństw (.ics)](https://bukiski-hram.net/assets/schedule-pl.ics) [Zadzwoń do parafii +370 636 93506](tel:+37063693506)
 
