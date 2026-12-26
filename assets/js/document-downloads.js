@@ -2,8 +2,8 @@
 // verified original bytes to the browser. Used on hosts that cannot send an
 // X-Robots-Tag header; see scripts/lib/pages/document.mjs.
 
-import { decodeDocument } from './document-data.js?v=4b61db9334';
-import { track } from './analytics.js?v=4b61db9334';
+import { decodeDocument } from './document-data.js?v=b57580f68c';
+import { track } from './analytics.js?v=b57580f68c';
 
 const MAX_PAGE_LENGTH = 8 * 1024 * 1024;
 const DOCUMENT_PAGE = /^(ru|lt|en|pl|de|uk)\/documents\/[a-z0-9-]+\.html$/;

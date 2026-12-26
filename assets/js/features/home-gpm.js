@@ -4,8 +4,8 @@
 // Nothing is stored or transmitted; without this module the page already shows
 // every example value and the links.
 
-import { $, $$, show, prefersReducedMotion } from '../ui/dom.js?v=4b61db9334';
-import { campaignPhase } from './gpm/math.js?v=4b61db9334';
+import { $, $$, show, prefersReducedMotion } from '../ui/dom.js?v=b57580f68c';
+import { campaignPhase } from './gpm/math.js?v=b57580f68c';
 
 function vilniusToday() {
   try {

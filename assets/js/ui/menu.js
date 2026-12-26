@@ -1,4 +1,4 @@
-import { $, show } from './dom.js?v=4b61db9334';
+import { $, show } from './dom.js?v=b57580f68c';
 
 /** Mobile menu as a disclosure. Without JavaScript the links stay visible. */
 export function initMenu() {

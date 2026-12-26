@@ -1,7 +1,7 @@
 // The static card uses the exact build date, never a hard-coded "today".
 // Only a date change causes a read of the site's two existing public JSON files.
-import { localDate, isStale } from '../domain.js?v=4b61db9334';
-import { dayModel, parishDayServices, formattedDay, seasonalArt } from './home-calendar-model.js?v=4b61db9334';
+import { localDate, isStale } from '../domain.js?v=b57580f68c';
+import { dayModel, parishDayServices, formattedDay, seasonalArt } from './home-calendar-model.js?v=b57580f68c';
 
 function setup(card) {
   const find = name => card.querySelector('[data-day-' + name + ']');
