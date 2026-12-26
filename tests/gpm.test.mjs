@@ -6,8 +6,8 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { SITE_LANGUAGES } from '../assets/js/domain.js';
-import { parseAmountToCents, supportCents, transferableSupportCents, campaignPhase } from '../assets/js/features/gpm/math.js';
+import { SITE_LANGUAGES, escapeHTML } from '../assets/js/domain.js';
+import { parseAmountToCents, supportCents, transferableSupportCents, campaignPhase, formatCents } from '../assets/js/features/gpm/math.js';
 import { loadGpm } from '../scripts/lib/site.mjs';
 import { fill, campaignPhaseOf } from '../scripts/lib/pages/gpm.mjs';
 
@@ -29,6 +29,23 @@ test('calculator arithmetic matches the standalone guide: integer cents, 1,2 %, 
   assert.equal(transferableSupportCents(25000), 300);
   assert.equal(transferableSupportCents(25000) * 5, 1500); // pooled only after each share passes the threshold
   assert.throws(() => supportCents(-1));
+});
+
+test('static no-script calculator examples use the same integer-cent calculation in all six languages', () => {
+  const uiLocales = { ru: 'ru-RU', lt: 'lt-LT', en: 'en-GB', pl: 'pl-PL', de: 'de-DE', uk: 'uk-UA' };
+  for (const lang of SITE_LANGUAGES) {
+    const section = pages[lang].match(/<ul class="gpm-calc__static">([\s\S]*?)<\/ul>/)?.[1];
+    assert.ok(section, lang + ': no-script examples');
+    const calculator = texts[lang].calculator;
+    for (const example of calculator.examples) {
+      const cents = parseAmountToCents(example.amount);
+      const expected = fill(calculator.formulaLine, {
+        amount: formatCents(cents, uiLocales[lang]),
+        result: formatCents(supportCents(cents), uiLocales[lang])
+      });
+      assert.ok(section.includes(escapeHTML(expected)), lang + ': ' + expected);
+    }
+  }
 });
 
 test('campaign states follow the configured filing window, never a guessed next period', () => {
