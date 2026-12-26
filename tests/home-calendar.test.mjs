@@ -87,3 +87,44 @@ test('the calendar group sits before the library on all six locale home pages; b
     assert.match(html,/data-day-original hreflang="ru"/);
   }
 });
+
+// The book separates local commemorations from the title; the compact card must not omit them.
+test('all 30 additional local-commemoration dates preserve titles, first readings and Russian detail', () => {
+  const clean = value => String(value ?? '').replace(/\s+/gu, ' ').trim();
+  const dates = Object.entries(book).filter(([, day]) => day.e.some(row => row[0] === 'lit')).sort(([a], [b]) => a.localeCompare(b));
+  assert.equal(dates.length, 30);
+  assert.equal(dates[0][0], '0205');
+  for (const [key, source] of dates) {
+    const date = '2027-' + key.slice(0, 2) + '-' + key.slice(2);
+    const original = source.e.find(row => row[0] === 'ttl')[1];
+    const oldTitle = clean(original.filter(run => run[1] === 1).map(run => run[0]).join(''));
+    const oldDetail = clean(original.filter(run => run[1] !== 1).map(run => run[0]).join(''));
+    const extra = source.e.filter(row => row[0] === 'lit').map(row => clean(row[1].map(run => run[0]).join('')));
+    const previousModel = dayModel({ [key]: { ...source, e: source.e.filter(row => row[0] !== 'lit') } }, date);
+    const expectedDetail = [oldTitle ? oldDetail : '', ...extra].filter(Boolean).join(' ');
+    const model = dayModel(book, date);
+    assert.deepEqual(model, { ...previousModel, detail: expectedDetail }, date);
+    for (const locale of locales) {
+      const rendered = String(dailyCalendar({ ...site, buildTime: Date.parse(date + 'T12:00:00Z') }, locale));
+      assert.ok(rendered.includes('data-day-detail lang="ru">' + expectedDetail + '</p>'), locale + ' ' + date);
+      assert.match(rendered, /data-day-name lang="ru">/);
+      assert.match(rendered, /lang="ru" class="day-window__reading-text"/);
+      assert.ok(rendered.includes('href="https://sluzba.lt/?d=' + date + '#today"'), locale + ' ' + date);
+      assert.ok(rendered.includes('href="https://bukiski-hram.org/ru/calendar-2027.html#d' + date + '"'), locale + ' ' + date);
+    }
+  }
+});
+
+test('duplicate local text already in the title or detail, malformed or blank entries are not repeated', () => {
+  const source = { '0205': { e: [
+    ['ttl', [['Первая память.', 1], [' Вторая память.', 0]]],
+    ['lit', [['Первая память.', 0]]],
+    ['lit', [['Вторая память.', 0]]],
+    ['lit', [['Третья память.', 0]]],
+    ['lit', [['Третья\u00a0память.', 0]]],
+    ['lit', null], ['lit', [['   ', 0]]], ['lit', [[0, 0]]]
+  ] } };
+  const day = dayModel(source, '2027-02-05');
+  assert.equal(day.title, 'Первая память.');
+  assert.equal(day.detail, 'Вторая память. Третья память.');
+});
