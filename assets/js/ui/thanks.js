@@ -1,4 +1,4 @@
-import { $, $$, show } from './dom.js?v=57db6e369a';
+import { $, $$, show } from './dom.js?v=4b61db9334';
 
 // The only thing stored: the day the thank-you dialog last opened by itself,
 // so it does not come back for `data-repeat-days`. Nothing personal.

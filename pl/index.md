@@ -123,18 +123,27 @@ Nabożeństwa
 
 Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąteczne i zmiany sprawdzaj w kalendarzu.
 
-Według kalendarza parafialnego. Źródło zaktualizowano 26 gru 2026, 11:22 (czas wileński).
+Według kalendarza parafialnego. Źródło zaktualizowano 26 gru 2026, 14:43 (czas wileński).
 
-Działy strony
+## Kalendarz cerkiewny
 
-## Biblioteka
+26 grudnia · 2026sobota
 
-[Biblioteka](https://bukiski-hram.net/pl/library.html)
+### Rytm roku cerkiewnego
 
-- Русский 7 grudnia 2026
-  **[Особенности Евангелия от Луки](https://bukiski-hram.net/ru/library/osobennosti-evangeliya-ot-luki.html)**
-  Научно-просветительское издание по расшифровке лекции архимандрита Ианнуария (Ивлиева): язык Луки, родословия, имена Христа, Царство Божие и притчи.
-  ≈ 31 min czytania
+Czytania z roboczego wydania na 2027 rok są dostępne od 1 stycznia. Bieżący dzień znajdziesz w kalendarzu interaktywnym.
+
+Na nadchodzące święto [XV w. · źródło](https://commons.wikimedia.org/wiki/File:Nativity_%2815th_c.,_Annunciation_Cathedral_in_Moscow%29.jpg)
+
+W naszej cerkwi
+
+Na ten dzień nie podano nabożeństw w harmonogramie.
+
+[Nabożeństwa](https://bukiski-hram.net/pl/schedule.html)
+
+[Otwórz kalendarz interaktywny](https://sluzba.lt/?d=2026-12-26#today)
+
+Teksty dzienne i kalendarz interaktywny są w języku rosyjskim.
 
 Kalendarz cerkiewny
 
@@ -147,6 +156,17 @@ Czytania, święta, posty i wspomnienia świętych na każdy dzień 2027 roku. M
 - Wyszukiwanie po dacie i świętych
 
 [Otwórz kalendarz](https://bukiski-hram.net/ru/calendar-2027.html) Po rosyjsku
+
+Działy strony
+
+## Biblioteka
+
+[Biblioteka](https://bukiski-hram.net/pl/library.html)
+
+- Русский 7 grudnia 2026
+  **[Особенности Евангелия от Луки](https://bukiski-hram.net/ru/library/osobennosti-evangeliya-ot-luki.html)**
+  Научно-просветительское издание по расшифровке лекции архимандрита Ианнуария (Ивлиева): язык Луки, родословия, имена Христа, Царство Божие и притчи.
+  ≈ 31 min czytania
 
 Wsparcie parafii
 

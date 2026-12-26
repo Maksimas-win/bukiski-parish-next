@@ -1,7 +1,7 @@
 // Full-screen viewer for article photographs, built on the native <dialog>.
 // Without it the links simply open the image file.
 
-import { $, $$ } from '../ui/dom.js?v=57db6e369a';
+import { $, $$ } from '../ui/dom.js?v=4b61db9334';
 
 export function init() {
   const dialog = $('#lightbox');

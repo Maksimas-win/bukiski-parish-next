@@ -123,18 +123,27 @@ Gottesdienste
 
 Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgottesdienste und Änderungen finden Sie im Kalender.
 
-Nach dem Gemeindekalender. Quelle aktualisiert 26.12.2026, 11:22 (Vilniuser Zeit).
+Nach dem Gemeindekalender. Quelle aktualisiert 26.12.2026, 14:43 (Vilniuser Zeit).
 
-Auf dieser Website
+## Kirchenkalender
 
-## Bibliothek
+26 Dezember · 2026Samstag
 
-[Bibliothek](https://bukiski-hram.net/de/library.html)
+### Der Rhythmus des Kirchenjahres
 
-- Русский 7. Dezember 2026
-  **[Особенности Евангелия от Луки](https://bukiski-hram.net/ru/library/osobennosti-evangeliya-ot-luki.html)**
-  Научно-просветительское издание по расшифровке лекции архимандрита Ианнуария (Ивлиева): язык Луки, родословия, имена Христа, Царство Божие и притчи.
-  ≈ 31 Min. Lesezeit
+Die Lesungen der Arbeitsausgabe für 2027 beginnen am 1. Januar. Den aktuellen Tag finden Sie im interaktiven Kalender.
+
+Zum bevorstehenden Fest [15. Jh. · Quelle](https://commons.wikimedia.org/wiki/File:Nativity_%2815th_c.,_Annunciation_Cathedral_in_Moscow%29.jpg)
+
+In unserer Kirche
+
+Für dieses Datum sind keine Gottesdienste eingetragen.
+
+[Gottesdienste](https://bukiski-hram.net/de/schedule.html)
+
+[Interaktiven Kalender öffnen](https://sluzba.lt/?d=2026-12-26#today)
+
+Die Tagestexte und der interaktive Kalender sind auf Russisch.
 
 Kirchenkalender
 
@@ -147,6 +156,17 @@ Lesungen, Feste, Fastenzeiten und das Gedächtnis der Heiligen für jeden Tag de
 - Suche nach Datum und Heiligen
 
 [Kalender öffnen](https://bukiski-hram.net/ru/calendar-2027.html) Auf Russisch
+
+Auf dieser Website
+
+## Bibliothek
+
+[Bibliothek](https://bukiski-hram.net/de/library.html)
+
+- Русский 7. Dezember 2026
+  **[Особенности Евангелия от Луки](https://bukiski-hram.net/ru/library/osobennosti-evangeliya-ot-luki.html)**
+  Научно-просветительское издание по расшифровке лекции архимандрита Ианнуария (Ивлиева): язык Луки, родословия, имена Христа, Царство Божие и притчи.
+  ≈ 31 Min. Lesezeit
 
 Unterstützung der Gemeinde
 

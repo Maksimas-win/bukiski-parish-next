@@ -123,18 +123,27 @@ Services
 
 Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for feast-day services and changes.
 
-From the parish calendar. Source updated Dec 26, 2026, 11:22 AM (Vilnius time).
+From the parish calendar. Source updated Dec 26, 2026, 2:43 PM (Vilnius time).
 
-On this site
+## Church calendar
 
-## Reading
+26 December · 2026Saturday
 
-[Reading](https://bukiski-hram.net/en/library.html)
+### The rhythm of the Church year
 
-- Русский December 7, 2026
-  **[Особенности Евангелия от Луки](https://bukiski-hram.net/ru/library/osobennosti-evangeliya-ot-luki.html)**
-  Научно-просветительское издание по расшифровке лекции архимандрита Ианнуария (Ивлиева): язык Луки, родословия, имена Христа, Царство Божие и притчи.
-  ≈ 31 min read
+Readings from the 2027 working edition begin on 1 January. Find the current day in the interactive calendar.
+
+For the coming feast [15th c. · source](https://commons.wikimedia.org/wiki/File:Nativity_%2815th_c.,_Annunciation_Cathedral_in_Moscow%29.jpg)
+
+At our church
+
+No services are listed for this date.
+
+[Services](https://bukiski-hram.net/en/schedule.html)
+
+[Open the interactive calendar](https://sluzba.lt/?d=2026-12-26#today)
+
+The daily calendar text and interactive calendar are in Russian.
 
 Church calendar
 
@@ -147,6 +156,17 @@ Readings, feasts, fasts and the saints of every day of 2027. Leaf through it lik
 - Search by date or saint
 
 [Open the calendar](https://bukiski-hram.net/ru/calendar-2027.html) In Russian
+
+On this site
+
+## Reading
+
+[Reading](https://bukiski-hram.net/en/library.html)
+
+- Русский December 7, 2026
+  **[Особенности Евангелия от Луки](https://bukiski-hram.net/ru/library/osobennosti-evangeliya-ot-luki.html)**
+  Научно-просветительское издание по расшифровке лекции архимандрита Ианнуария (Ивлиева): язык Луки, родословия, имена Христа, Царство Божие и притчи.
+  ≈ 31 min read
 
 Supporting the parish
 

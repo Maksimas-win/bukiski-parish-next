@@ -123,18 +123,27 @@ Pamaldos
 
 Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pamaldų laiką ir tvarkaraščio pakeitimus tikrinkite kalendoriuje.
 
-Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-26 11:22 (Vilniaus laiku).
+Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-26 14:43 (Vilniaus laiku).
 
-Svetainės skyriai
+## Bažnytinis kalendorius
 
-## Skaitiniai
+26 gruodžio · 2026šeštadienis
 
-[Skaitiniai](https://bukiski-hram.net/lt/library.html)
+### Bažnytinių metų ritmas
 
-- Русский 2026 m. gruodžio 7 d.
-  **[Особенности Евангелия от Луки](https://bukiski-hram.net/ru/library/osobennosti-evangeliya-ot-luki.html)**
-  Научно-просветительское издание по расшифровке лекции архимандрита Ианнуария (Ивлиева): язык Луки, родословия, имена Христа, Царство Божие и притчи.
-  ≈ 31 min. skaitymo
+2027 m. darbinio leidimo skaitiniai prieinami nuo sausio 1 d. Šios dienos informaciją rasite interaktyviame kalendoriuje.
+
+Artėjančiai šventei [XV a. · šaltinis](https://commons.wikimedia.org/wiki/File:Nativity_%2815th_c.,_Annunciation_Cathedral_in_Moscow%29.jpg)
+
+Mūsų cerkvėje
+
+Šiai datai pamaldos tvarkaraštyje nenurodytos.
+
+[Pamaldos](https://bukiski-hram.net/lt/schedule.html)
+
+[Atverti interaktyvų kalendorių](https://sluzba.lt/?d=2026-12-26#today)
+
+Kalendoriaus tekstai ir interaktyvus kalendorius – rusų kalba.
 
 Bažnytinis kalendorius
 
@@ -147,6 +156,17 @@ Kiekvienos 2027 metų dienos skaitiniai, šventės, pasninkai ir šventųjų min
 - Paieška pagal datą ir šventuosius
 
 [Atverti kalendorių](https://bukiski-hram.net/ru/calendar-2027.html) Rusų kalba
+
+Svetainės skyriai
+
+## Skaitiniai
+
+[Skaitiniai](https://bukiski-hram.net/lt/library.html)
+
+- Русский 2026 m. gruodžio 7 d.
+  **[Особенности Евангелия от Луки](https://bukiski-hram.net/ru/library/osobennosti-evangeliya-ot-luki.html)**
+  Научно-просветительское издание по расшифровке лекции архимандрита Ианнуария (Ивлиева): язык Луки, родословия, имена Христа, Царство Божие и притчи.
+  ≈ 31 min. skaitymo
 
 Parama parapijai
 
