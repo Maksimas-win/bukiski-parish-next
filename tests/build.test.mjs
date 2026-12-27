@@ -271,7 +271,9 @@ test('The .org redirect file points at the production address and keeps the sche
   const file = await read('deploy/bukiski-hram-org.htaccess');
   const rules = file.split('\n').filter(line => line.startsWith('RewriteRule'));
   assert.deepEqual(rules, [`RewriteRule ^(.*)$ ${target}/$1 [R=301,L,NE]`]);
-  assert.match(file, /RewriteCond %\{REQUEST_URI\} !\^\/data\//);
+  const kept = new RegExp(file.match(/^RewriteCond %\{REQUEST_URI\} !(\S+)$/m)[1]);
+  for (const path of ['/data/services.json', '/integrations/telegram/website.php', '/assets/docs/pravoslavnyj-kalendar-2027.pdf']) assert.match(path, kept);
+  assert.doesNotMatch('/ru/history.html', kept);
   assert.doesNotMatch(file, /github\.io/);
 });
 
