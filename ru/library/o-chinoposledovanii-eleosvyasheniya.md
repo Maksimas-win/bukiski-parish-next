@@ -221,7 +221,7 @@ Aliejaus patepimo apeigos šaltiniai — apaštališka praktika tepti ligonius p
 
 ### Bizantijos tradicija (X-XI a.)
 
-Bizantijos rankraščiuose nuo X-XI a. palaipsniui plinta išplėsta apeiga, numatanti septynių Dieviškųjų liturgijų atlikimą — visą savaitę iš eilės arba tuo pačiu metu keliuose šventovėse. Šių liturgijų proskomidijoje buvo šventinamas aliejus, o paslaugos pabaigoje — buvo atliekamas sergančiojo patepimas.
+Bizantijos rankraščiuose nuo X-XI a. palaipsniui plinta išplėsta apeiga, numatanti septynių Dieviškųjų liturgijų atlikimą — visą savaitę iš eilės arba tuo pačiu metu keliose cerkvėse. Šių liturgijų proskomidijoje buvo šventinamas aliejus, o paslaugos pabaigoje — buvo atliekamas sergančiojo patepimas.
 
 Vėliau septynios liturgijos buvo pakeistos septyniais patepimais, kuriuos lydėjo — kaip liturgijoje — Apaštalo ir Evangelijos skaitymas su ypatingomis ekteinėmis. Septyniems patepimams buvo pasirinktos septynios maldos, paimtos iš ligonių maldų ar aliejaus šventinimo jiems, arba iš Atgailos sakramento apeigų.
 
