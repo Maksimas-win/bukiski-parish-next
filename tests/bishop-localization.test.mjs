@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { FEED_LANGUAGES, SITE_LANGUAGES, normalizeSchedule, upcomingEvents } from '../assets/js/domain.js';
-import { localizeSchedule } from '../scripts/lib/liturgical.mjs';
+import { createTranslator, localizeSchedule } from '../scripts/lib/liturgical.mjs';
 import { mergeAdditions } from '../scripts/lib/additions.mjs';
 import { loadSite } from '../scripts/lib/site.mjs';
 import { schedulePage } from '../scripts/lib/pages/schedule.mjs';
@@ -18,6 +18,15 @@ const expected = {
   de: 'Hierarchische Göttliche Liturgie — Metropolit Innokentij von Vilnius und Litauen',
   uk: 'Архієрейська Божественна літургія — митрополит Віленський і Литовський Інокентій'
 };
+
+test('The bishop title dictionary covers every language checked by the production build independently of the current feed', async () => {
+  const terms = JSON.parse(await readFile(new URL('../content/liturgical-terms.json', import.meta.url), 'utf8'));
+  const { translate, missing } = createTranslator(terms);
+  for (const lang of ['pl', 'de', 'uk']) {
+    assert.equal(translate(title.en, lang), expected[lang], lang);
+  }
+  assert.deepEqual([...missing], []);
+});
 
 test('The confirmed bishop service keeps time and kind and reaches all six schedule pages without fallback or duplication', async () => {
   // Synthetic input only. Actual dates and titles are supplied by the parish calendar.

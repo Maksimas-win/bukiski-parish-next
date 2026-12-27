@@ -10,7 +10,7 @@
   "terms": {
     "Church service": { "pl": "Nabożeństwo", "de": "Gottesdienst", "uk": "Богослужіння" },
     "Divine Liturgy": { "pl": "Boska Liturgia", "de": "Göttliche Liturgie", "uk": "Божественна літургія" },
-    "Hierarchical Divine Liturgy — Metropolitan Innokenty of Vilnius and Lithuania": { "de": "Hierarchische Göttliche Liturgie — Metropolit Innokentij von Vilnius und Litauen", "uk": "Архієрейська Божественна літургія — митрополит Віленський і Литовський Інокентій" },
+    "Hierarchical Divine Liturgy — Metropolitan Innokenty of Vilnius and Lithuania": { "pl": "Biskupia Boska Liturgia — metropolita wileński i litewski Innocenty", "de": "Hierarchische Göttliche Liturgie — Metropolit Innokentij von Vilnius und Litauen", "uk": "Архієрейська Божественна літургія — митрополит Віленський і Литовський Інокентій" },
     "All-night Vigil": { "pl": "Całonocne czuwanie", "de": "Ganznächtliche Vigil", "uk": "Всенічне бдіння" },
     "Hours and night Liturgy": { "pl": "Godziny i nocna Liturgia", "de": "Horen und nächtliche Liturgie", "uk": "Часи і нічна літургія" },
     "Typica": { "pl": "Obiednica", "de": "Typika", "uk": "Обідниця" },
