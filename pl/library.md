@@ -255,7 +255,7 @@ Znaleziono materiałów: 93
   ≈ 4 min czytania
 - Русский 18 października 2025
   **[Евхаристический пост и правила в особые дни](https://bukiski-hram.net/ru/library/evharisticheskii-post-i-pravila-v-osobye-dni.html)**
-  Евхаристический пост — не ограничение, а путь любви к Богу. Разберём, как поститься перед Причастием, какие есть исключения и особые дни Литургии.
+  Евхаристический пост: полное воздержание от пищи и питья с полуночи. Кому возможно послабление и как готовиться к Литургии Преждеосвященных Даров.
   ≈ 4 min czytania
 - Русский 17 października 2025
   **[Как часто нужно причащаться: путь от апостолов до наших дней](https://bukiski-hram.net/ru/library/kak-chasto-nuzhno-prichashatsya-put-ot-apostolov-do-nashih-dnei.html)**
