@@ -9,33 +9,6 @@ Pamaldos
 
 Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pamaldų laiką ir tvarkaraščio pakeitimus tikrinkite kalendoriuje.
 
-## 2026 m. gruodis
-
-1. gruodžio 27 d., sekmadienis
-   **08:00 Dieviškoji liturgija**
-   30-asis sekmadienis po Sekminių
-   Bažnytinis kalendorius
-   Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
-   Pagal senąjį kalendorių: gruodžio 14 d.
-   Неделя 30-я по Пятидесятнице. Неделя святых праотец. Глас пятый.
-   **Šventųjų minėjimas**
-   - Мчч. Фирса, Левкия и Каллиника (249-251).
-   - Мчч. Филимона, Аполлония, Ариана и Феотиха Александрийских (286-287).
-   - Сщмч. Николая пресвитера (1937).
-   - Св. Вассиана исп., архиеп. Тамбовского (1940).
-   - Свт. Илариона, митрополита Суздальского (1707).
-   - Свт. Венатия Фортуната, еп. Пуатье (VII) (Кельт. и Брит.).
-   - Прп. Хибальда, игумена Линкольнширского (VII) (Кельт. и Брит.).
-   - Свв. Фингара и Филы, брата и сестры в Корневиле пострадавших.
-   - Прп. Даниила, безмолвника Воронецкого (Рум.).
-   - 4 мчч.-стражей, обращенных св. Арианом (Греч.).
-   - Св. Фолсинуса, еп. Тервасского 855) (Нидерл.).
-   **Dienos skaitiniai**
-   - Иоанна 20:11-18 (на утрене. Евангелие 8-e)
-   - Колоссянам 3:4-11 (недели 29-й)
-   - Луки 14:16-24 (недели 28-й)
-   [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=27&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-
 ## 2027 m. sausis
 
 1. sausio 3 d., sekmadienis
@@ -2177,7 +2150,7 @@ Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pam
 
 [Stačiatikių kalendorius 2027Dienos skaitiniai ir šventės – knyga, kurią galima vartyti (rusų kalba).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-27 06:23 (Vilniaus laiku).
+Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-27 11:22 (Vilniaus laiku).
 
 [Parapijos kalendorius](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=lt) [Atsisiųsti tvarkaraštį (.ics)](https://bukiski-hram.net/assets/schedule-lt.ics) [Skambinti parapijai +370 636 93506](tel:+37063693506)
 

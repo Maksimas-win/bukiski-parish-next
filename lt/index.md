@@ -25,31 +25,7 @@ Pamaldos
 
 [Atidaryti tvarkaraštį](https://bukiski-hram.net/lt/schedule.html)
 
-1. gruodžio 27 d., sekmadienis
-   **08:00 Dieviškoji liturgija**
-   30-asis sekmadienis po Sekminių
-   Bažnytinis kalendorius
-   Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
-   Pagal senąjį kalendorių: gruodžio 14 d.
-   Неделя 30-я по Пятидесятнице. Неделя святых праотец. Глас пятый.
-   **Šventųjų minėjimas**
-   - Мчч. Фирса, Левкия и Каллиника (249-251).
-   - Мчч. Филимона, Аполлония, Ариана и Феотиха Александрийских (286-287).
-   - Сщмч. Николая пресвитера (1937).
-   - Св. Вассиана исп., архиеп. Тамбовского (1940).
-   - Свт. Илариона, митрополита Суздальского (1707).
-   - Свт. Венатия Фортуната, еп. Пуатье (VII) (Кельт. и Брит.).
-   - Прп. Хибальда, игумена Линкольнширского (VII) (Кельт. и Брит.).
-   - Свв. Фингара и Филы, брата и сестры в Корневиле пострадавших.
-   - Прп. Даниила, безмолвника Воронецкого (Рум.).
-   - 4 мчч.-стражей, обращенных св. Арианом (Греч.).
-   - Св. Фолсинуса, еп. Тервасского 855) (Нидерл.).
-   **Dienos skaitiniai**
-   - Иоанна 20:11-18 (на утрене. Евангелие 8-e)
-   - Колоссянам 3:4-11 (недели 29-й)
-   - Луки 14:16-24 (недели 28-й)
-   [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=27&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-2. sausio 3 d., sekmadienis
+1. sausio 3 d., sekmadienis
    **08:00 Dieviškoji liturgija**
    31-asis sekmadienis po Sekminių
    Bažnytinis kalendorius
@@ -76,7 +52,7 @@ Pamaldos
    - Евреям 11:9-10, 17-23, 32-40 (недели пред Рождеством Xристовым)
    - Матфея 1:1-25 (недели пред Рождеством Xристовым)
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=3&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
-3. sausio 6 d., trečiadienis
+2. sausio 6 d., trečiadienis
    **17:00 Visos nakties budėjimas**
    Bažnytinis kalendorius
    Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
@@ -103,8 +79,25 @@ Pamaldos
    - Евреям 1:1-12 (на Божественной Литургии)
    - Луки 2:1-20 (на Божественной Литургии)
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=6&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
-4. sausio 6 d., trečiadienisŠventė
+3. sausio 6 d., trečiadienisŠventė
    **23:30 Valandos ir naktinė liturgija**
+   Kristaus Gimimas
+   Bažnytinis kalendorius
+   Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
+   Pagal senąjį kalendorių: gruodžio 25 d.
+   Седмица 32-я по Пятидесятнице. Глас шестый.
+   **Šventųjų minėjimas**
+   - Рождество Господа нашего Иисуса Христа.
+   - Поклонение свв. волхвов: Мельхиора, Гаспара и Валтасара.
+   - Прпмч. Ионы и с ним 50 монахов и мирян в Трифоно-Печенгском монастыре шведами убиенных (1590).
+   - Сщмч. Михаила пресвитера (1930).
+   **Dienos skaitiniai**
+   - Матфея 1:18-25
+   - Галатам 4:4-7
+   - Матфея 2:1-12
+   [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=7&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
+4. sausio 7 d., ketvirtadienisŠventė
+   **09:00 Obednica**
    Kristaus Gimimas
    Bažnytinis kalendorius
    Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
@@ -123,7 +116,7 @@ Pamaldos
 
 Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pamaldų laiką ir tvarkaraščio pakeitimus tikrinkite kalendoriuje.
 
-Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-27 06:23 (Vilniaus laiku).
+Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-27 11:22 (Vilniaus laiku).
 
 ## Bažnytinis kalendorius
 

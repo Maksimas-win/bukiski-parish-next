@@ -9,33 +9,6 @@ Nabożeństwa
 
 Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąteczne i zmiany sprawdzaj w kalendarzu.
 
-## Grudzień 2026
-
-1. niedziela, 27 grudnia
-   **08:00 Boska Liturgia**
-   30. niedziela po Pięćdziesiątnicy
-   Kalendarz cerkiewny
-   Podano po rosyjsku, tak jak w kalendarzu parafialnym.
-   Według starego stylu: 14 grudnia
-   Неделя 30-я по Пятидесятнице. Неделя святых праотец. Глас пятый.
-   **Wspomnienie świętych**
-   - Мчч. Фирса, Левкия и Каллиника (249-251).
-   - Мчч. Филимона, Аполлония, Ариана и Феотиха Александрийских (286-287).
-   - Сщмч. Николая пресвитера (1937).
-   - Св. Вассиана исп., архиеп. Тамбовского (1940).
-   - Свт. Илариона, митрополита Суздальского (1707).
-   - Свт. Венатия Фортуната, еп. Пуатье (VII) (Кельт. и Брит.).
-   - Прп. Хибальда, игумена Линкольнширского (VII) (Кельт. и Брит.).
-   - Свв. Фингара и Филы, брата и сестры в Корневиле пострадавших.
-   - Прп. Даниила, безмолвника Воронецкого (Рум.).
-   - 4 мчч.-стражей, обращенных св. Арианом (Греч.).
-   - Св. Фолсинуса, еп. Тервасского 855) (Нидерл.).
-   **Czytania dnia**
-   - Иоанна 20:11-18 (на утрене. Евангелие 8-e)
-   - Колоссянам 3:4-11 (недели 29-й)
-   - Луки 14:16-24 (недели 28-й)
-   [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=27&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-
 ## Styczeń 2027
 
 1. niedziela, 3 stycznia
@@ -2177,7 +2150,7 @@ Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąt
 
 [Kalendarz prawosławny 2027Czytania na każdy dzień i święta w książce, którą można kartkować (po rosyjsku).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Według kalendarza parafialnego. Źródło zaktualizowano 27 gru 2026, 06:23 (czas wileński).
+Według kalendarza parafialnego. Źródło zaktualizowano 27 gru 2026, 11:22 (czas wileński).
 
 [Kalendarz parafialny](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=pl) [Pobierz porządek nabożeństw (.ics)](https://bukiski-hram.net/assets/schedule-pl.ics) [Zadzwoń do parafii +370 636 93506](tel:+37063693506)
 

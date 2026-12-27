@@ -25,31 +25,7 @@ Gottesdienste
 
 [Gottesdienstplan öffnen](https://bukiski-hram.net/de/schedule.html)
 
-1. Sonntag, 27. Dezember
-   **08:00 Göttliche Liturgie**
-   30. Sonntag nach Pfingsten
-   Kirchenkalender
-   Auf Russisch, wie im Gemeindekalender veröffentlicht.
-   Nach dem alten Stil: 14. Dezember
-   Неделя 30-я по Пятидесятнице. Неделя святых праотец. Глас пятый.
-   **Gedächtnis der Heiligen**
-   - Мчч. Фирса, Левкия и Каллиника (249-251).
-   - Мчч. Филимона, Аполлония, Ариана и Феотиха Александрийских (286-287).
-   - Сщмч. Николая пресвитера (1937).
-   - Св. Вассиана исп., архиеп. Тамбовского (1940).
-   - Свт. Илариона, митрополита Суздальского (1707).
-   - Свт. Венатия Фортуната, еп. Пуатье (VII) (Кельт. и Брит.).
-   - Прп. Хибальда, игумена Линкольнширского (VII) (Кельт. и Брит.).
-   - Свв. Фингара и Филы, брата и сестры в Корневиле пострадавших.
-   - Прп. Даниила, безмолвника Воронецкого (Рум.).
-   - 4 мчч.-стражей, обращенных св. Арианом (Греч.).
-   - Св. Фолсинуса, еп. Тервасского 855) (Нидерл.).
-   **Lesungen des Tages**
-   - Иоанна 20:11-18 (на утрене. Евангелие 8-e)
-   - Колоссянам 3:4-11 (недели 29-й)
-   - Луки 14:16-24 (недели 28-й)
-   [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=12&today=27&year=2026&dt=1&header=1&lives=1&trp=0&scripture=1)
-2. Sonntag, 3. Januar
+1. Sonntag, 3. Januar
    **08:00 Göttliche Liturgie**
    31. Sonntag nach Pfingsten
    Kirchenkalender
@@ -76,7 +52,7 @@ Gottesdienste
    - Евреям 11:9-10, 17-23, 32-40 (недели пред Рождеством Xристовым)
    - Матфея 1:1-25 (недели пред Рождеством Xристовым)
    [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=3&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
-3. Mittwoch, 6. Januar
+2. Mittwoch, 6. Januar
    **17:00 Ganznächtliche Vigil**
    Kirchenkalender
    Auf Russisch, wie im Gemeindekalender veröffentlicht.
@@ -103,8 +79,25 @@ Gottesdienste
    - Евреям 1:1-12 (на Божественной Литургии)
    - Луки 2:1-20 (на Божественной Литургии)
    [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=6&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
-4. Mittwoch, 6. JanuarFesttag
+3. Mittwoch, 6. JanuarFesttag
    **23:30 Horen und nächtliche Liturgie**
+   Geburt Christi
+   Kirchenkalender
+   Auf Russisch, wie im Gemeindekalender veröffentlicht.
+   Nach dem alten Stil: 25. Dezember
+   Седмица 32-я по Пятидесятнице. Глас шестый.
+   **Gedächtnis der Heiligen**
+   - Рождество Господа нашего Иисуса Христа.
+   - Поклонение свв. волхвов: Мельхиора, Гаспара и Валтасара.
+   - Прпмч. Ионы и с ним 50 монахов и мирян в Трифоно-Печенгском монастыре шведами убиенных (1590).
+   - Сщмч. Михаила пресвитера (1930).
+   **Lesungen des Tages**
+   - Матфея 1:18-25
+   - Галатам 4:4-7
+   - Матфея 2:1-12
+   [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=7&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
+4. Donnerstag, 7. JanuarFesttag
+   **09:00 Typika**
    Geburt Christi
    Kirchenkalender
    Auf Russisch, wie im Gemeindekalender veröffentlicht.
@@ -123,7 +116,7 @@ Gottesdienste
 
 Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgottesdienste und Änderungen finden Sie im Kalender.
 
-Nach dem Gemeindekalender. Quelle aktualisiert 27.12.2026, 06:23 (Vilniuser Zeit).
+Nach dem Gemeindekalender. Quelle aktualisiert 27.12.2026, 11:22 (Vilniuser Zeit).
 
 ## Kirchenkalender
 
