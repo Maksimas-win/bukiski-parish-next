@@ -127,7 +127,7 @@ Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgo
    - Матфея 2:1-12
    [Quelle des Kalenders](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=7&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
 5. Sonntag, 10. Januar
-   **08:00 Göttliche Liturgie**
+   **08:00 Hierarchische Göttliche Liturgie — Metropolit Innokentij von Vilnius und Litauen**
    32. Sonntag nach Pfingsten
    Kirchenkalender
    Auf Russisch, wie im Gemeindekalender veröffentlicht.
@@ -2177,7 +2177,7 @@ Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgo
 
 [Orthodoxer Kalender 2027Tageslesungen und Feste als Buch zum Durchblättern (auf Russisch).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Nach dem Gemeindekalender. Quelle aktualisiert 26.12.2026, 18:21 (Vilniuser Zeit).
+Nach dem Gemeindekalender. Quelle aktualisiert 27.12.2026, 06:23 (Vilniuser Zeit).
 
 [Gemeindekalender](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=de) [Gottesdienstplan herunterladen (.ics)](https://bukiski-hram.net/assets/schedule-de.ics) [Gemeinde anrufen +370 636 93506](tel:+37063693506)
 

@@ -123,11 +123,11 @@ Gottesdienste
 
 Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgottesdienste und Änderungen finden Sie im Kalender.
 
-Nach dem Gemeindekalender. Quelle aktualisiert 26.12.2026, 18:21 (Vilniuser Zeit).
+Nach dem Gemeindekalender. Quelle aktualisiert 27.12.2026, 06:23 (Vilniuser Zeit).
 
 ## Kirchenkalender
 
-26 Dezember · 2026Samstag
+27 Dezember · 2026Sonntag
 
 ### Der Rhythmus des Kirchenjahres
 
@@ -137,11 +137,11 @@ Zum bevorstehenden Fest [15. Jh. · Quelle](https://commons.wikimedia.org/wiki/F
 
 In unserer Kirche
 
-Für dieses Datum sind keine Gottesdienste eingetragen.
+- **08:00**Göttliche Liturgie
 
 [Gottesdienste](https://bukiski-hram.net/de/schedule.html)
 
-[Interaktiven Kalender öffnen](https://sluzba.lt/?d=2026-12-26#today)
+[Interaktiven Kalender öffnen](https://sluzba.lt/?d=2026-12-27#today)
 
 Die Tagestexte und der interaktive Kalender sind auf Russisch.
 

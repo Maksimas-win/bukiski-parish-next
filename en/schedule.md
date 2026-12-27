@@ -127,7 +127,7 @@ Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for
    - Матфея 2:1-12
    [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=7&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
 5. Sunday, January 10
-   **08:00 Divine Liturgy**
+   **08:00 Hierarchical Divine Liturgy — Metropolitan Innokenty of Vilnius and Lithuania**
    32nd Sunday after Pentecost
    Church calendar
    Given in Russian, as published in the parish calendar.
@@ -2177,7 +2177,7 @@ Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for
 
 [Orthodox calendar 2027Daily readings and feasts in a book you can leaf through (in Russian).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-From the parish calendar. Source updated Dec 26, 2026, 6:21 PM (Vilnius time).
+From the parish calendar. Source updated Dec 27, 2026, 6:23 AM (Vilnius time).
 
 [Parish calendar](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=en) [Download schedule (.ics)](https://bukiski-hram.net/assets/schedule-en.ics) [Call the parish +370 636 93506](tel:+37063693506)
 

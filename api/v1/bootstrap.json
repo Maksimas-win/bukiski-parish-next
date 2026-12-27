@@ -78,7 +78,7 @@
     }
   },
   "schedule": {
-    "sourceUpdatedAt": "2026-12-26T16:21:59.538Z",
+    "sourceUpdatedAt": "2026-12-27T04:23:51.213Z",
     "maxAgeHours": 48,
     "stale": false,
     "items": [
@@ -224,12 +224,12 @@
         "start": "2027-01-10T06:00:00.000Z",
         "type": "service",
         "title": {
-          "ru": "Божественная литургия",
-          "lt": "Dieviškoji liturgija",
-          "en": "Divine Liturgy",
-          "pl": "Boska Liturgia",
-          "de": "Göttliche Liturgie",
-          "uk": "Божественна літургія"
+          "ru": "Архиерейская Божественная литургия — митрополит Виленский и Литовский Иннокентий",
+          "lt": "Dieviškoji liturgija, vadovaujama Vilniaus ir Lietuvos metropolito Inokentijaus",
+          "en": "Hierarchical Divine Liturgy — Metropolitan Innokenty of Vilnius and Lithuania",
+          "pl": "Biskupia Boska Liturgia — metropolita wileński i litewski Innocenty",
+          "de": "Hierarchische Göttliche Liturgie — Metropolit Innokentij von Vilnius und Litauen",
+          "uk": "Архієрейська Божественна літургія — митрополит Віленський і Литовський Інокентій"
         },
         "detailsUrl": {
           "ru": "https://bukiski-hram.net/ru/schedule.html",

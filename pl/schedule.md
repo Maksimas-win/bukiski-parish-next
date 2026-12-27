@@ -127,7 +127,7 @@ Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąt
    - Матфея 2:1-12
    [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=7&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
 5. niedziela, 10 stycznia
-   **08:00 Boska Liturgia**
+   **08:00 Biskupia Boska Liturgia — metropolita wileński i litewski Innocenty**
    32. niedziela po Pięćdziesiątnicy
    Kalendarz cerkiewny
    Podano po rosyjsku, tak jak w kalendarzu parafialnym.
@@ -2177,7 +2177,7 @@ Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąt
 
 [Kalendarz prawosławny 2027Czytania na każdy dzień i święta w książce, którą można kartkować (po rosyjsku).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Według kalendarza parafialnego. Źródło zaktualizowano 26 gru 2026, 18:21 (czas wileński).
+Według kalendarza parafialnego. Źródło zaktualizowano 27 gru 2026, 06:23 (czas wileński).
 
 [Kalendarz parafialny](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=pl) [Pobierz porządek nabożeństw (.ics)](https://bukiski-hram.net/assets/schedule-pl.ics) [Zadzwoń do parafii +370 636 93506](tel:+37063693506)
 

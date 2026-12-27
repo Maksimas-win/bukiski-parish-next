@@ -123,11 +123,11 @@ Services
 
 Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for feast-day services and changes.
 
-From the parish calendar. Source updated Dec 26, 2026, 6:21 PM (Vilnius time).
+From the parish calendar. Source updated Dec 27, 2026, 6:23 AM (Vilnius time).
 
 ## Church calendar
 
-26 December · 2026Saturday
+27 December · 2026Sunday
 
 ### The rhythm of the Church year
 
@@ -137,11 +137,11 @@ For the coming feast [15th c. · source](https://commons.wikimedia.org/wiki/File
 
 At our church
 
-No services are listed for this date.
+- **08:00**Divine Liturgy
 
 [Services](https://bukiski-hram.net/en/schedule.html)
 
-[Open the interactive calendar](https://sluzba.lt/?d=2026-12-26#today)
+[Open the interactive calendar](https://sluzba.lt/?d=2026-12-27#today)
 
 The daily calendar text and interactive calendar are in Russian.
 
