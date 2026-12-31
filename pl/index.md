@@ -116,11 +116,11 @@ Nabożeństwa
 
 Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąteczne i zmiany sprawdzaj w kalendarzu.
 
-Według kalendarza parafialnego. Źródło zaktualizowano 30 gru 2026, 23:22 (czas wileński).
+Według kalendarza parafialnego. Źródło zaktualizowano 31 gru 2026, 11:23 (czas wileński).
 
 ## Kalendarz cerkiewny
 
-30 grudnia · 2026środa
+31 grudnia · 2026czwartek
 
 ### Rytm roku cerkiewnego
 
@@ -134,7 +134,7 @@ Na ten dzień nie podano nabożeństw w harmonogramie.
 
 [Nabożeństwa](https://bukiski-hram.net/pl/schedule.html)
 
-[Otwórz kalendarz interaktywny](https://sluzba.lt/?d=2026-12-30#today)
+[Otwórz kalendarz interaktywny](https://sluzba.lt/?d=2026-12-31#today)
 
 Teksty dzienne i kalendarz interaktywny są w języku rosyjskim.
 

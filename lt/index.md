@@ -116,11 +116,11 @@ Pamaldos
 
 Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pamaldų laiką ir tvarkaraščio pakeitimus tikrinkite kalendoriuje.
 
-Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-30 23:22 (Vilniaus laiku).
+Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-31 11:23 (Vilniaus laiku).
 
 ## Bažnytinis kalendorius
 
-30 gruodžio · 2026trečiadienis
+31 gruodžio · 2026ketvirtadienis
 
 ### Bažnytinių metų ritmas
 
@@ -134,7 +134,7 @@ Mūsų cerkvėje
 
 [Pamaldos](https://bukiski-hram.net/lt/schedule.html)
 
-[Atverti interaktyvų kalendorių](https://sluzba.lt/?d=2026-12-30#today)
+[Atverti interaktyvų kalendorių](https://sluzba.lt/?d=2026-12-31#today)
 
 Kalendoriaus tekstai ir interaktyvus kalendorius – rusų kalba.
 
