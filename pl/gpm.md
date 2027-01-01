@@ -13,9 +13,11 @@ Wybierz swój scenariusz Oblicz kwotę
 
 Dział informacyjny parafii · Nie jest usługą VMI · Wniosek składa się wyłącznie w EDS
 
-Składanie wniosków jeszcze się nie rozpoczęło
+Trwa przyjmowanie wniosków
 
-Wnioski FR0512 za dochody z 2026 r. są przyjmowane od 1 stycznia 2027 do 3 maja 2027. To dobry moment, aby zrozumieć zasady, przygotować dane i zapisać ściągawkę.
+Wniosek za dochody z 2026 r. składa się w EDS do 3 maja 2027 włącznie. Przygotuj się według instrukcji poniżej i złóż wniosek w oficjalnym systemie.
+
+[Otwórz EDS (oficjalny system VMI)](https://deklaravimas.vmi.lt/)
 
 Przed złożeniem sprawdź odbiorcę w EDS po kodzie 301004570: prawo wspólnot religijnych do tego wsparcia wraca od 2027 r., a obecność parafii na liście odbiorców potwierdza wyłącznie system VMI.
 

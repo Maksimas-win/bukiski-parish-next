@@ -17,7 +17,7 @@ Find out how to direct part of your income tax to parish life.
 
 [See how to help](https://bukiski-hram.net/en/gpm.html)
 
-Filing has not opened yet
+Applications are being accepted
 
 Services
 
@@ -116,17 +116,27 @@ Services
 
 Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for feast-day services and changes.
 
-From the parish calendar. Source updated Dec 31, 2026, 11:21 PM (Vilnius time).
+From the parish calendar. Source updated Jan 1, 2027, 5:26 AM (Vilnius time).
 
 ## Church calendar
 
-31 December · 2026Thursday
+1 January · 2027Friday
 
-### The rhythm of the Church year
+Old style: 19 дек.
 
-Readings from the 2027 working edition begin on 1 January. Find the current day in the interactive calendar.
+Commemoration of the day
+
+### Мч. Вонифатия Тарсийского. Прп. Илии Муромца.
+
+Fast
 
 For the coming feast [15th c. · source](https://commons.wikimedia.org/wiki/File:Nativity_%2815th_c.,_Annunciation_Cathedral_in_Moscow%29.jpg)
+
+Selected calendar readings
+
+Лит. –
+
+Иак., 52 зач., II, 1–13 · Мк., 41 зач., IX, 33–41
 
 At our church
 
@@ -134,9 +144,11 @@ No services are listed for this date.
 
 [Services](https://bukiski-hram.net/en/schedule.html)
 
-[Open the interactive calendar](https://sluzba.lt/?d=2026-12-31#today)
+[Open the interactive calendar](https://sluzba.lt/?d=2027-01-01#today)
 
 The daily calendar text and interactive calendar are in Russian.
+
+Working edition for 2027; most of the year uses the corresponding 2021 calendar. Full collation is not yet complete. [About this edition](https://bukiski-hram.org/ru/calendar-2027.html#d2027-01-01)
 
 Church calendar
 

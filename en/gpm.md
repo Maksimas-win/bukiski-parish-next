@@ -13,9 +13,11 @@ Choose your starting point Calculate the amount
 
 Parish information section · Not a VMI service · Applications are filed only in EDS
 
-Filing has not opened yet
+Applications are being accepted
 
-FR0512 applications for 2026 income are accepted from January 1, 2027 to May 3, 2027. This is the time to understand the process, prepare your details and save the checklist.
+The application for 2026 income is filed in EDS by May 3, 2027 inclusive. Prepare with the guide below and file in the official system.
+
+[Open EDS (official VMI system)](https://deklaravimas.vmi.lt/)
 
 Before filing, check the recipient in EDS by code 301004570: religious communities regain the right to this support from 2027, and the parish’s presence in the recipient list is confirmed only in the VMI system.
 

@@ -13,9 +13,11 @@ Einstieg wählen Betrag berechnen
 
 Informationsbereich der Gemeinde · Kein VMI-Dienst · Der Antrag wird nur in EDS gestellt
 
-Die Antragstellung ist noch nicht eröffnet
+Anträge werden angenommen
 
-FR0512-Anträge für Einkünfte des Jahres 2026 werden vom 1. Januar 2027 bis 3. Mai 2027 angenommen. Jetzt ist die richtige Zeit, das Verfahren zu verstehen, Daten vorzubereiten und die Checkliste zu speichern.
+Der Antrag für Einkünfte des Jahres 2026 wird bis einschließlich 3. Mai 2027 in EDS gestellt. Bereiten Sie sich mit der Anleitung unten vor und stellen Sie den Antrag im offiziellen System.
+
+[EDS öffnen (offizielles VMI-System)](https://deklaravimas.vmi.lt/)
 
 Prüfen Sie vor dem Antrag den Empfänger in EDS anhand der Kennnummer 301004570: Religiöse Gemeinschaften erhalten das Recht auf diese Unterstützung ab 2027 zurück, und ob die Gemeinde in der Empfängerliste steht, bestätigt nur das VMI-System.
 

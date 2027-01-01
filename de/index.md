@@ -17,7 +17,7 @@ Erfahren Sie, wie ein Teil Ihrer Einkommensteuer dem Gemeindeleben zugutekommt.
 
 [So können Sie helfen](https://bukiski-hram.net/de/gpm.html)
 
-Die Antragstellung ist noch nicht eröffnet
+Anträge werden angenommen
 
 Gottesdienste
 
@@ -116,17 +116,27 @@ Gottesdienste
 
 Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgottesdienste und Änderungen finden Sie im Kalender.
 
-Nach dem Gemeindekalender. Quelle aktualisiert 31.12.2026, 23:21 (Vilniuser Zeit).
+Nach dem Gemeindekalender. Quelle aktualisiert 01.01.2027, 05:26 (Vilniuser Zeit).
 
 ## Kirchenkalender
 
-31 Dezember · 2026Donnerstag
+1 Januar · 2027Freitag
 
-### Der Rhythmus des Kirchenjahres
+Nach altem Stil: 19 дек.
 
-Die Lesungen der Arbeitsausgabe für 2027 beginnen am 1. Januar. Den aktuellen Tag finden Sie im interaktiven Kalender.
+Gedenken des Tages
+
+### Мч. Вонифатия Тарсийского. Прп. Илии Муромца.
+
+Fasten
 
 Zum bevorstehenden Fest [15. Jh. · Quelle](https://commons.wikimedia.org/wiki/File:Nativity_%2815th_c.,_Annunciation_Cathedral_in_Moscow%29.jpg)
+
+Ausgewählte Kalenderlesungen
+
+Лит. –
+
+Иак., 52 зач., II, 1–13 · Мк., 41 зач., IX, 33–41
 
 In unserer Kirche
 
@@ -134,9 +144,11 @@ Für dieses Datum sind keine Gottesdienste eingetragen.
 
 [Gottesdienste](https://bukiski-hram.net/de/schedule.html)
 
-[Interaktiven Kalender öffnen](https://sluzba.lt/?d=2026-12-31#today)
+[Interaktiven Kalender öffnen](https://sluzba.lt/?d=2027-01-01#today)
 
 Die Tagestexte und der interaktive Kalender sind auf Russisch.
+
+Arbeitsausgabe für 2027; für den Großteil des Jahres wurde der entsprechende Kalender von 2021 verwendet. Ein vollständiger Abgleich steht noch aus. [Zur Ausgabe](https://bukiski-hram.org/ru/calendar-2027.html#d2027-01-01)
 
 Kirchenkalender
 

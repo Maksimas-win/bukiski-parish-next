@@ -17,7 +17,7 @@ Dowiedz się, jak przekazać część podatku dochodowego na życie parafii.
 
 [Zobacz, jak pomóc](https://bukiski-hram.net/pl/gpm.html)
 
-Składanie wniosków jeszcze się nie rozpoczęło
+Trwa przyjmowanie wniosków
 
 Nabożeństwa
 
@@ -116,17 +116,27 @@ Nabożeństwa
 
 Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąteczne i zmiany sprawdzaj w kalendarzu.
 
-Według kalendarza parafialnego. Źródło zaktualizowano 31 gru 2026, 23:21 (czas wileński).
+Według kalendarza parafialnego. Źródło zaktualizowano 1 sty 2027, 05:26 (czas wileński).
 
 ## Kalendarz cerkiewny
 
-31 grudnia · 2026czwartek
+1 stycznia · 2027piątek
 
-### Rytm roku cerkiewnego
+Według starego stylu: 19 дек.
 
-Czytania z roboczego wydania na 2027 rok są dostępne od 1 stycznia. Bieżący dzień znajdziesz w kalendarzu interaktywnym.
+Wspomnienie dnia
+
+### Мч. Вонифатия Тарсийского. Прп. Илии Муромца.
+
+Post
 
 Na nadchodzące święto [XV w. · źródło](https://commons.wikimedia.org/wiki/File:Nativity_%2815th_c.,_Annunciation_Cathedral_in_Moscow%29.jpg)
+
+Wybrane czytania z kalendarza
+
+Лит. –
+
+Иак., 52 зач., II, 1–13 · Мк., 41 зач., IX, 33–41
 
 W naszej cerkwi
 
@@ -134,9 +144,11 @@ Na ten dzień nie podano nabożeństw w harmonogramie.
 
 [Nabożeństwa](https://bukiski-hram.net/pl/schedule.html)
 
-[Otwórz kalendarz interaktywny](https://sluzba.lt/?d=2026-12-31#today)
+[Otwórz kalendarz interaktywny](https://sluzba.lt/?d=2027-01-01#today)
 
 Teksty dzienne i kalendarz interaktywny są w języku rosyjskim.
+
+Wydanie robocze na 2027 rok; dla większej części roku wykorzystano analogię kalendarza z 2021 roku. Pełne porównanie nie zostało zakończone. [O wydaniu](https://bukiski-hram.org/ru/calendar-2027.html#d2027-01-01)
 
 Kalendarz cerkiewny
 

@@ -13,9 +13,11 @@ Pasirinkti savo scenarijų Apskaičiuoti sumą
 
 Parapijos informacinis skyrius · Ne VMI paslauga · Prašymas teikiamas tik EDS
 
-Prašymų priėmimas dar neprasidėjo
+Priimami prašymai
 
-FR0512 prašymai už 2026 m. pajamas priimami nuo 2027 m. sausio 1 d. iki 2027 m. gegužės 3 d. Dabar tinkamas metas susipažinti, pasiruošti duomenis ir išsisaugoti atmintinę.
+Prašymas už 2026 m. pajamas teikiamas EDS iki 2027 m. gegužės 3 d. imtinai. Pasiruoškite pagal instrukciją žemiau ir pateikite prašymą oficialioje sistemoje.
+
+[Atverti EDS (oficiali VMI sistema)](https://deklaravimas.vmi.lt/)
 
 Prieš teikdami patikrinkite gavėją EDS pagal kodą 301004570: religinių bendruomenių teisė gauti šią paramą grąžinama nuo 2027 m., o parapijos buvimas gavėjų sąraše patvirtinamas tik VMI sistemoje.
 

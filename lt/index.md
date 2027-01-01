@@ -17,7 +17,7 @@ Sužinokite, kaip skirti dalį pajamų mokesčio parapijos gyvenimui.
 
 [Sužinoti, kaip padėti](https://bukiski-hram.net/lt/gpm.html)
 
-Prašymų priėmimas dar neprasidėjo
+Priimami prašymai
 
 Pamaldos
 
@@ -116,17 +116,27 @@ Pamaldos
 
 Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pamaldų laiką ir tvarkaraščio pakeitimus tikrinkite kalendoriuje.
 
-Pagal parapijos kalendorių. Šaltinis atnaujintas 2026-12-31 23:21 (Vilniaus laiku).
+Pagal parapijos kalendorių. Šaltinis atnaujintas 2027-01-01 05:26 (Vilniaus laiku).
 
 ## Bažnytinis kalendorius
 
-31 gruodžio · 2026ketvirtadienis
+1 sausio · 2027penktadienis
 
-### Bažnytinių metų ritmas
+Pagal senąjį stilių: 19 дек.
 
-2027 m. darbinio leidimo skaitiniai prieinami nuo sausio 1 d. Šios dienos informaciją rasite interaktyviame kalendoriuje.
+Dienos minėjimas
+
+### Мч. Вонифатия Тарсийского. Прп. Илии Муромца.
+
+Pasninkas
 
 Artėjančiai šventei [XV a. · šaltinis](https://commons.wikimedia.org/wiki/File:Nativity_%2815th_c.,_Annunciation_Cathedral_in_Moscow%29.jpg)
+
+Atrinkti kalendoriaus skaitiniai
+
+Лит. –
+
+Иак., 52 зач., II, 1–13 · Мк., 41 зач., IX, 33–41
 
 Mūsų cerkvėje
 
@@ -134,9 +144,11 @@ Mūsų cerkvėje
 
 [Pamaldos](https://bukiski-hram.net/lt/schedule.html)
 
-[Atverti interaktyvų kalendorių](https://sluzba.lt/?d=2026-12-31#today)
+[Atverti interaktyvų kalendorių](https://sluzba.lt/?d=2027-01-01#today)
 
 Kalendoriaus tekstai ir interaktyvus kalendorius – rusų kalba.
+
+2027 m. darbinis leidimas; didžiajai metų daliai naudotas 2021 m. kalendorinis analogas. Išsamus sutikrinimas dar nebaigtas. [Apie leidimą](https://bukiski-hram.org/ru/calendar-2027.html#d2027-01-01)
 
 Bažnytinis kalendorius
 
