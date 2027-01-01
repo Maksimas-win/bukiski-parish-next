@@ -124,7 +124,37 @@ Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pam
    - Галатам 1:11-19 (недели по Рождестве Xристовом)
    - Матфея 2:13-23 (недели по Рождестве Xристовом)
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=10&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
-6. sausio 17 d., sekmadienis
+6. sausio 14 d., ketvirtadienis
+   **08:00 Dieviškoji liturgija**
+   Bažnytinis kalendorius
+   Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
+   Pagal senąjį kalendorių: sausio 1 d.
+   Седмица 33-я по Пятидесятнице. Глас седьмый.
+   **Šventųjų minėjimas**
+   - Обрезание Господне.
+   - Свт. Василия Великого, архиеп. Кесарии Каппадокийской (379).
+   - Прмч. Иеремии (1918).
+   - Новосвщмч. Платона, еп. Ревельского и иже с ним: пресвитеров Михаила (Блейве) и Николая (Бежаницкого) (1919).
+   - Cщмчч. Александра, архиеп. Самарского, и с ним Иоанна, Александра, Иоанна, Александра, Трофима, Вячеслава, Василия и Иакова пресвитеров (1938).
+   - Свт. Афанасия Полтавского, чудотворца (1801).
+   - Мч. Василия Анкирского (ок. 362).
+   - Св. Емилии, матери свт. Василия Великого (IV).
+   - Свт. Григория, еп. Назианзинского, отца свт. Григория Богослова.
+   - Мч. Феодота.
+   - Прп. Феодосия Тригнийского, игумена.
+   - Свт. Фульгенция, еп. Руснийского (Сев.Афр.).
+   - Новомч. Петра Пелопонесского (Греч.).
+   - Св. Егенда, еп. Кондатинсково в горах Юра (510).
+   - Св. Клара Венского (660) (Галл.).
+   - Св. Фансии Килинской (520) (Кельт. и Брит.).
+   **Dienos skaitiniai**
+   - Иоанна 10:9-16 (на утрене)
+   - Колоссянам 2:8-12 (Обрезанию)
+   - Луки 2:20-21, 40-52 (Обрезанию)
+   - Евреям 7:26-8:2 (святителю)
+   - Луки 6:17-23 (святителю)
+   [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=14&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
+7. sausio 17 d., sekmadienis
    **08:00 Dieviškoji liturgija**
    33-asis sekmadienis po Sekminių
    Bažnytinis kalendorius
@@ -157,7 +187,7 @@ Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pam
    - Римлянам 8:8-14 (апостолам)
    - Луки 10:1-15 (апостолам)
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=17&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
-7. sausio 19 d., antradienisŠventė
+8. sausio 19 d., antradienisŠventė
    **08:00 Dieviškoji liturgija**
    Viešpaties Krikštas. Dievo Apsireiškimas
    Bažnytinis kalendorius
@@ -178,7 +208,7 @@ Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pam
    - 1 Коринфянам 10:1-4 (на освящении воды)
    - Марка 1:9-11 (на освящении воды)
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=19&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
-8. sausio 24 d., sekmadienis
+9. sausio 24 d., sekmadienis
    **08:00 Dieviškoji liturgija**
    34-asis sekmadienis po Sekminių
    Bažnytinis kalendorius
@@ -208,38 +238,38 @@ Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pam
    - 2 Коринфянам 4:6-15 (преподобному)
    - Матфея 11:27-30 (преподобному)
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=24&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
-9. sausio 31 d., sekmadienis
-   **08:00 Dieviškoji liturgija**
-   35-asis sekmadienis po Sekminių
-   Bažnytinis kalendorius
-   Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
-   Pagal senąjį kalendorių: sausio 18 d.
-   Неделя 35-я по Пятидесятнице. Глас вторый.
-   **Šventųjų minėjimas**
-   - Свтт. Афанасия (373) и Кирилла (444), архиепископов Александрийских.
-   - Прпп. схимонаха Кирилла и схимонахини Марии (ок. 1337), родителей прп. Сергия Радонежского.
-   - Сщмч. Михаила пресвитера (1919).
-   - Сщмч. Евгения пресвитера (1930).
-   - Сщмчч. Владимира, Николая, Сергия, Александра пресвитеров (1938).
-   - Прп. Афанасия Сянжемского, Вологодского (ок. 1550).
-   - Прп. Афанасия Новолоцкого (XVI-XVII).
-   - Прп. Маркиана Кирского (ок. 388).
-   - Мч. Ксении.
-   - Свят. Максима, архиепископа Сербии, (Серб.).
-   - Прп. Сильвана Палестинского, монаха.
-   - Св. Леобарда из Мармутье (Галл.).
-   - Мц. Феодулы и с ней Гелладия, Бофия, Евагра и Макария Аназарбусского в Киликии (304).
-   - Преп. Эфрема Малого, философа (1101) (Груз.).
-   - Преп. Алексия (Шушания) иеромонаха Теклатского (1923) (Груз.).
-   - Св. Иоакима, патр.Турновского (1235).
-   - Св. Нинида Инисмаксентского (VI) (Кельт. и Брит.).
-   **Dienos skaitiniai**
-   - Марка 16:1-8 (на утрене. Евангелие 2-e)
-   - Колоссянам 3:12-16
-   - Луки 18:18-27
-   - Евреям 13:7-16 (святителям)
-   - Матфея 5:14-19 (святителям)
-   [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=31&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
+10. sausio 31 d., sekmadienis
+    **08:00 Dieviškoji liturgija**
+    35-asis sekmadienis po Sekminių
+    Bažnytinis kalendorius
+    Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
+    Pagal senąjį kalendorių: sausio 18 d.
+    Неделя 35-я по Пятидесятнице. Глас вторый.
+    **Šventųjų minėjimas**
+    - Свтт. Афанасия (373) и Кирилла (444), архиепископов Александрийских.
+    - Прпп. схимонаха Кирилла и схимонахини Марии (ок. 1337), родителей прп. Сергия Радонежского.
+    - Сщмч. Михаила пресвитера (1919).
+    - Сщмч. Евгения пресвитера (1930).
+    - Сщмчч. Владимира, Николая, Сергия, Александра пресвитеров (1938).
+    - Прп. Афанасия Сянжемского, Вологодского (ок. 1550).
+    - Прп. Афанасия Новолоцкого (XVI-XVII).
+    - Прп. Маркиана Кирского (ок. 388).
+    - Мч. Ксении.
+    - Свят. Максима, архиепископа Сербии, (Серб.).
+    - Прп. Сильвана Палестинского, монаха.
+    - Св. Леобарда из Мармутье (Галл.).
+    - Мц. Феодулы и с ней Гелладия, Бофия, Евагра и Макария Аназарбусского в Киликии (304).
+    - Преп. Эфрема Малого, философа (1101) (Груз.).
+    - Преп. Алексия (Шушания) иеромонаха Теклатского (1923) (Груз.).
+    - Св. Иоакима, патр.Турновского (1235).
+    - Св. Нинида Инисмаксентского (VI) (Кельт. и Брит.).
+    **Dienos skaitiniai**
+    - Марка 16:1-8 (на утрене. Евангелие 2-e)
+    - Колоссянам 3:12-16
+    - Луки 18:18-27
+    - Евреям 13:7-16 (святителям)
+    - Матфея 5:14-19 (святителям)
+    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=31&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 ## 2027 m. vasaris
 
@@ -2150,7 +2180,7 @@ Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pam
 
 [Stačiatikių kalendorius 2027Dienos skaitiniai ir šventės – knyga, kurią galima vartyti (rusų kalba).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Pagal parapijos kalendorių. Šaltinis atnaujintas 2027-01-01 17:22 (Vilniaus laiku).
+Pagal parapijos kalendorių. Šaltinis atnaujintas 2027-01-01 23:22 (Vilniaus laiku).
 
 [Parapijos kalendorius](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=lt) [Atsisiųsti tvarkaraštį (.ics)](https://bukiski-hram.net/assets/schedule-lt.ics) [Skambinti parapijai +370 636 93506](tel:+37063693506)
 

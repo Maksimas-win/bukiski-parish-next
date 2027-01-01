@@ -124,7 +124,37 @@ Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąt
    - Галатам 1:11-19 (недели по Рождестве Xристовом)
    - Матфея 2:13-23 (недели по Рождестве Xристовом)
    [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=10&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
-6. niedziela, 17 stycznia
+6. czwartek, 14 stycznia
+   **08:00 Boska Liturgia**
+   Kalendarz cerkiewny
+   Podano po rosyjsku, tak jak w kalendarzu parafialnym.
+   Według starego stylu: 1 stycznia
+   Седмица 33-я по Пятидесятнице. Глас седьмый.
+   **Wspomnienie świętych**
+   - Обрезание Господне.
+   - Свт. Василия Великого, архиеп. Кесарии Каппадокийской (379).
+   - Прмч. Иеремии (1918).
+   - Новосвщмч. Платона, еп. Ревельского и иже с ним: пресвитеров Михаила (Блейве) и Николая (Бежаницкого) (1919).
+   - Cщмчч. Александра, архиеп. Самарского, и с ним Иоанна, Александра, Иоанна, Александра, Трофима, Вячеслава, Василия и Иакова пресвитеров (1938).
+   - Свт. Афанасия Полтавского, чудотворца (1801).
+   - Мч. Василия Анкирского (ок. 362).
+   - Св. Емилии, матери свт. Василия Великого (IV).
+   - Свт. Григория, еп. Назианзинского, отца свт. Григория Богослова.
+   - Мч. Феодота.
+   - Прп. Феодосия Тригнийского, игумена.
+   - Свт. Фульгенция, еп. Руснийского (Сев.Афр.).
+   - Новомч. Петра Пелопонесского (Греч.).
+   - Св. Егенда, еп. Кондатинсково в горах Юра (510).
+   - Св. Клара Венского (660) (Галл.).
+   - Св. Фансии Килинской (520) (Кельт. и Брит.).
+   **Czytania dnia**
+   - Иоанна 10:9-16 (на утрене)
+   - Колоссянам 2:8-12 (Обрезанию)
+   - Луки 2:20-21, 40-52 (Обрезанию)
+   - Евреям 7:26-8:2 (святителю)
+   - Луки 6:17-23 (святителю)
+   [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=14&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
+7. niedziela, 17 stycznia
    **08:00 Boska Liturgia**
    33. niedziela po Pięćdziesiątnicy
    Kalendarz cerkiewny
@@ -157,7 +187,7 @@ Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąt
    - Римлянам 8:8-14 (апостолам)
    - Луки 10:1-15 (апостолам)
    [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=17&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
-7. wtorek, 19 styczniaŚwięto
+8. wtorek, 19 styczniaŚwięto
    **08:00 Boska Liturgia**
    Chrzest Pański. Objawienie Pańskie
    Kalendarz cerkiewny
@@ -178,7 +208,7 @@ Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąt
    - 1 Коринфянам 10:1-4 (на освящении воды)
    - Марка 1:9-11 (на освящении воды)
    [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=19&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
-8. niedziela, 24 stycznia
+9. niedziela, 24 stycznia
    **08:00 Boska Liturgia**
    34. niedziela po Pięćdziesiątnicy
    Kalendarz cerkiewny
@@ -208,38 +238,38 @@ Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąt
    - 2 Коринфянам 4:6-15 (преподобному)
    - Матфея 11:27-30 (преподобному)
    [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=24&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
-9. niedziela, 31 stycznia
-   **08:00 Boska Liturgia**
-   35. niedziela po Pięćdziesiątnicy
-   Kalendarz cerkiewny
-   Podano po rosyjsku, tak jak w kalendarzu parafialnym.
-   Według starego stylu: 18 stycznia
-   Неделя 35-я по Пятидесятнице. Глас вторый.
-   **Wspomnienie świętych**
-   - Свтт. Афанасия (373) и Кирилла (444), архиепископов Александрийских.
-   - Прпп. схимонаха Кирилла и схимонахини Марии (ок. 1337), родителей прп. Сергия Радонежского.
-   - Сщмч. Михаила пресвитера (1919).
-   - Сщмч. Евгения пресвитера (1930).
-   - Сщмчч. Владимира, Николая, Сергия, Александра пресвитеров (1938).
-   - Прп. Афанасия Сянжемского, Вологодского (ок. 1550).
-   - Прп. Афанасия Новолоцкого (XVI-XVII).
-   - Прп. Маркиана Кирского (ок. 388).
-   - Мч. Ксении.
-   - Свят. Максима, архиепископа Сербии, (Серб.).
-   - Прп. Сильвана Палестинского, монаха.
-   - Св. Леобарда из Мармутье (Галл.).
-   - Мц. Феодулы и с ней Гелладия, Бофия, Евагра и Макария Аназарбусского в Киликии (304).
-   - Преп. Эфрема Малого, философа (1101) (Груз.).
-   - Преп. Алексия (Шушания) иеромонаха Теклатского (1923) (Груз.).
-   - Св. Иоакима, патр.Турновского (1235).
-   - Св. Нинида Инисмаксентского (VI) (Кельт. и Брит.).
-   **Czytania dnia**
-   - Марка 16:1-8 (на утрене. Евангелие 2-e)
-   - Колоссянам 3:12-16
-   - Луки 18:18-27
-   - Евреям 13:7-16 (святителям)
-   - Матфея 5:14-19 (святителям)
-   [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=31&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
+10. niedziela, 31 stycznia
+    **08:00 Boska Liturgia**
+    35. niedziela po Pięćdziesiątnicy
+    Kalendarz cerkiewny
+    Podano po rosyjsku, tak jak w kalendarzu parafialnym.
+    Według starego stylu: 18 stycznia
+    Неделя 35-я по Пятидесятнице. Глас вторый.
+    **Wspomnienie świętych**
+    - Свтт. Афанасия (373) и Кирилла (444), архиепископов Александрийских.
+    - Прпп. схимонаха Кирилла и схимонахини Марии (ок. 1337), родителей прп. Сергия Радонежского.
+    - Сщмч. Михаила пресвитера (1919).
+    - Сщмч. Евгения пресвитера (1930).
+    - Сщмчч. Владимира, Николая, Сергия, Александра пресвитеров (1938).
+    - Прп. Афанасия Сянжемского, Вологодского (ок. 1550).
+    - Прп. Афанасия Новолоцкого (XVI-XVII).
+    - Прп. Маркиана Кирского (ок. 388).
+    - Мч. Ксении.
+    - Свят. Максима, архиепископа Сербии, (Серб.).
+    - Прп. Сильвана Палестинского, монаха.
+    - Св. Леобарда из Мармутье (Галл.).
+    - Мц. Феодулы и с ней Гелладия, Бофия, Евагра и Макария Аназарбусского в Киликии (304).
+    - Преп. Эфрема Малого, философа (1101) (Груз.).
+    - Преп. Алексия (Шушания) иеромонаха Теклатского (1923) (Груз.).
+    - Св. Иоакима, патр.Турновского (1235).
+    - Св. Нинида Инисмаксентского (VI) (Кельт. и Брит.).
+    **Czytania dnia**
+    - Марка 16:1-8 (на утрене. Евангелие 2-e)
+    - Колоссянам 3:12-16
+    - Луки 18:18-27
+    - Евреям 13:7-16 (святителям)
+    - Матфея 5:14-19 (святителям)
+    [Źródło kalendarza](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=31&year=2027&dt=1&header=1&lives=1&trp=0&scripture=1)
 
 ## Luty 2027
 
@@ -2150,7 +2180,7 @@ Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąt
 
 [Kalendarz prawosławny 2027Czytania na każdy dzień i święta w książce, którą można kartkować (po rosyjsku).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Według kalendarza parafialnego. Źródło zaktualizowano 1 sty 2027, 17:22 (czas wileński).
+Według kalendarza parafialnego. Źródło zaktualizowano 1 sty 2027, 23:22 (czas wileński).
 
 [Kalendarz parafialny](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=pl) [Pobierz porządek nabożeństw (.ics)](https://bukiski-hram.net/assets/schedule-pl.ics) [Zadzwoń do parafii +370 636 93506](tel:+37063693506)
 

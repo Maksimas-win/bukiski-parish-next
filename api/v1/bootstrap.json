@@ -78,7 +78,7 @@
     }
   },
   "schedule": {
-    "sourceUpdatedAt": "2027-01-01T15:22:16.271Z",
+    "sourceUpdatedAt": "2027-01-01T21:22:12.679Z",
     "maxAgeHours": 48,
     "stale": false,
     "items": [
@@ -217,6 +217,27 @@
           "pl": "32. niedziela po Pięćdziesiątnicy",
           "de": "32. Sonntag nach Pfingsten",
           "uk": "Неділя 32-га по П’ятидесятниці"
+        }
+      },
+      {
+        "id": "svc-3b548f4468a81698300a",
+        "start": "2027-01-14T06:00:00.000Z",
+        "type": "service",
+        "title": {
+          "ru": "Божественная литургия",
+          "lt": "Dieviškoji liturgija",
+          "en": "Divine Liturgy",
+          "pl": "Boska Liturgia",
+          "de": "Göttliche Liturgie",
+          "uk": "Божественна літургія"
+        },
+        "detailsUrl": {
+          "ru": "https://bukiski-hram.net/ru/schedule.html",
+          "lt": "https://bukiski-hram.net/lt/schedule.html",
+          "en": "https://bukiski-hram.net/en/schedule.html",
+          "pl": "https://bukiski-hram.net/pl/schedule.html",
+          "de": "https://bukiski-hram.net/de/schedule.html",
+          "uk": "https://bukiski-hram.net/uk/schedule.html"
         }
       },
       {
@@ -391,35 +412,6 @@
           "pl": "37. niedziela po Pięćdziesiątnicy",
           "de": "37. Sonntag nach Pfingsten",
           "uk": "Неділя 37-ма по П’ятидесятниці"
-        }
-      },
-      {
-        "id": "svc-98ceb2c5b6ba8ce04c22",
-        "start": "2027-02-15T06:00:00.000Z",
-        "type": "service",
-        "title": {
-          "ru": "Божественная литургия",
-          "lt": "Dieviškoji liturgija",
-          "en": "Divine Liturgy",
-          "pl": "Boska Liturgia",
-          "de": "Göttliche Liturgie",
-          "uk": "Божественна літургія"
-        },
-        "detailsUrl": {
-          "ru": "https://bukiski-hram.net/ru/schedule.html",
-          "lt": "https://bukiski-hram.net/lt/schedule.html",
-          "en": "https://bukiski-hram.net/en/schedule.html",
-          "pl": "https://bukiski-hram.net/pl/schedule.html",
-          "de": "https://bukiski-hram.net/de/schedule.html",
-          "uk": "https://bukiski-hram.net/uk/schedule.html"
-        },
-        "summary": {
-          "ru": "Сретение Господне",
-          "lt": "Viešpaties Paaukojimas",
-          "en": "Meeting of the Lord",
-          "pl": "Spotkanie Pańskie",
-          "de": "Begegnung des Herrn",
-          "uk": "Стрітення Господнє"
         }
       }
     ]
