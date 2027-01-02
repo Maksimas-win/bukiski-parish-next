@@ -29,7 +29,7 @@
       "label": "The filing period has ended",
       "text": "The deadline for initial applications for {taxYear} income passed on {deadline}. Check the VMI website for the rules on correcting an application you already filed and for the next campaign dates — they are not announced here without verification."
     },
-    "verify": "Before filing, check the recipient in EDS by code {code}: religious communities regain the right to this support from {filingYear}, and the parish’s presence in the recipient list is confirmed only in the VMI system."
+    "verify": "According to the parish administrator, eligibility to receive support has been confirmed through documentation and a check in Mano VMI. Before submitting, match recipient code {code} and the full name in EDS. This is information from the parish, not confirmation of a particular EDS application."
   },
   "facts": [
     [
@@ -42,7 +42,7 @@
     ],
     [
       "Form",
-      "FR0512 in EDS"
+      "{formLabel} in EDS"
     ],
     [
       "Can be allocated",
@@ -181,7 +181,7 @@
         ]
       },
       {
-        "title": "Find form FR0512",
+        "title": "Find form {formLabel}",
         "action": "In the menu choose form completion and find the application for allocating support. The form opens in the electronic wizard.",
         "where": "The main EDS menu after signing in.",
         "eds": [
@@ -221,7 +221,7 @@
       },
       {
         "title": "Set the share and period",
-        "action": "Enter a share of up to 1.2% (less if part goes to other recipients in the same category). Set the tax period: for the {filingYear} campaign the first year is {taxYear}. You can allocate up to {lastTaxYear} inclusive at once, so you do not need to file every year.",
+        "action": "Enter a share of up to 1.2% (less if part goes to other recipients in the same category). Set the tax period: for the {filingYear} campaign the first year is {taxYear}. You can allocate up to {lastTaxYear} inclusive at once, so you do not need to file every year. Enter all chosen recipients and their shares in a single application. The combined limit for recipients in this category is 1.2%.",
         "where": "The share and period fields in the same application.",
         "eds": [
           [
@@ -300,7 +300,7 @@
     "nameLabel": "Recipient name",
     "copyCode": "Copy the code",
     "edsHint": "In EDS enter the code in the field Paramos gavėjo identifikacinis numeris (kodas) and check the name.",
-    "verify": "Before submitting, check that the recipient with this code is available in EDS for the {filingYear} campaign. If it is not on the list, write to the parish — we will work it out together.",
+    "verify": "Match the recipient code and full name in the application. If a search error occurs, check the details with the parish or VMI.",
     "search": "Recipient search on the VMI website"
   },
   "help": {
@@ -402,7 +402,7 @@
       },
       {
         "q": "Can I choose several recipients?",
-        "a": "Yes. Shares for recipients in this category must total no more than 1.2%. Separately and in addition you can allocate up to 0.6% to political organisations and up to 0.6% to trade unions. An amount below €3 to one recipient for a year is not transferred.",
+        "a": "Yes. Shares for recipients in this category must total no more than 1.2%. Separately and in addition you can allocate up to 0.6% to political organisations and up to 0.6% to trade unions. An amount below €3 to one recipient for a year is not transferred. Enter all chosen recipients and their shares in a single application.",
         "link": "steps"
       },
       {
@@ -454,9 +454,13 @@
       "gpm311": "VMI: FR0512 and the annual GPM311 return",
       "correction": "VMI: filing and correcting FR0512 (2026 explanation, PDF)",
       "recipients": "VMI: support recipient data",
-      "law": "Law on Charity and Sponsorship (TAR, editions)"
+      "law": "Law on Charity and Sponsorship (TAR, editions)",
+      "catalogue": "EDS form catalogue: FR0512, {taxYear} tax year, version 05",
+      "fr0512": "VMI: FR0512 form, filing and correction rules",
+      "changesLatest": "VMI: current GPM changes from {filingYear}"
     },
-    "disclaimer": "This section was prepared by the parish as information and is not an official VMI service."
+    "disclaimer": "This section was prepared by the parish as information and is not an official VMI service.",
+    "formChecked": "Form version, campaign dates and correction rules checked against VMI and the EDS form catalogue: {formChecked}."
   },
   "actions": {
     "share": "Share",
@@ -467,5 +471,5 @@
     "top": "Back to top"
   },
   "noJs": "All the text is available without JavaScript. The calculator, step mode and question search need JavaScript; without it all steps are shown at once.",
-  "standalone": "Standalone edition of the guide: hram.lt"
+  "standalone": "GPM guide in English: hram.lt"
 }

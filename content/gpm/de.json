@@ -29,7 +29,7 @@
       "label": "Der Antragszeitraum ist beendet",
       "text": "Die Frist für Erstanträge für Einkünfte des Jahres {taxYear} ist am {deadline} abgelaufen. Die Regeln für die Berichtigung eines bereits gestellten Antrags und die Termine der nächsten Kampagne prüfen Sie auf der VMI-Website — hier werden sie nicht ohne Prüfung angekündigt."
     },
-    "verify": "Prüfen Sie vor dem Antrag den Empfänger in EDS anhand der Kennnummer {code}: Religiöse Gemeinschaften erhalten das Recht auf diese Unterstützung ab {filingYear} zurück, und ob die Gemeinde in der Empfängerliste steht, bestätigt nur das VMI-System."
+    "verify": "Nach Angaben der Gemeindeverwaltung wurde die Berechtigung zum Erhalt der Unterstützung durch Unterlagen und eine Prüfung in Mano VMI bestätigt. Gleichen Sie vor dem Absenden im EDS die Empfängerkennnummer {code} und den vollständigen Namen ab. Dies ist eine Auskunft der Gemeinde, keine Bestätigung eines konkreten EDS-Antrags."
   },
   "facts": [
     [
@@ -42,7 +42,7 @@
     ],
     [
       "Formular",
-      "FR0512 in EDS"
+      "{formLabel} im EDS"
     ],
     [
       "Zuweisung möglich",
@@ -181,7 +181,7 @@
         ]
       },
       {
-        "title": "Formular FR0512 finden",
+        "title": "Formular {formLabel} finden",
         "action": "Wählen Sie im Menü das Ausfüllen eines Formulars und suchen Sie den Antrag auf Zuweisung von Unterstützung. Das Formular öffnet sich im elektronischen Assistenten.",
         "where": "Das Hauptmenü von EDS nach der Anmeldung.",
         "eds": [
@@ -221,7 +221,7 @@
       },
       {
         "title": "Anteil und Zeitraum festlegen",
-        "action": "Geben Sie einen Anteil bis 1,2 % ein (weniger, wenn ein Teil an andere Empfänger derselben Kategorie geht). Legen Sie den Steuerzeitraum fest: Für die Kampagne {filingYear} ist das erste Jahr {taxYear}. Sie können gleich bis einschließlich {lastTaxYear} zuweisen; dann müssen Sie nicht jedes Jahr neu beantragen.",
+        "action": "Geben Sie einen Anteil bis 1,2 % ein (weniger, wenn ein Teil an andere Empfänger derselben Kategorie geht). Legen Sie den Steuerzeitraum fest: Für die Kampagne {filingYear} ist das erste Jahr {taxYear}. Sie können gleich bis einschließlich {lastTaxYear} zuweisen; dann müssen Sie nicht jedes Jahr neu beantragen. Geben Sie alle gewählten Empfänger und ihre Anteile in einem Antrag an. Die gemeinsame Obergrenze für Empfänger dieser Kategorie beträgt 1,2 %.",
         "where": "Die Felder für Anteil und Zeitraum im selben Antrag.",
         "eds": [
           [
@@ -300,7 +300,7 @@
     "nameLabel": "Name des Empfängers",
     "copyCode": "Kennnummer kopieren",
     "edsHint": "Geben Sie in EDS die Kennnummer im Feld Paramos gavėjo identifikacinis numeris (kodas) ein und prüfen Sie den Namen.",
-    "verify": "Prüfen Sie vor dem Absenden, ob der Empfänger mit dieser Kennnummer in EDS für die Kampagne {filingYear} verfügbar ist. Steht er nicht in der Liste, schreiben Sie der Gemeinde — wir klären es gemeinsam.",
+    "verify": "Gleichen Sie im Antrag die Kennnummer und den vollständigen Namen des Empfängers ab. Bei Suchfehlern klären Sie die Angaben mit der Gemeinde oder dem VMI.",
     "search": "Empfängersuche auf der VMI-Website"
   },
   "help": {
@@ -402,7 +402,7 @@
       },
       {
         "q": "Kann ich mehrere Empfänger wählen?",
-        "a": "Ja. Die Anteile für Empfänger dieser Kategorie dürfen zusammen höchstens 1,2 % betragen. Getrennt und zusätzlich können bis zu 0,6 % an politische Organisationen und bis zu 0,6 % an Gewerkschaften gehen. Ein Betrag unter 3 € an einen Empfänger für ein Jahr wird nicht überwiesen.",
+        "a": "Ja. Die Anteile für Empfänger dieser Kategorie dürfen zusammen höchstens 1,2 % betragen. Getrennt und zusätzlich können bis zu 0,6 % an politische Organisationen und bis zu 0,6 % an Gewerkschaften gehen. Ein Betrag unter 3 € an einen Empfänger für ein Jahr wird nicht überwiesen. Geben Sie alle gewählten Empfänger und ihre Anteile in einem Antrag an.",
         "link": "steps"
       },
       {
@@ -454,9 +454,13 @@
       "gpm311": "VMI: FR0512 und die Jahreserklärung GPM311",
       "correction": "VMI: FR0512 einreichen und berichtigen (Erläuterung 2026, PDF)",
       "recipients": "VMI: Daten der Unterstützungsempfänger",
-      "law": "Gesetz über Wohltätigkeit und Unterstützung (TAR, Fassungen)"
+      "law": "Gesetz über Wohltätigkeit und Unterstützung (TAR, Fassungen)",
+      "catalogue": "EDS-Formularkatalog: FR0512, Steuerjahr {taxYear}, Version 05",
+      "fr0512": "VMI: Formular FR0512, Einreichungs- und Berichtigungsregeln",
+      "changesLatest": "VMI: aktuelle GPM-Änderungen ab {filingYear}"
     },
-    "disclaimer": "Der Bereich wurde von der Gemeinde als Information erstellt und ist kein offizieller VMI-Dienst."
+    "disclaimer": "Der Bereich wurde von der Gemeinde als Information erstellt und ist kein offizieller VMI-Dienst.",
+    "formChecked": "Formularversion, Fristen der Kampagne und Berichtigungsregeln wurden anhand der VMI-Informationen und des EDS-Formularkatalogs geprüft: {formChecked}."
   },
   "actions": {
     "share": "Teilen",
@@ -467,5 +471,5 @@
     "top": "Zum Anfang"
   },
   "noJs": "Der gesamte Text ist ohne JavaScript verfügbar. Rechner, Schrittmodus und Fragensuche benötigen JavaScript; ohne es werden alle Schritte auf einmal angezeigt.",
-  "standalone": "Eigenständige Fassung der Anleitung: hram.lt"
+  "standalone": "GPM-Leitfaden auf Deutsch: hram.lt"
 }

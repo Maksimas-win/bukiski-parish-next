@@ -29,7 +29,7 @@
       "label": "Teikimo laikotarpis baigėsi",
       "text": "Pirminio prašymo už {taxYear} m. pajamas teikimo terminas baigėsi {deadline}. Jau pateikto prašymo tikslinimo sąlygas ir kitos kampanijos terminus tikrinkite VMI svetainėje — čia jie neskelbiami be patikros."
     },
-    "verify": "Prieš teikdami patikrinkite gavėją EDS pagal kodą {code}: religinių bendruomenių teisė gauti šią paramą grąžinama nuo {filingYear} m., o parapijos buvimas gavėjų sąraše patvirtinamas tik VMI sistemoje."
+    "verify": "Parapijos administratoriaus teigimu, teisė gauti paramą patvirtinta dokumentais ir patikrinimu Mano VMI sistemoje. Prieš pateikdami prašymą EDS patikrinkite gavėjo kodą {code} ir visą pavadinimą. Tai parapijos pateikta informacija, o ne konkretaus prašymo EDS patvirtinimas."
   },
   "facts": [
     [
@@ -42,7 +42,7 @@
     ],
     [
       "Forma",
-      "FR0512 EDS sistemoje"
+      "{formLabel} EDS sistemoje"
     ],
     [
       "Galima skirti",
@@ -181,7 +181,7 @@
         ]
       },
       {
-        "title": "Raskite formą FR0512",
+        "title": "Raskite formą {formLabel}",
         "action": "Meniu pasirinkite formos pildymą ir suraskite prašymą skirti paramą. Forma atsiveria elektroniniame vedlyje.",
         "where": "Pagrindinis EDS meniu po prisijungimo.",
         "eds": [
@@ -221,7 +221,7 @@
       },
       {
         "title": "Nurodykite dalį ir laikotarpį",
-        "action": "Įveskite dalį iki 1,2 % (galima mažiau, jei dalį skiriate kitiems tos pačios kategorijos gavėjams). Nurodykite mokestinį laikotarpį: {filingYear} m. kampanijoje pirmasis — {taxYear}. Galima skirti iš karto iki {lastTaxYear} m. imtinai, tada prašymo kasmet teikti nereikia.",
+        "action": "Įveskite dalį iki 1,2 % (galima mažiau, jei dalį skiriate kitiems tos pačios kategorijos gavėjams). Nurodykite mokestinį laikotarpį: {filingYear} m. kampanijoje pirmasis — {taxYear}. Galima skirti iš karto iki {lastTaxYear} m. imtinai, tada prašymo kasmet teikti nereikia. Visus pasirinktus gavėjus ir jiems skiriamas dalis nurodykite viename prašyme. Bendra šios kategorijos gavėjams skiriama dalis negali viršyti 1,2 %.",
         "where": "Dalies ir laikotarpio laukai tame pačiame prašyme.",
         "eds": [
           [
@@ -300,7 +300,7 @@
     "nameLabel": "Gavėjo pavadinimas",
     "copyCode": "Kopijuoti kodą",
     "edsHint": "EDS įveskite kodą į lauką Paramos gavėjo identifikacinis numeris (kodas) ir patikrinkite pavadinimą.",
-    "verify": "Prieš pateikdami patikrinkite, ar gavėjas šiuo kodu prieinamas EDS {filingYear} m. kampanijai. Jei jo sąraše nėra, parašykite parapijai — išsiaiškinsime kartu.",
+    "verify": "Prašyme sutikrinkite gavėjo kodą ir visą pavadinimą. Jei kyla paieškos klaida, duomenis patikslinkite parapijoje arba VMI.",
     "search": "Gavėjų paieška VMI svetainėje"
   },
   "help": {
@@ -402,7 +402,7 @@
       },
       {
         "q": "Ar galima pasirinkti kelis gavėjus?",
-        "a": "Taip. Šios kategorijos gavėjams skiriamos dalys kartu negali viršyti 1,2 %. Atskirai ir papildomai galima skirti iki 0,6 % politinėms organizacijoms ir iki 0,6 % profesinėms sąjungoms. Mažesnė kaip 3 € suma vienam gavėjui už metus nepervedama.",
+        "a": "Taip. Šios kategorijos gavėjams skiriamos dalys kartu negali viršyti 1,2 %. Atskirai ir papildomai galima skirti iki 0,6 % politinėms organizacijoms ir iki 0,6 % profesinėms sąjungoms. Mažesnė kaip 3 € suma vienam gavėjui už metus nepervedama. Visus pasirinktus gavėjus ir jiems skiriamas dalis nurodykite viename prašyme.",
         "link": "steps"
       },
       {
@@ -454,9 +454,13 @@
       "gpm311": "VMI: FR0512 ir metinė deklaracija GPM311",
       "correction": "VMI: FR0512 pateikimas ir tikslinimas (2026 m. paaiškinimas, PDF)",
       "recipients": "VMI: paramos gavėjų duomenys",
-      "law": "Labdaros ir paramos įstatymas (TAR, redakcijos)"
+      "law": "Labdaros ir paramos įstatymas (TAR, redakcijos)",
+      "catalogue": "EDS formų katalogas: FR0512, {taxYear} m. mokestinis laikotarpis, 05 versija",
+      "fr0512": "VMI: FR0512 forma, pateikimo ir tikslinimo taisyklės",
+      "changesLatest": "VMI: aktualūs GPM pakeitimai nuo {filingYear} m."
     },
-    "disclaimer": "Skyrių parapija parengė kaip informacinę pagalbą; tai nėra oficiali VMI paslauga."
+    "disclaimer": "Skyrių parapija parengė kaip informacinę pagalbą; tai nėra oficiali VMI paslauga.",
+    "formChecked": "Formos versija, kampanijos terminai ir tikslinimo taisyklės patikrinti pagal VMI ir EDS formų katalogą: {formChecked}."
   },
   "actions": {
     "share": "Dalintis",
@@ -467,5 +471,5 @@
     "top": "Į pradžią"
   },
   "noJs": "Visas tekstas prieinamas be JavaScript. Skaičiuoklė, žingsnių režimas ir klausimų paieška veikia įjungus JavaScript; be jo visi žingsniai rodomi iš karto.",
-  "standalone": "Atskira gido versija: hram.lt"
+  "standalone": "GPM gidas lietuvių kalba: hram.lt"
 }

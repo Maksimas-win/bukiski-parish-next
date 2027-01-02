@@ -36,6 +36,8 @@ function placeholders(site, lang) {
   const dayMonth = iso => formatDate(lang, `${iso}T12:00:00Z`, { day: 'numeric', month: 'long' });
   return {
     taxYear: String(campaign.taxYear),
+    formLabel: `FR0512 v.${Number(campaign.formVersion)} (${campaign.formVersion})`,
+    formChecked: date(review.formCheckedOn),
     filingYear: String(campaign.filingYear),
     lastTaxYear: String(campaign.lastTaxYear),
     start: date(campaign.filingStart),
@@ -226,7 +228,7 @@ function steps(site, lang, t, f) {
       ${s.items.map((step, index) => html`<li class="gpm-step card" data-step${attrs({ id: `step-${index + 1}` })}>
         <p class="gpm-step__number"><span class="visually-hidden">${fill(s.progress, { n: index + 1, total })}</span><span aria-hidden="true">${index + 1}</span></p>
         <div class="gpm-step__body">
-          <h3 class="gpm-step__title">${step.title}</h3>
+          <h3 class="gpm-step__title">${f(step.title)}</h3>
           <p class="gpm-step__action">${f(step.action)}</p>
           <p class="gpm-step__where"><strong>${s.whereLabel}:</strong> ${step.where}</p>
           <dl class="gpm-eds"><dt>${s.edsLabel}</dt>
@@ -286,7 +288,7 @@ function recipient(site, lang, t, f) {
         <div><dt>${r.nameLabel}</dt><dd lang="lt">${site.settings.legalName}</dd></div>
       </dl>
       <p>${r.edsHint}</p>
-      <p class="notice notice--warning">${f(r.verify)}</p>
+      <p class="hint">${f(r.verify)}</p>
       <p class="actions">${externalLink(t.ui, site.gpm.config.links.recipientSearch, r.search, 'link')}</p>
     </div>
   </section>`;
@@ -398,8 +400,8 @@ function sources(site, lang, t, f) {
     <ul class="gpm-sources__list">
       ${config.sources.map(source => html`<li>${externalLink(t.ui, source.url, f(s.items[source.id]))}</li>`)}
     </ul>
-    <p class="gpm-sources__checked">${icon('check')}<span>${f(s.checked)} ${f(s.law)}</span></p>
-    <p class="hint">${s.disclaimer} ${externalLink(t.ui, config.links.standalone, t.standalone)}</p>
+    <p class="gpm-sources__checked">${icon('check')}<span>${f(s.checked)} ${f(s.formChecked)} ${f(s.law)}</span></p>
+    <p class="hint">${s.disclaimer} ${externalLink(t.ui, new URL(`${lang}/`, config.links.standalone).href, t.standalone)}</p>
     <p class="actions"><a class="button button--quiet" href="#gpm-title">${t.actions.top}</a></p>
   </section>`;
 }
