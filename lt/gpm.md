@@ -19,7 +19,7 @@ Prašymas už 2026 m. pajamas teikiamas EDS iki 2027 m. gegužės 3 d. imtinai. 
 
 [Atverti EDS (oficiali VMI sistema)](https://deklaravimas.vmi.lt/)
 
-Prieš teikdami patikrinkite gavėją EDS pagal kodą 301004570: religinių bendruomenių teisė gauti šią paramą grąžinama nuo 2027 m., o parapijos buvimas gavėjų sąraše patvirtinamas tik VMI sistemoje.
+Parapijos administratoriaus teigimu, teisė gauti paramą patvirtinta dokumentais ir patikrinimu Mano VMI sistemoje. Prieš pateikdami prašymą EDS patikrinkite gavėjo kodą 301004570 ir visą pavadinimą. Tai parapijos pateikta informacija, o ne konkretaus prašymo EDS patvirtinimas.
 
 **Mokestiniai metai**
 2026
@@ -28,7 +28,7 @@ Prieš teikdami patikrinkite gavėją EDS pagal kodą 301004570: religinių bend
 2027 m. sausio 1 d. — 2027 m. gegužės 3 d.
 
 **Forma**
-FR0512 EDS sistemoje
+FR0512 v.5 (05) EDS sistemoje
 
 **Galima skirti**
 iki 2030 m.
@@ -83,7 +83,7 @@ Penki trumpi žingsniai. EDS punktų pavadinimai pateikti lietuviškai, kaip sis
    PrisijungtiPrisijungimas prie sistemos
    Elektroninio deklaravimo sistema (EDS)Oficiali VMI deklaravimo sistema
    [Atverti EDS](https://deklaravimas.vmi.lt/)
-2. **Raskite formą FR0512**
+2. **Raskite formą FR0512 v.5 (05)**
    Meniu pasirinkite formos pildymą ir suraskite prašymą skirti paramą. Forma atsiveria elektroniniame vedlyje.
    **Kur:** Pagrindinis EDS meniu po prisijungimo.
    **EDS sistemoje**
@@ -99,7 +99,7 @@ Penki trumpi žingsniai. EDS punktų pavadinimai pateikti lietuviškai, kaip sis
    Paramos gavėjo pavadinimasGavėjo pavadinimas, kaip registre
    301004570
 4. **Nurodykite dalį ir laikotarpį**
-   Įveskite dalį iki 1,2 % (galima mažiau, jei dalį skiriate kitiems tos pačios kategorijos gavėjams). Nurodykite mokestinį laikotarpį: 2027 m. kampanijoje pirmasis — 2026. Galima skirti iš karto iki 2030 m. imtinai, tada prašymo kasmet teikti nereikia.
+   Įveskite dalį iki 1,2 % (galima mažiau, jei dalį skiriate kitiems tos pačios kategorijos gavėjams). Nurodykite mokestinį laikotarpį: 2027 m. kampanijoje pirmasis — 2026. Galima skirti iš karto iki 2030 m. imtinai, tada prašymo kasmet teikti nereikia. Visus pasirinktus gavėjus ir jiems skiriamas dalis nurodykite viename prašyme. Bendra šios kategorijos gavėjams skiriama dalis negali viršyti 1,2 %.
    **Kur:** Dalies ir laikotarpio laukai tame pačiame prašyme.
    **EDS sistemoje**
    Mokesčio dalies dydis (procentais)Skiriama dalis procentais
@@ -152,7 +152,7 @@ Bukiškio stačiatikių Kristaus Gimimo parapija
 
 EDS įveskite kodą į lauką Paramos gavėjo identifikacinis numeris (kodas) ir patikrinkite pavadinimą.
 
-Prieš pateikdami patikrinkite, ar gavėjas šiuo kodu prieinamas EDS 2027 m. kampanijai. Jei jo sąraše nėra, parašykite parapijai — išsiaiškinsime kartu.
+Prašyme sutikrinkite gavėjo kodą ir visą pavadinimą. Jei kyla paieškos klaida, duomenis patikslinkite parapijoje arba VMI.
 
 [Gavėjų paieška VMI svetainėje](https://www.vmi.lt/evmi/paramos-gaveju-ir-politiniu-organizaciju-duomenys)
 
@@ -262,7 +262,7 @@ Paaiškinti paprastai
 
 Ar galima pasirinkti kelis gavėjus?
 
-Taip. Šios kategorijos gavėjams skiriamos dalys kartu negali viršyti 1,2 %. Atskirai ir papildomai galima skirti iki 0,6 % politinėms organizacijoms ir iki 0,6 % profesinėms sąjungoms. Mažesnė kaip 3 € suma vienam gavėjui už metus nepervedama.
+Taip. Šios kategorijos gavėjams skiriamos dalys kartu negali viršyti 1,2 %. Atskirai ir papildomai galima skirti iki 0,6 % politinėms organizacijoms ir iki 0,6 % profesinėms sąjungoms. Mažesnė kaip 3 € suma vienam gavėjui už metus nepervedama. Visus pasirinktus gavėjus ir jiems skiriamas dalis nurodykite viename prašyme.
 
 Atverti vedlį
 
@@ -319,10 +319,13 @@ Skyriaus pagrindas — VMI išaiškinimai ir Labdaros ir paramos įstatymo redak
 - [VMI: FR0512 pateikimas ir tikslinimas (2026 m. paaiškinimas, PDF)](https://www.vmi.lt/evmi/documents/20142/737112/R-780.pdf)
 - [VMI: paramos gavėjų duomenys](https://www.vmi.lt/evmi/paramos-gaveju-ir-politiniu-organizaciju-duomenys)
 - [Labdaros ir paramos įstatymas (TAR, redakcijos)](https://www.e-tar.lt/portal/lt/legalActEditions/TAR.C0FF21832A85)
+- [EDS formų katalogas: FR0512, 2026 m. mokestinis laikotarpis, 05 versija](https://deklaravimas.vmi.lt/lt/Formu_sarasas.aspx)
+- [VMI: FR0512 forma, pateikimo ir tikslinimo taisyklės](https://www.vmi.lt/evmi/pra%C5%A1ymas-pervesti-pajam%C5%B3-mokes%C4%8Dio-dal%C4%AF-paramos-gav%C4%97jams-ir-arba-politin%C4%97ms-partijoms-fr0512-1)
+- [VMI: aktualūs GPM pakeitimai nuo 2027 m.](https://www.vmi.lt/evmi/web/guest/gyventoju-pajamu-mokescio-pakeitimai-nuo-2027-m)
 
-VMI duomenys patikrinti: 2026 m. spalio 5 d. Teksto redakcija: 2026 m. spalio 23 d. Data atnaujinama tik po naujos turinio patikros, o ne techninio svetainės perrinkimo metu. Labdaros ir paramos įstatymo pakeitimas: Nr. XV-785, priimtas 2026 m. balandžio 7 d., TAR 2026-05832, įsigalioja 2027 m. sausio 1 d.
+VMI duomenys patikrinti: 2026 m. spalio 5 d. Teksto redakcija: 2027 m. sausio 2 d. Data atnaujinama tik po naujos turinio patikros, o ne techninio svetainės perrinkimo metu. Formos versija, kampanijos terminai ir tikslinimo taisyklės patikrinti pagal VMI ir EDS formų katalogą: 2027 m. sausio 2 d. Labdaros ir paramos įstatymo pakeitimas: Nr. XV-785, priimtas 2026 m. balandžio 7 d., TAR 2026-05832, įsigalioja 2027 m. sausio 1 d.
 
-Skyrių parapija parengė kaip informacinę pagalbą; tai nėra oficiali VMI paslauga. [Atskira gido versija: hram.lt](https://hram.lt/)
+Skyrių parapija parengė kaip informacinę pagalbą; tai nėra oficiali VMI paslauga. [GPM gidas lietuvių kalba: hram.lt](https://hram.lt/lt/)
 
 Į pradžią
 

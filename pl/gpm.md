@@ -19,7 +19,7 @@ Wniosek za dochody z 2026 r. składa się w EDS do 3 maja 2027 włącznie. Przyg
 
 [Otwórz EDS (oficjalny system VMI)](https://deklaravimas.vmi.lt/)
 
-Przed złożeniem sprawdź odbiorcę w EDS po kodzie 301004570: prawo wspólnot religijnych do tego wsparcia wraca od 2027 r., a obecność parafii na liście odbiorców potwierdza wyłącznie system VMI.
+Według administratora parafii prawo do otrzymywania wsparcia zostało potwierdzone dokumentami oraz sprawdzeniem w systemie Mano VMI. Przed wysłaniem wniosku sprawdź w EDS kod 301004570 i pełną nazwę odbiorcy. To informacja parafii, a nie potwierdzenie konkretnego wniosku w EDS.
 
 **Rok podatkowy**
 2026
@@ -28,7 +28,7 @@ Przed złożeniem sprawdź odbiorcę w EDS po kodzie 301004570: prawo wspólnot 
 1 stycznia 2027 — 3 maja 2027
 
 **Formularz**
-FR0512 w EDS
+FR0512 v.5 (05) w EDS
 
 **Można wskazać**
 do 2030 r.
@@ -83,7 +83,7 @@ Pięć krótkich kroków. Nazwy pozycji EDS podano po litewsku, tak jak w system
    PrisijungtiZaloguj się
    Elektroninio deklaravimo sistema (EDS)Elektroniczny system deklaracji
    [Otwórz EDS](https://deklaravimas.vmi.lt/)
-2. **Znajdź formularz FR0512**
+2. **Znajdź formularz FR0512 v.5 (05)**
    W menu wybierz wypełnianie formularza i znajdź wniosek o przekazanie wsparcia. Formularz otwiera się w elektronicznym kreatorze.
    **Gdzie:** Główne menu EDS po zalogowaniu.
    **W EDS**
@@ -99,7 +99,7 @@ Pięć krótkich kroków. Nazwy pozycji EDS podano po litewsku, tak jak w system
    Paramos gavėjo pavadinimasNazwa odbiorcy
    301004570
 4. **Wskaż udział i okres**
-   Wpisz udział do 1,2% (może być mniej, jeśli część przekazujesz innym odbiorcom tej samej kategorii). Wskaż okres podatkowy: w kampanii 2027 pierwszy to 2026. Można od razu wskazać okres do 2030 r. włącznie, wtedy nie trzeba składać wniosku co roku.
+   Wpisz udział do 1,2% (może być mniej, jeśli część przekazujesz innym odbiorcom tej samej kategorii). Wskaż okres podatkowy: w kampanii 2027 pierwszy to 2026. Można od razu wskazać okres do 2030 r. włącznie, wtedy nie trzeba składać wniosku co roku. W jednym wniosku wskaż wszystkich wybranych odbiorców i ich udziały. Łączny limit dla odbiorców tej kategorii wynosi 1,2%.
    **Gdzie:** Pola udziału i okresu w tym samym wniosku.
    **W EDS**
    Mokesčio dalies dydis (procentais)Wysokość części podatku (w procentach)
@@ -152,7 +152,7 @@ Bukiškio stačiatikių Kristaus Gimimo parapija
 
 W EDS wpisz kod w polu Paramos gavėjo identifikacinis numeris (kodas) i sprawdź nazwę.
 
-Przed wysłaniem sprawdź, czy odbiorca z tym kodem jest dostępny w EDS na kampanię 2027. Jeśli nie ma go na liście, napisz do parafii — wyjaśnimy to razem.
+We wniosku sprawdź kod i pełną nazwę odbiorcy. W razie błędu wyszukiwania wyjaśnij dane w parafii lub VMI.
 
 [Wyszukiwarka odbiorców na stronie VMI](https://www.vmi.lt/evmi/paramos-gaveju-ir-politiniu-organizaciju-duomenys)
 
@@ -262,7 +262,7 @@ Wyjaśnij prostymi słowami
 
 Czy można wybrać kilku odbiorców?
 
-Tak. Udziały dla odbiorców tej kategorii łącznie nie mogą przekroczyć 1,2%. Osobno i dodatkowo można przekazać do 0,6% organizacjom politycznym i do 0,6% związkom zawodowym. Kwota poniżej 3 € dla jednego odbiorcy za rok nie jest przekazywana.
+Tak. Udziały dla odbiorców tej kategorii łącznie nie mogą przekroczyć 1,2%. Osobno i dodatkowo można przekazać do 0,6% organizacjom politycznym i do 0,6% związkom zawodowym. Kwota poniżej 3 € dla jednego odbiorcy za rok nie jest przekazywana. W jednym wniosku wskaż wszystkich wybranych odbiorców i ich udziały.
 
 Otwórz asystenta
 
@@ -319,10 +319,13 @@ Podstawą działu są wyjaśnienia VMI i ustawa o dobroczynności i wsparciu w b
 - [VMI: składanie i korekta FR0512 (wyjaśnienie z 2026 r., PDF)](https://www.vmi.lt/evmi/documents/20142/737112/R-780.pdf)
 - [VMI: dane odbiorców wsparcia](https://www.vmi.lt/evmi/paramos-gaveju-ir-politiniu-organizaciju-duomenys)
 - [Ustawa o dobroczynności i wsparciu (TAR, wersje)](https://www.e-tar.lt/portal/lt/legalActEditions/TAR.C0FF21832A85)
+- [Katalog formularzy EDS: FR0512, rok podatkowy 2026, wersja 05](https://deklaravimas.vmi.lt/lt/Formu_sarasas.aspx)
+- [VMI: formularz FR0512, zasady składania i korekty](https://www.vmi.lt/evmi/pra%C5%A1ymas-pervesti-pajam%C5%B3-mokes%C4%8Dio-dal%C4%AF-paramos-gav%C4%97jams-ir-arba-politin%C4%97ms-partijoms-fr0512-1)
+- [VMI: aktualne zmiany GPM od 2027 r.](https://www.vmi.lt/evmi/web/guest/gyventoju-pajamu-mokescio-pakeitimai-nuo-2027-m)
 
-Informacje VMI sprawdzono: 5 października 2026. Redakcja tekstu: 23 października 2026. Data zmienia się tylko po nowej merytorycznej weryfikacji, a nie przy technicznej przebudowie strony. Nowelizacja ustawy o dobroczynności i wsparciu: nr XV-785 z 7 kwietnia 2026, TAR 2026-05832, wchodzi w życie 1 stycznia 2027.
+Informacje VMI sprawdzono: 5 października 2026. Redakcja tekstu: 2 stycznia 2027. Data zmienia się tylko po nowej merytorycznej weryfikacji, a nie przy technicznej przebudowie strony. Wersję formularza, terminy kampanii i zasady korekty sprawdzono według VMI i katalogu formularzy EDS: 2 stycznia 2027. Nowelizacja ustawy o dobroczynności i wsparciu: nr XV-785 z 7 kwietnia 2026, TAR 2026-05832, wchodzi w życie 1 stycznia 2027.
 
-Dział przygotowała parafia jako pomoc informacyjną; nie jest to oficjalna usługa VMI. [Osobna wersja przewodnika: hram.lt](https://hram.lt/)
+Dział przygotowała parafia jako pomoc informacyjną; nie jest to oficjalna usługa VMI. [Poradnik GPM po polsku: hram.lt](https://hram.lt/pl/)
 
 Na początek
 

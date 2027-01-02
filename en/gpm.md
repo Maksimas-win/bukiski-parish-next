@@ -19,7 +19,7 @@ The application for 2026 income is filed in EDS by May 3, 2027 inclusive. Prepar
 
 [Open EDS (official VMI system)](https://deklaravimas.vmi.lt/)
 
-Before filing, check the recipient in EDS by code 301004570: religious communities regain the right to this support from 2027, and the parish’s presence in the recipient list is confirmed only in the VMI system.
+According to the parish administrator, eligibility to receive support has been confirmed through documentation and a check in Mano VMI. Before submitting, match recipient code 301004570 and the full name in EDS. This is information from the parish, not confirmation of a particular EDS application.
 
 **Tax year**
 2026
@@ -28,7 +28,7 @@ Before filing, check the recipient in EDS by code 301004570: religious communiti
 January 1, 2027 — May 3, 2027
 
 **Form**
-FR0512 in EDS
+FR0512 v.5 (05) in EDS
 
 **Can be allocated**
 up to 2030
@@ -83,7 +83,7 @@ Five short steps. EDS menu items are given in Lithuanian, as they appear in the 
    PrisijungtiSign in
    Elektroninio deklaravimo sistema (EDS)Electronic Declaration System
    [Open EDS](https://deklaravimas.vmi.lt/)
-2. **Find form FR0512**
+2. **Find form FR0512 v.5 (05)**
    In the menu choose form completion and find the application for allocating support. The form opens in the electronic wizard.
    **Where:** The main EDS menu after signing in.
    **In EDS**
@@ -99,7 +99,7 @@ Five short steps. EDS menu items are given in Lithuanian, as they appear in the 
    Paramos gavėjo pavadinimasRecipient name
    301004570
 4. **Set the share and period**
-   Enter a share of up to 1.2% (less if part goes to other recipients in the same category). Set the tax period: for the 2027 campaign the first year is 2026. You can allocate up to 2030 inclusive at once, so you do not need to file every year.
+   Enter a share of up to 1.2% (less if part goes to other recipients in the same category). Set the tax period: for the 2027 campaign the first year is 2026. You can allocate up to 2030 inclusive at once, so you do not need to file every year. Enter all chosen recipients and their shares in a single application. The combined limit for recipients in this category is 1.2%.
    **Where:** The share and period fields in the same application.
    **In EDS**
    Mokesčio dalies dydis (procentais)Size of the tax share (per cent)
@@ -152,7 +152,7 @@ Bukiškio stačiatikių Kristaus Gimimo parapija
 
 In EDS enter the code in the field Paramos gavėjo identifikacinis numeris (kodas) and check the name.
 
-Before submitting, check that the recipient with this code is available in EDS for the 2027 campaign. If it is not on the list, write to the parish — we will work it out together.
+Match the recipient code and full name in the application. If a search error occurs, check the details with the parish or VMI.
 
 [Recipient search on the VMI website](https://www.vmi.lt/evmi/paramos-gaveju-ir-politiniu-organizaciju-duomenys)
 
@@ -262,7 +262,7 @@ Explain it simply
 
 Can I choose several recipients?
 
-Yes. Shares for recipients in this category must total no more than 1.2%. Separately and in addition you can allocate up to 0.6% to political organisations and up to 0.6% to trade unions. An amount below €3 to one recipient for a year is not transferred.
+Yes. Shares for recipients in this category must total no more than 1.2%. Separately and in addition you can allocate up to 0.6% to political organisations and up to 0.6% to trade unions. An amount below €3 to one recipient for a year is not transferred. Enter all chosen recipients and their shares in a single application.
 
 Open the helper
 
@@ -319,10 +319,13 @@ The section is based on VMI explanations and the Law on Charity and Sponsorship 
 - [VMI: filing and correcting FR0512 (2026 explanation, PDF)](https://www.vmi.lt/evmi/documents/20142/737112/R-780.pdf)
 - [VMI: support recipient data](https://www.vmi.lt/evmi/paramos-gaveju-ir-politiniu-organizaciju-duomenys)
 - [Law on Charity and Sponsorship (TAR, editions)](https://www.e-tar.lt/portal/lt/legalActEditions/TAR.C0FF21832A85)
+- [EDS form catalogue: FR0512, 2026 tax year, version 05](https://deklaravimas.vmi.lt/lt/Formu_sarasas.aspx)
+- [VMI: FR0512 form, filing and correction rules](https://www.vmi.lt/evmi/pra%C5%A1ymas-pervesti-pajam%C5%B3-mokes%C4%8Dio-dal%C4%AF-paramos-gav%C4%97jams-ir-arba-politin%C4%97ms-partijoms-fr0512-1)
+- [VMI: current GPM changes from 2027](https://www.vmi.lt/evmi/web/guest/gyventoju-pajamu-mokescio-pakeitimai-nuo-2027-m)
 
-VMI information checked: October 5, 2026. Text edited: October 23, 2026. The date changes only after a new substantive review, not when the site is rebuilt. Amendment to the Law on Charity and Sponsorship: No. XV-785 of April 7, 2026, TAR 2026-05832, in force from January 1, 2027.
+VMI information checked: October 5, 2026. Text edited: January 2, 2027. The date changes only after a new substantive review, not when the site is rebuilt. Form version, campaign dates and correction rules checked against VMI and the EDS form catalogue: January 2, 2027. Amendment to the Law on Charity and Sponsorship: No. XV-785 of April 7, 2026, TAR 2026-05832, in force from January 1, 2027.
 
-This section was prepared by the parish as information and is not an official VMI service. [Standalone edition of the guide: hram.lt](https://hram.lt/)
+This section was prepared by the parish as information and is not an official VMI service. [GPM guide in English: hram.lt](https://hram.lt/en/)
 
 Back to top
 

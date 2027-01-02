@@ -19,7 +19,7 @@ Der Antrag für Einkünfte des Jahres 2026 wird bis einschließlich 3. Mai 2027 
 
 [EDS öffnen (offizielles VMI-System)](https://deklaravimas.vmi.lt/)
 
-Prüfen Sie vor dem Antrag den Empfänger in EDS anhand der Kennnummer 301004570: Religiöse Gemeinschaften erhalten das Recht auf diese Unterstützung ab 2027 zurück, und ob die Gemeinde in der Empfängerliste steht, bestätigt nur das VMI-System.
+Nach Angaben der Gemeindeverwaltung wurde die Berechtigung zum Erhalt der Unterstützung durch Unterlagen und eine Prüfung in Mano VMI bestätigt. Gleichen Sie vor dem Absenden im EDS die Empfängerkennnummer 301004570 und den vollständigen Namen ab. Dies ist eine Auskunft der Gemeinde, keine Bestätigung eines konkreten EDS-Antrags.
 
 **Steuerjahr**
 2026
@@ -28,7 +28,7 @@ Prüfen Sie vor dem Antrag den Empfänger in EDS anhand der Kennnummer 301004570
 1. Januar 2027 — 3. Mai 2027
 
 **Formular**
-FR0512 in EDS
+FR0512 v.5 (05) im EDS
 
 **Zuweisung möglich**
 bis 2030
@@ -83,7 +83,7 @@ Fünf kurze Schritte. Die EDS-Menüpunkte sind auf Litauisch angegeben, wie im S
    PrisijungtiAnmelden
    Elektroninio deklaravimo sistema (EDS)Elektronisches Erklärungssystem
    [EDS öffnen](https://deklaravimas.vmi.lt/)
-2. **Formular FR0512 finden**
+2. **Formular FR0512 v.5 (05) finden**
    Wählen Sie im Menü das Ausfüllen eines Formulars und suchen Sie den Antrag auf Zuweisung von Unterstützung. Das Formular öffnet sich im elektronischen Assistenten.
    **Wo:** Das Hauptmenü von EDS nach der Anmeldung.
    **In EDS**
@@ -99,7 +99,7 @@ Fünf kurze Schritte. Die EDS-Menüpunkte sind auf Litauisch angegeben, wie im S
    Paramos gavėjo pavadinimasName des Empfängers
    301004570
 4. **Anteil und Zeitraum festlegen**
-   Geben Sie einen Anteil bis 1,2 % ein (weniger, wenn ein Teil an andere Empfänger derselben Kategorie geht). Legen Sie den Steuerzeitraum fest: Für die Kampagne 2027 ist das erste Jahr 2026. Sie können gleich bis einschließlich 2030 zuweisen; dann müssen Sie nicht jedes Jahr neu beantragen.
+   Geben Sie einen Anteil bis 1,2 % ein (weniger, wenn ein Teil an andere Empfänger derselben Kategorie geht). Legen Sie den Steuerzeitraum fest: Für die Kampagne 2027 ist das erste Jahr 2026. Sie können gleich bis einschließlich 2030 zuweisen; dann müssen Sie nicht jedes Jahr neu beantragen. Geben Sie alle gewählten Empfänger und ihre Anteile in einem Antrag an. Die gemeinsame Obergrenze für Empfänger dieser Kategorie beträgt 1,2 %.
    **Wo:** Die Felder für Anteil und Zeitraum im selben Antrag.
    **In EDS**
    Mokesčio dalies dydis (procentais)Höhe des Steueranteils (in Prozent)
@@ -152,7 +152,7 @@ Bukiškio stačiatikių Kristaus Gimimo parapija
 
 Geben Sie in EDS die Kennnummer im Feld Paramos gavėjo identifikacinis numeris (kodas) ein und prüfen Sie den Namen.
 
-Prüfen Sie vor dem Absenden, ob der Empfänger mit dieser Kennnummer in EDS für die Kampagne 2027 verfügbar ist. Steht er nicht in der Liste, schreiben Sie der Gemeinde — wir klären es gemeinsam.
+Gleichen Sie im Antrag die Kennnummer und den vollständigen Namen des Empfängers ab. Bei Suchfehlern klären Sie die Angaben mit der Gemeinde oder dem VMI.
 
 [Empfängersuche auf der VMI-Website](https://www.vmi.lt/evmi/paramos-gaveju-ir-politiniu-organizaciju-duomenys)
 
@@ -262,7 +262,7 @@ Einfach erklären
 
 Kann ich mehrere Empfänger wählen?
 
-Ja. Die Anteile für Empfänger dieser Kategorie dürfen zusammen höchstens 1,2 % betragen. Getrennt und zusätzlich können bis zu 0,6 % an politische Organisationen und bis zu 0,6 % an Gewerkschaften gehen. Ein Betrag unter 3 € an einen Empfänger für ein Jahr wird nicht überwiesen.
+Ja. Die Anteile für Empfänger dieser Kategorie dürfen zusammen höchstens 1,2 % betragen. Getrennt und zusätzlich können bis zu 0,6 % an politische Organisationen und bis zu 0,6 % an Gewerkschaften gehen. Ein Betrag unter 3 € an einen Empfänger für ein Jahr wird nicht überwiesen. Geben Sie alle gewählten Empfänger und ihre Anteile in einem Antrag an.
 
 Hilfe öffnen
 
@@ -319,10 +319,13 @@ Grundlage des Bereichs sind die Erläuterungen der VMI und das Gesetz über Wohl
 - [VMI: FR0512 einreichen und berichtigen (Erläuterung 2026, PDF)](https://www.vmi.lt/evmi/documents/20142/737112/R-780.pdf)
 - [VMI: Daten der Unterstützungsempfänger](https://www.vmi.lt/evmi/paramos-gaveju-ir-politiniu-organizaciju-duomenys)
 - [Gesetz über Wohltätigkeit und Unterstützung (TAR, Fassungen)](https://www.e-tar.lt/portal/lt/legalActEditions/TAR.C0FF21832A85)
+- [EDS-Formularkatalog: FR0512, Steuerjahr 2026, Version 05](https://deklaravimas.vmi.lt/lt/Formu_sarasas.aspx)
+- [VMI: Formular FR0512, Einreichungs- und Berichtigungsregeln](https://www.vmi.lt/evmi/pra%C5%A1ymas-pervesti-pajam%C5%B3-mokes%C4%8Dio-dal%C4%AF-paramos-gav%C4%97jams-ir-arba-politin%C4%97ms-partijoms-fr0512-1)
+- [VMI: aktuelle GPM-Änderungen ab 2027](https://www.vmi.lt/evmi/web/guest/gyventoju-pajamu-mokescio-pakeitimai-nuo-2027-m)
 
-VMI-Angaben geprüft: 5. Oktober 2026. Textfassung: 23. Oktober 2026. Das Datum ändert sich nur nach einer neuen inhaltlichen Prüfung, nicht beim technischen Neuaufbau der Website. Änderung des Gesetzes über Wohltätigkeit und Unterstützung: Nr. XV-785 vom 7. April 2026, TAR 2026-05832, in Kraft ab 1. Januar 2027.
+VMI-Angaben geprüft: 5. Oktober 2026. Textfassung: 2. Januar 2027. Das Datum ändert sich nur nach einer neuen inhaltlichen Prüfung, nicht beim technischen Neuaufbau der Website. Formularversion, Fristen der Kampagne und Berichtigungsregeln wurden anhand der VMI-Informationen und des EDS-Formularkatalogs geprüft: 2. Januar 2027. Änderung des Gesetzes über Wohltätigkeit und Unterstützung: Nr. XV-785 vom 7. April 2026, TAR 2026-05832, in Kraft ab 1. Januar 2027.
 
-Der Bereich wurde von der Gemeinde als Information erstellt und ist kein offizieller VMI-Dienst. [Eigenständige Fassung der Anleitung: hram.lt](https://hram.lt/)
+Der Bereich wurde von der Gemeinde als Information erstellt und ist kein offizieller VMI-Dienst. [GPM-Leitfaden auf Deutsch: hram.lt](https://hram.lt/de/)
 
 Zum Anfang
 
