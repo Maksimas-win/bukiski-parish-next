@@ -1,5 +1,5 @@
 {
-  "_comment": "Single place for every GPM figure shown on /<lang>/gpm.html. Texts live in content/gpm/<lang>.json. Dates are Vilnius calendar dates. Change a period or a requisite here, never in the six text files. The two *Verified flags are owner statements, not UI switches: they stay false until the owner confirms the fact behind them.",
+  "_comment": "Single place for every GPM figure shown on /<lang>/gpm.html. Texts live in content/gpm/<lang>.json. Dates are Vilnius calendar dates. Change a period or a requisite here, never in the six text files. The two *Verified flags record independent evidence, not UI switches; the administrator's attestation is separate.",
   "campaign": {
     "taxYear": 2026,
     "filingYear": 2027,
@@ -12,16 +12,22 @@
     "maxShare": 1.2,
     "minimumTransferCents": 300,
     "recipientVerified": false,
-    "gpmBankAccountVerified": false
+    "gpmBankAccountVerified": false,
+    "formVersion": "05"
   },
   "review": {
     "sourcesCheckedOn": "2026-10-05",
-    "editedOn": "2026-10-23",
+    "editedOn": "2027-01-02",
     "law": {
       "number": "XV-785",
       "adopted": "2026-04-07",
       "register": "2026-05832",
       "effective": "2027-01-01"
+    },
+    "formCheckedOn": "2027-01-02",
+    "administratorAttestation": {
+      "reportedOn": "2027-01-02",
+      "basis": "Parish administrator reports documentary confirmation and review in Mano VMI; this is not an independent signed-in EDS verification."
     }
   },
   "links": {
@@ -65,6 +71,18 @@
     {
       "id": "law",
       "url": "https://www.e-tar.lt/portal/lt/legalActEditions/TAR.C0FF21832A85"
+    },
+    {
+      "id": "catalogue",
+      "url": "https://deklaravimas.vmi.lt/lt/Formu_sarasas.aspx"
+    },
+    {
+      "id": "fr0512",
+      "url": "https://www.vmi.lt/evmi/pra%C5%A1ymas-pervesti-pajam%C5%B3-mokes%C4%8Dio-dal%C4%AF-paramos-gav%C4%97jams-ir-arba-politin%C4%97ms-partijoms-fr0512-1"
+    },
+    {
+      "id": "changesLatest",
+      "url": "https://www.vmi.lt/evmi/web/guest/gyventoju-pajamu-mokescio-pakeitimai-nuo-2027-m"
     }
   ],
   "projects": [

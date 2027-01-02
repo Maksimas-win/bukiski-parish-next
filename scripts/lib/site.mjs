@@ -165,7 +165,8 @@ export async function loadGpm() {
   if (campaign.taxYear + 1 !== campaign.filingYear) throw new Error('gpm config: filingYear must follow taxYear');
   if (!Number.isInteger(campaign.lastTaxYear) || campaign.lastTaxYear < campaign.taxYear) throw new Error('gpm config: lastTaxYear');
   if (typeof campaign.recipientVerified !== 'boolean' || typeof campaign.gpmBankAccountVerified !== 'boolean') throw new Error('gpm config: verification flags must be booleans');
-  for (const key of ['sourcesCheckedOn', 'editedOn']) if (!ISO_DATE.test(review[key] || '')) throw new Error(`gpm config: review.${key}`);
+  if (!/^\d{2}$/.test(campaign.formVersion || '')) throw new Error('gpm config: campaign.formVersion');
+  for (const key of ['sourcesCheckedOn', 'editedOn', 'formCheckedOn']) if (!ISO_DATE.test(review[key] || '')) throw new Error(`gpm config: review.${key}`);
   for (const key of ['adopted', 'effective']) if (!ISO_DATE.test(review.law?.[key] || '')) throw new Error(`gpm config: review.law.${key}`);
   if (!ISO_DATE.test(config.budgetAsOf || '')) throw new Error('gpm config: budgetAsOf');
   for (const source of config.sources) if (!safeExternalURL(source.url)) throw new Error(`gpm config: source ${source.id}`);

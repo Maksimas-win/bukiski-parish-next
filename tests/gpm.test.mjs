@@ -61,7 +61,7 @@ test('campaign states follow the configured filing window, never a guessed next 
   assert.equal(campaign.filingDeadline, '2027-05-03');
 });
 
-test('verification flags are owner statements: still unconfirmed and never rendered', () => {
+test('independent verification flags remain false and are never rendered', () => {
   assert.equal(config.campaign.recipientVerified, false);
   assert.equal(config.campaign.gpmBankAccountVerified, false);
   for (const [lang, html] of Object.entries(pages)) {
@@ -158,5 +158,22 @@ test('the home page invites once: hero card, one band after the services, one na
     assert.equal(visibleStates.length, 1, `${lang}: one campaign state`);
     assert.match(home, /data-gpm-state data-filing-start="\d{4}-\d{2}-\d{2}" data-filing-deadline="\d{4}-\d{2}-\d{2}"/, lang);
     assert.ok(home.includes(`>${config.campaign.taxYear}`) || home.includes(`${config.campaign.taxYear} `), `${lang}: tax year from config in the band text`);
+  }
+});
+
+test('2027 guide shows the verified FR0512 version and language-specific guide and official references, distinguishes attestation from independent verification', () => {
+  assert.equal(config.campaign.formVersion, '05');
+  assert.equal(config.review.formCheckedOn, '2027-01-02');
+  assert.equal(config.review.administratorAttestation.reportedOn, '2027-01-02');
+  for (const [lang, html] of Object.entries(pages)) {
+    assert.match(html, /FR0512 v\.5 \(05\)/, lang);
+    assert.ok(html.includes('https://deklaravimas.vmi.lt/lt/Formu_sarasas.aspx'), lang);
+    assert.ok(html.includes(config.sources.find(s => s.id === 'fr0512').url), lang);
+    assert.ok(html.includes(`href="https://hram.lt/${lang}/"`), lang);
+    assert.ok(html.includes(escapeHTML(fill(texts[lang].phase.verify, { code: settings.organizationCode }))), lang);
+    assert.doesNotMatch(html, /\{(?:formLabel|formChecked)\}/, lang);
+    const recipient = html.match(/<section class="shell gpm-section" id="recipient"[^]*?<\/section>/)?.[0];
+    assert.ok(recipient, lang);
+    assert.doesNotMatch(recipient, /notice--warning/, lang);
   }
 });

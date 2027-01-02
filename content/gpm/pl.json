@@ -29,7 +29,7 @@
       "label": "Okres składania wniosków zakończył się",
       "text": "Termin złożenia pierwszego wniosku za dochody z {taxYear} r. minął {deadline}. Zasady korekty złożonego wniosku i terminy kolejnej kampanii sprawdź na stronie VMI — tutaj nie są ogłaszane bez weryfikacji."
     },
-    "verify": "Przed złożeniem sprawdź odbiorcę w EDS po kodzie {code}: prawo wspólnot religijnych do tego wsparcia wraca od {filingYear} r., a obecność parafii na liście odbiorców potwierdza wyłącznie system VMI."
+    "verify": "Według administratora parafii prawo do otrzymywania wsparcia zostało potwierdzone dokumentami oraz sprawdzeniem w systemie Mano VMI. Przed wysłaniem wniosku sprawdź w EDS kod {code} i pełną nazwę odbiorcy. To informacja parafii, a nie potwierdzenie konkretnego wniosku w EDS."
   },
   "facts": [
     [
@@ -42,7 +42,7 @@
     ],
     [
       "Formularz",
-      "FR0512 w EDS"
+      "{formLabel} w EDS"
     ],
     [
       "Można wskazać",
@@ -181,7 +181,7 @@
         ]
       },
       {
-        "title": "Znajdź formularz FR0512",
+        "title": "Znajdź formularz {formLabel}",
         "action": "W menu wybierz wypełnianie formularza i znajdź wniosek o przekazanie wsparcia. Formularz otwiera się w elektronicznym kreatorze.",
         "where": "Główne menu EDS po zalogowaniu.",
         "eds": [
@@ -221,7 +221,7 @@
       },
       {
         "title": "Wskaż udział i okres",
-        "action": "Wpisz udział do 1,2% (może być mniej, jeśli część przekazujesz innym odbiorcom tej samej kategorii). Wskaż okres podatkowy: w kampanii {filingYear} pierwszy to {taxYear}. Można od razu wskazać okres do {lastTaxYear} r. włącznie, wtedy nie trzeba składać wniosku co roku.",
+        "action": "Wpisz udział do 1,2% (może być mniej, jeśli część przekazujesz innym odbiorcom tej samej kategorii). Wskaż okres podatkowy: w kampanii {filingYear} pierwszy to {taxYear}. Można od razu wskazać okres do {lastTaxYear} r. włącznie, wtedy nie trzeba składać wniosku co roku. W jednym wniosku wskaż wszystkich wybranych odbiorców i ich udziały. Łączny limit dla odbiorców tej kategorii wynosi 1,2%.",
         "where": "Pola udziału i okresu w tym samym wniosku.",
         "eds": [
           [
@@ -300,7 +300,7 @@
     "nameLabel": "Nazwa odbiorcy",
     "copyCode": "Skopiuj kod",
     "edsHint": "W EDS wpisz kod w polu Paramos gavėjo identifikacinis numeris (kodas) i sprawdź nazwę.",
-    "verify": "Przed wysłaniem sprawdź, czy odbiorca z tym kodem jest dostępny w EDS na kampanię {filingYear}. Jeśli nie ma go na liście, napisz do parafii — wyjaśnimy to razem.",
+    "verify": "We wniosku sprawdź kod i pełną nazwę odbiorcy. W razie błędu wyszukiwania wyjaśnij dane w parafii lub VMI.",
     "search": "Wyszukiwarka odbiorców na stronie VMI"
   },
   "help": {
@@ -402,7 +402,7 @@
       },
       {
         "q": "Czy można wybrać kilku odbiorców?",
-        "a": "Tak. Udziały dla odbiorców tej kategorii łącznie nie mogą przekroczyć 1,2%. Osobno i dodatkowo można przekazać do 0,6% organizacjom politycznym i do 0,6% związkom zawodowym. Kwota poniżej 3 € dla jednego odbiorcy za rok nie jest przekazywana.",
+        "a": "Tak. Udziały dla odbiorców tej kategorii łącznie nie mogą przekroczyć 1,2%. Osobno i dodatkowo można przekazać do 0,6% organizacjom politycznym i do 0,6% związkom zawodowym. Kwota poniżej 3 € dla jednego odbiorcy za rok nie jest przekazywana. W jednym wniosku wskaż wszystkich wybranych odbiorców i ich udziały.",
         "link": "steps"
       },
       {
@@ -454,9 +454,13 @@
       "gpm311": "VMI: FR0512 a roczna deklaracja GPM311",
       "correction": "VMI: składanie i korekta FR0512 (wyjaśnienie z 2026 r., PDF)",
       "recipients": "VMI: dane odbiorców wsparcia",
-      "law": "Ustawa o dobroczynności i wsparciu (TAR, wersje)"
+      "law": "Ustawa o dobroczynności i wsparciu (TAR, wersje)",
+      "catalogue": "Katalog formularzy EDS: FR0512, rok podatkowy {taxYear}, wersja 05",
+      "fr0512": "VMI: formularz FR0512, zasady składania i korekty",
+      "changesLatest": "VMI: aktualne zmiany GPM od {filingYear} r."
     },
-    "disclaimer": "Dział przygotowała parafia jako pomoc informacyjną; nie jest to oficjalna usługa VMI."
+    "disclaimer": "Dział przygotowała parafia jako pomoc informacyjną; nie jest to oficjalna usługa VMI.",
+    "formChecked": "Wersję formularza, terminy kampanii i zasady korekty sprawdzono według VMI i katalogu formularzy EDS: {formChecked}."
   },
   "actions": {
     "share": "Udostępnij",
@@ -467,5 +471,5 @@
     "top": "Na początek"
   },
   "noJs": "Cały tekst jest dostępny bez JavaScript. Kalkulator, tryb krok po kroku i wyszukiwanie pytań wymagają JavaScript; bez niego wszystkie kroki są pokazane od razu.",
-  "standalone": "Osobna wersja przewodnika: hram.lt"
+  "standalone": "Poradnik GPM po polsku: hram.lt"
 }
