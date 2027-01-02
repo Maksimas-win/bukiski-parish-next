@@ -144,7 +144,7 @@ function addCorePages() {
       addRoute({
         lang,
         pageId,
-        title: pageId === 'home' ? t.name : (pageId === 'history' ? site.histories[lang].title : pageId === 'gpm' ? gpm.title : t[pageId]),
+        title: pageId === 'home' ? t.name : (pageId === 'history' ? site.histories[lang].title : pageId === 'gpm' ? gpm.title : (t[`${pageId}PageTitle`] || t[pageId])),
         description: pageId === 'home' ? t.heroIntro : (pageId === 'history' ? site.histories[lang].intro : pageId === 'gpm' ? gpm.description : (t[`${pageId}Intro`] || t[`${pageId}Teaser`] || t[pageId])),
         body: bodies[pageId](),
         path: site.route(lang, pageId),
