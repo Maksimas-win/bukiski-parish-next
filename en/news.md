@@ -39,7 +39,7 @@ Articles and announcements from the parish archive. See the service schedule for
   ≈ 6 min read
 - Русский February 21, 2026
   **[Сколько людей воскресил Христос?](https://bukiski-hram.net/ru/library/skolko-lyudei-voskresil-hristos.html)**
-  Мы часто слышим о чудесах Спасителя. Но задумывались ли мы: сколько именно людей Он воскресил? И что означают эти события для нас сегодня?
+  Евангелие рассказывает о трёх людях, которых воскресил Христос: дочь Иаира, сын вдовы из Наина и Лазарь. Где об этом сказано и что это значит.
   ≈ 10 min read
 - Русский February 14, 2026
   **[Суточный круг богослужения: как Церковь освящает время](https://bukiski-hram.net/ru/library/sutochnyi-krug-bogosluzheniya-kak-cerkov-osvyashaet-vremya.html)**

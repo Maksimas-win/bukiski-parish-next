@@ -63,7 +63,7 @@ Rasta tekstų: 93
   ≈ 6 min. skaitymo
 - Русский 2026 m. vasario 21 d.
   **[Сколько людей воскресил Христос?](https://bukiski-hram.net/ru/library/skolko-lyudei-voskresil-hristos.html)**
-  Мы часто слышим о чудесах Спасителя. Но задумывались ли мы: сколько именно людей Он воскресил? И что означают эти события для нас сегодня?
+  Евангелие рассказывает о трёх людях, которых воскресил Христос: дочь Иаира, сын вдовы из Наина и Лазарь. Где об этом сказано и что это значит.
   ≈ 10 min. skaitymo
 - Русский 2026 m. vasario 14 d.
   **[Суточный круг богослужения: как Церковь освящает время](https://bukiski-hram.net/ru/library/sutochnyi-krug-bogosluzheniya-kak-cerkov-osvyashaet-vremya.html)**
@@ -119,7 +119,7 @@ Rasta tekstų: 93
   ≈ 13 min. skaitymo
 - Русский 2026 m. sausio 12 d.
   **[Две родословные Христа: противоречие или тайна Домостроительства?](https://bukiski-hram.net/ru/library/dve-rodoslovnye-hrista-protivorechie-ili-taina-domostroitelstva.html)**
-  В Евангелии от Матфея (Мф. 1:1–17) и от Луки (Лк. 3:23–38) приводятся две разные родословные Иисуса Христа. Матфей ведёт линию от Авраама через царя Давида и его сына Соломона к…
+  Почему родословные Христа у Матфея и Луки различаются: объяснение через левиратный брак, линии Соломона и Нафана, толкования святых отцов.
   ≈ 14 min. skaitymo
 - Русский 2026 m. sausio 4 d.
   **[Урок любви среди вечной мерзлоты](https://bukiski-hram.net/ru/library/urok-lyubvi-sredi-vechnoi-merzloty.html)**
@@ -127,7 +127,7 @@ Rasta tekstų: 93
   ≈ 4 min. skaitymo
 - Русский 2026 m. sausio 3 d.
   **[Ясли и «Дом хлеба»](https://bukiski-hram.net/ru/library/yasli-i-dom-hleba.html)**
-  «Я есмь хлеб жизни; приходящий ко Мне не будет алкать, и верующий в Меня не будет жаждать никогда» (Ин. 6:35)
+  Почему Христос родился в Вифлееме и был положен в ясли? «Дом хлеба», место пищи и связь Рождества с Евхаристией в православном толковании.
   ≈ 4 min. skaitymo
 - Русский 2026 m. sausio 2 d.
   **[Праведный Иосиф: милосердие прежде закона](https://bukiski-hram.net/ru/library/pravednyi-iosif-miloserdie-prezhde-zakona.html)**
@@ -291,7 +291,7 @@ Rasta tekstų: 93
   ≈ 7 min. skaitymo
 - Русский 2025 m. spalio 10 d.
   **[Женские голоса в церковном хоре: как «неприличие» стало нормой](https://bukiski-hram.net/ru/library/zhenskie-golosa-v-cerkovnom-hore-kak-neprilichie-stalo-normoi.html)**
-  Статья посвящена исследованию исторического процесса включения женских голосов в богослужебное пение Русской Православной Церкви. Анализируется трансформация от исключительно…
+  Как женщины появились в церковном хоре: мужской клирос, крепостные певицы в мужской одежде, московский скандал 1805 года и хор Архангельского.
   ≈ 5 min. skaitymo
 - Русский 2025 m. spalio 10 d.
   **[Апостол Иоанн Богослов: Жизнь, служение и богословское наследие (Часть 2)](https://bukiski-hram.net/ru/library/apostol-ioann-bogoslov-zhizn-sluzhenie-i-bogoslovskoe-nasledie-chast-2.html)**
