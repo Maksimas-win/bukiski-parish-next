@@ -2178,9 +2178,46 @@ Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for
    - Луки 6:17-23 (преподобному)
    [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=30&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
 
+## February 2028
+
+1. Sunday, February 6
+   **08:00 Divine Liturgy**
+   Sunday of the Publican and the Pharisee
+   Church calendar
+   Given in Russian, as published in the parish calendar.
+   Old style (Julian): January 24
+   Неделя о мытаре и фарисее. Глас осмый.
+   **Saints commemorated**
+   - Собор новомучеников и исповедников Церкви Русской (переходящее празднование в неделю, ближайшую к 25 января).
+   - Поминовение всех усопших, пострадавших в годину гонений за веру Христову.
+   - Прп. Ксении Римляныни (V).
+   - Блж. Ксении Петерсбургской (XIX).
+   - Мч. Николая (1918).
+   - Свт. Герасима Великопермского (Устьвымского) (1441).
+   - Мч. Иоанна Казанского (1529).
+   - Мчч. Вавилы Сицилийского и учеников его Тимофея и Агапия (III).
+   - Прп. Македония, сирийского пустынника (ок. 420).
+   - Перенесение мощей прмч. Анастасия Персидского (VII).
+   - Прп. Дионисия Олимпийского и Платинского, и Афонского (Греч.).
+   - Свт. Фелициана, еп. Фолиньянского, Италийского.
+   - Св. Лупицина из Липидиако (Галл.).
+   - Св. Неофита, затворника Кипрского (Греч.).
+   - Мчч. Гермогена и Мамы (Греч.).
+   - Мчч. Павла, Павсирия и Феодотиона (284-305).
+   - Св. Филона, еп. Колпастийского (V).
+   - Сщмч. Филиппика пресвитера и мц. Варсимы с двумя братьями.
+   - Прп. Зосимы, монаха Синайского.
+   **Readings of the day**
+   - Иоанна 21:15-25 (на утрене. Евангелие 11-e)
+   - 2 Тимофею 3:10-15
+   - Луки 18:10-14
+   - Римлянам 8:28-39 (мученикам)
+   - Луки 21:8-19 (мученикам)
+   [Calendar source](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=2&today=6&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
+
 [Orthodox calendar 2027Daily readings and feasts in a book you can leaf through (in Russian).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-From the parish calendar. Source updated Jan 1, 2027, 11:22 PM (Vilnius time).
+From the parish calendar. Source updated Jan 2, 2027, 5:23 AM (Vilnius time).
 
 [Parish calendar](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=en) [Download schedule (.ics)](https://bukiski-hram.net/assets/schedule-en.ics) [Call the parish +370 636 93506](tel:+37063693506)
 

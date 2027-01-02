@@ -116,17 +116,17 @@ Services
 
 Divine Liturgy is usually celebrated on Sundays at 08:00. Check the calendar for feast-day services and changes.
 
-From the parish calendar. Source updated Jan 1, 2027, 11:22 PM (Vilnius time).
+From the parish calendar. Source updated Jan 2, 2027, 5:23 AM (Vilnius time).
 
 ## Church calendar
 
-1 January · 2027Friday
+2 January · 2027Saturday
 
-Old style: 19 дек.
+Old style: 20 дек.
 
 Commemoration of the day
 
-### Мч. Вонифатия Тарсийского. Прп. Илии Муромца.
+### Сщмч. Игнатия Богоносца. Прав. Иоанна Кронштадтского.
 
 Fast
 
@@ -134,9 +134,9 @@ For the coming feast [15th c. · source](https://commons.wikimedia.org/wiki/File
 
 Selected calendar readings
 
-Лит. –
+Лит. – Субботы пред Рождеством Христовым:
 
-Иак., 52 зач., II, 1–13 · Мк., 41 зач., IX, 33–41
+Гал., 205 зач., III, 8–12 · Лк., 72 зач., XIII, 18–29
 
 At our church
 
@@ -144,11 +144,11 @@ No services are listed for this date.
 
 [Services](https://bukiski-hram.net/en/schedule.html)
 
-[Open the interactive calendar](https://sluzba.lt/?d=2027-01-01#today)
+[Open the interactive calendar](https://sluzba.lt/?d=2027-01-02#today)
 
 The daily calendar text and interactive calendar are in Russian.
 
-Working edition for 2027; most of the year uses the corresponding 2021 calendar. Full collation is not yet complete. [About this edition](https://bukiski-hram.org/ru/calendar-2027.html#d2027-01-01)
+Working edition for 2027; most of the year uses the corresponding 2021 calendar. Full collation is not yet complete. [About this edition](https://bukiski-hram.org/ru/calendar-2027.html#d2027-01-02)
 
 Church calendar
 

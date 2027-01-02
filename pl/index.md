@@ -116,17 +116,17 @@ Nabożeństwa
 
 Zwykle w niedziele o 08:00 sprawowana jest Boska Liturgia. Nabożeństwa świąteczne i zmiany sprawdzaj w kalendarzu.
 
-Według kalendarza parafialnego. Źródło zaktualizowano 1 sty 2027, 23:22 (czas wileński).
+Według kalendarza parafialnego. Źródło zaktualizowano 2 sty 2027, 05:23 (czas wileński).
 
 ## Kalendarz cerkiewny
 
-1 stycznia · 2027piątek
+2 stycznia · 2027sobota
 
-Według starego stylu: 19 дек.
+Według starego stylu: 20 дек.
 
 Wspomnienie dnia
 
-### Мч. Вонифатия Тарсийского. Прп. Илии Муромца.
+### Сщмч. Игнатия Богоносца. Прав. Иоанна Кронштадтского.
 
 Post
 
@@ -134,9 +134,9 @@ Na nadchodzące święto [XV w. · źródło](https://commons.wikimedia.org/wiki
 
 Wybrane czytania z kalendarza
 
-Лит. –
+Лит. – Субботы пред Рождеством Христовым:
 
-Иак., 52 зач., II, 1–13 · Мк., 41 зач., IX, 33–41
+Гал., 205 зач., III, 8–12 · Лк., 72 зач., XIII, 18–29
 
 W naszej cerkwi
 
@@ -144,11 +144,11 @@ Na ten dzień nie podano nabożeństw w harmonogramie.
 
 [Nabożeństwa](https://bukiski-hram.net/pl/schedule.html)
 
-[Otwórz kalendarz interaktywny](https://sluzba.lt/?d=2027-01-01#today)
+[Otwórz kalendarz interaktywny](https://sluzba.lt/?d=2027-01-02#today)
 
 Teksty dzienne i kalendarz interaktywny są w języku rosyjskim.
 
-Wydanie robocze na 2027 rok; dla większej części roku wykorzystano analogię kalendarza z 2021 roku. Pełne porównanie nie zostało zakończone. [O wydaniu](https://bukiski-hram.org/ru/calendar-2027.html#d2027-01-01)
+Wydanie robocze na 2027 rok; dla większej części roku wykorzystano analogię kalendarza z 2021 roku. Pełne porównanie nie zostało zakończone. [O wydaniu](https://bukiski-hram.org/ru/calendar-2027.html#d2027-01-02)
 
 Kalendarz cerkiewny
 

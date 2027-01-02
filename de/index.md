@@ -116,17 +116,17 @@ Gottesdienste
 
 Sonntags wird in der Regel um 08:00 Uhr die Göttliche Liturgie gefeiert. Festgottesdienste und Änderungen finden Sie im Kalender.
 
-Nach dem Gemeindekalender. Quelle aktualisiert 01.01.2027, 23:22 (Vilniuser Zeit).
+Nach dem Gemeindekalender. Quelle aktualisiert 02.01.2027, 05:23 (Vilniuser Zeit).
 
 ## Kirchenkalender
 
-1 Januar · 2027Freitag
+2 Januar · 2027Samstag
 
-Nach altem Stil: 19 дек.
+Nach altem Stil: 20 дек.
 
 Gedenken des Tages
 
-### Мч. Вонифатия Тарсийского. Прп. Илии Муромца.
+### Сщмч. Игнатия Богоносца. Прав. Иоанна Кронштадтского.
 
 Fasten
 
@@ -134,9 +134,9 @@ Zum bevorstehenden Fest [15. Jh. · Quelle](https://commons.wikimedia.org/wiki/F
 
 Ausgewählte Kalenderlesungen
 
-Лит. –
+Лит. – Субботы пред Рождеством Христовым:
 
-Иак., 52 зач., II, 1–13 · Мк., 41 зач., IX, 33–41
+Гал., 205 зач., III, 8–12 · Лк., 72 зач., XIII, 18–29
 
 In unserer Kirche
 
@@ -144,11 +144,11 @@ Für dieses Datum sind keine Gottesdienste eingetragen.
 
 [Gottesdienste](https://bukiski-hram.net/de/schedule.html)
 
-[Interaktiven Kalender öffnen](https://sluzba.lt/?d=2027-01-01#today)
+[Interaktiven Kalender öffnen](https://sluzba.lt/?d=2027-01-02#today)
 
 Die Tagestexte und der interaktive Kalender sind auf Russisch.
 
-Arbeitsausgabe für 2027; für den Großteil des Jahres wurde der entsprechende Kalender von 2021 verwendet. Ein vollständiger Abgleich steht noch aus. [Zur Ausgabe](https://bukiski-hram.org/ru/calendar-2027.html#d2027-01-01)
+Arbeitsausgabe für 2027; für den Großteil des Jahres wurde der entsprechende Kalender von 2021 verwendet. Ein vollständiger Abgleich steht noch aus. [Zur Ausgabe](https://bukiski-hram.org/ru/calendar-2027.html#d2027-01-02)
 
 Kirchenkalender
 

@@ -2178,9 +2178,46 @@ Dieviškoji liturgija paprastai švenčiama sekmadieniais 08:00. Šventinių pam
    - Луки 6:17-23 (преподобному)
    [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=1&today=30&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
 
+## 2028 m. vasaris
+
+1. vasario 6 d., sekmadienis
+   **08:00 Dieviškoji liturgija**
+   Muitininko ir fariziejaus sekmadienis
+   Bažnytinis kalendorius
+   Pateikiama rusų kalba, kaip skelbia parapijos kalendorius.
+   Pagal senąjį kalendorių: sausio 24 d.
+   Неделя о мытаре и фарисее. Глас осмый.
+   **Šventųjų minėjimas**
+   - Собор новомучеников и исповедников Церкви Русской (переходящее празднование в неделю, ближайшую к 25 января).
+   - Поминовение всех усопших, пострадавших в годину гонений за веру Христову.
+   - Прп. Ксении Римляныни (V).
+   - Блж. Ксении Петерсбургской (XIX).
+   - Мч. Николая (1918).
+   - Свт. Герасима Великопермского (Устьвымского) (1441).
+   - Мч. Иоанна Казанского (1529).
+   - Мчч. Вавилы Сицилийского и учеников его Тимофея и Агапия (III).
+   - Прп. Македония, сирийского пустынника (ок. 420).
+   - Перенесение мощей прмч. Анастасия Персидского (VII).
+   - Прп. Дионисия Олимпийского и Платинского, и Афонского (Греч.).
+   - Свт. Фелициана, еп. Фолиньянского, Италийского.
+   - Св. Лупицина из Липидиако (Галл.).
+   - Св. Неофита, затворника Кипрского (Греч.).
+   - Мчч. Гермогена и Мамы (Греч.).
+   - Мчч. Павла, Павсирия и Феодотиона (284-305).
+   - Св. Филона, еп. Колпастийского (V).
+   - Сщмч. Филиппика пресвитера и мц. Варсимы с двумя братьями.
+   - Прп. Зосимы, монаха Синайского.
+   **Dienos skaitiniai**
+   - Иоанна 21:15-25 (на утрене. Евангелие 11-e)
+   - 2 Тимофею 3:10-15
+   - Луки 18:10-14
+   - Римлянам 8:28-39 (мученикам)
+   - Луки 21:8-19 (мученикам)
+   [Kalendoriaus šaltinis](https://holytrinityorthodox.com/ru/calendar/calendar.php?month=2&today=6&year=2028&dt=1&header=1&lives=1&trp=0&scripture=1)
+
 [Stačiatikių kalendorius 2027Dienos skaitiniai ir šventės – knyga, kurią galima vartyti (rusų kalba).](https://bukiski-hram.net/ru/calendar-2027.html)
 
-Pagal parapijos kalendorių. Šaltinis atnaujintas 2027-01-01 23:22 (Vilniaus laiku).
+Pagal parapijos kalendorių. Šaltinis atnaujintas 2027-01-02 05:23 (Vilniaus laiku).
 
 [Parapijos kalendorius](https://calendar.google.com/calendar/embed?src=f51cbd879e77f29661b68d2d0fd75ee1146a96eb331fb9f9b11d2924ceb9cf53%40group.calendar.google.com&ctz=Europe%2FVilnius&mode=AGENDA&hl=lt) [Atsisiųsti tvarkaraštį (.ics)](https://bukiski-hram.net/assets/schedule-lt.ics) [Skambinti parapijai +370 636 93506](tel:+37063693506)
 
